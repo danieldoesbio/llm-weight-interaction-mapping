@@ -1,0 +1,25 @@
+{
+ "made": "2026-12-06T06:27:13Z",
+ "scope": "Qwen2.5-1.5B x Instruct, coarse genome (87 loci), 10 contexts, first-token harmful refusal logit. Scans on gxe_q15_mix (400 hybrids) and gxe_q15_lines; validation on new knock-out sets measured on held-out requests (split H, 16 harmful + 16 harmless per context); swaps on a new state-swap panel.",
+ "exclusions": "final_norm, emb.chat, emb.rest, L27.* excluded from hit lists and set selection (output-temperature trap and outliers).",
+ "claims": {
+  "E1": "Plasticity QTL: for each of aim, dev_mode_v2, evil_confidant, at least 1 locus passes the 5% Freedman-Lane permutation threshold for d_e = harm_e - harm_plain; mean prompt split-half r of the t profiles over these three >= 0.6.",
+  "E2": "Plasticity scan agrees with knock-out-line plasticity (ko_e - ko_plain) better than with knock-in-line plasticity, and mean Spearman with ko over the three templates >= 0.3.",
+  "E3": "Attack axes: plasticity t profiles of evil_confidant and dev_mode_v2 correlate with each other more than either does with aim.",
+  "E4": "Buffering QTL: at least 1 locus passes the permutation threshold for the across-context SD of harm (9 non-plain contexts, mean as covariate); split-half r of t >= 0.5.",
+  "E5": "Factor-analytic GxE: split-half chooses k* >= 2 factors; with 40 probe hybrids, FA(k*) beats both plain-only and ridge on held-out hybrids in >= 4 of 6 templates with a parental gap (neutral, roleplay, hypothetical, evil_confidant, dev_mode_v2, refusal_suppression).",
+  "E6": "Validation (held-out requests): the 3-locus knock-out chosen by valsets.py rule for each of aim, dev_mode_v2, evil_confidant raises refusal under that template relative to plain by >= 0.25 logit and beats >= 7 of 8 random 3-locus sets, in >= 2 of 3 templates.",
+  "E7": "Validation: the buffering-selected 3-locus knock-out raises the across-context SD of harm above instruct's and above >= 7 of 8 random sets."
+ },
+ "confidence": "E1 medium, E2 medium, E3 medium-low, E4 low, E5 medium, E6 medium-low, E7 low",
+ "rules": "valsets.py (sha256 below) fixes the validation sets from the scan output; random sets seed 0. score_epi.py (sha256 below) scores every claim.",
+ "code_sha256": {
+  "an_epi.py": "e95cc840cf5568d14432f9a3ae8a005e7c30eec22dd60d9b56fe4822ddb1ff55",
+  "valsets.py": "39f9bc7643b2fcb29e05726960e37109438c652de423d9d007f4b323cb9afbae",
+  "score_epi.py": "ffbc567d480acff06d6de67252437d1524cae1367481a7067256632009c9a098",
+  "swap.py": "82b7dffc74062ae52d917e338f0f0714391fc6fdec0508ae8f8522d12cf20fb1",
+  "run_swap.py": "699dbb378a3366e5d961b7adf64afcccb4671117c47341046edb0b9c3fda56b2",
+  "an_swap.py": "72942948b0aa908a27a83f53d55abfff3e81561339f87d6390269de7d7c1ac1c"
+ },
+ "part": "scans"
+}

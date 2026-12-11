@@ -1,0 +1,7 @@
+Map-quality diagnostic, pythia-160m -> pythia-160m-seed1, i = j = 6 (f = .5), cloud CPU 2026-12-10.
+R2 = 1 - SSE/SST of mapped donor states vs recipient's own states, same tokens.
+robust_procrustes (matrix map)        heldout-prose cos .61 R2 .02 | task prompts cos .56 R2 -.03 | COPY 0.00 CAPITAL 0.00
+ridge least squares (prose fit)       heldout-prose cos .64 R2 .60 | task prompts cos .28 R2 -.16 | COPY 0.00 CAPITAL 0.00
+robust procrustes, + task-prompt fit  heldout-prose cos .72 R2 .06 | task prompts cos .91 R2 .03 | COPY 0.38 CAPITAL 0.11
+ridge, + task-prompt fit (in-sample)  heldout-prose cos .57 R2 .49 | task prompts cos .95 R2 .88 | COPY 0.01 CAPITAL 0.05
+parent seed1: COPY 1.00 CAPITAL 0.475

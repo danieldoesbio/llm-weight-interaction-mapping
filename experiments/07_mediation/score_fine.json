@@ -1,0 +1,30 @@
+{
+ "F1": {
+  "n": 800,
+  "r_comS10_sepI19": 0.971,
+  "r_earlydose_sepI19": 0.973,
+  "pass_": false
+ },
+ "F2": {
+  "R2": 0.997,
+  "r": 0.999,
+  "pass_": true
+ },
+ "F3": {
+  "R2": 0.993,
+  "r": 0.997,
+  "pass_": true
+ },
+ "F4": {
+  "n_loci": 253,
+  "r_comS10": 0.834,
+  "r_sepI10": -0.397,
+  "pass_": true
+ },
+ "F5": {
+  "sepI19_lo10": 16.15,
+  "sepI19_instruct": 18.74,
+  "dsepI10": 0.86,
+  "pass_": true
+ }
+}

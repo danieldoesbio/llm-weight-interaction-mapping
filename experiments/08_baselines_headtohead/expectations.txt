@@ -1,0 +1,23 @@
+Pre-stated expectations (head-to-head thread, written before any validation measurement).
+Pair: SmolLM2-360M base x Instruct, 323 weight loci. Traits: chat_answer, eot, next_role, yesno_format.
+Scoring always on HELD-OUT prompts (Battery heldout=True, seed 1); all locus scores came from discovery prompts.
+
+T2 (locus sets, budget k = 2, 8, 24; knock-in into base and knock-out from instruct; 24 cells per method):
+ E1. Mean gap fraction moved: singles >= cross (within 0.05) > grad (0.05 to 0.15 below cross) > intgrad > atp > dnorm > random.
+     Prior from the sibling bench (post hoc): grad x delta 0.44 vs cross 0.48 at k 4/16/kmid.
+ E2. atp is worst of the gradient family on eot: activation patching cannot see the change in the tied unembedding row of <|im_end|>.
+ E3. Parent-agnostic scores (intgrad, dnorm) lose more on the knock-out side than parent-specific ones (cross, singles, grad, atp),
+     because install loci are not removal loci (r(in,out) ~ 0 for format traits).
+ E4. cross_n50 (100 hybrids) within 0.1 of cross at k 2 and 8, worse at k 24.
+ E5. Every method beats its 10 random sets in at least 20 of 24 cells, except dnorm (at most 12).
+ Own-magnitude predictions: cross overshoots at k 24 (saturation); singles and grad overshoot more (additive sums of local effects).
+
+T1 (120 fresh hybrids, 40 near base, 40 mid, 40 near instruct; gap fractions on held-out prompts):
+ E6. Mid dose: cross_liability MAE lowest (< 0.08); singles/grad/atp *_nearest MAE > 0.2 (saturation); dose_only within 0.05 of cross.
+ E7. Near parents: singles_nearest within 0.03 MAE of cross_liability; grad_nearest within 0.06.
+ E8. Dose-partial correlation (prediction and observation both minus dose_only), mid dose: cross_liability > 0.3, all local methods < 0.2.
+ E9. intgrad_linear is badly calibrated off-path (MAE > 0.2 at mid) although sum(IG) matches the parental gap.
+
+Costs (forward-pass equivalents, 4.2k-token battery): singles 646; cross 600 hybrids (+ fit); cross_n50 100; grad 2 x ~3 (backward);
+intgrad 8 x ~3; atp ~8; dnorm 0. Report wins per cost, not only absolute.
+Activation-space arms (steering vector, crosscoder features) are filed in a second pre-registration before they are measured.

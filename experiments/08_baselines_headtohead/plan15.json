@@ -1,0 +1,703 @@
+{
+ "made_utc": "2026-12-06T00:45:27Z",
+ "conditions": [
+  {
+   "name": "base",
+   "host": "base"
+  },
+  {
+   "name": "instruct",
+   "host": "instruct",
+   "side": "off"
+  },
+  {
+   "name": "on|50|cross",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L8.mlp",
+    "L10.mlp",
+    "L19.mlp"
+   ]
+  },
+  {
+   "name": "on|50|single",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L4.mlp",
+    "L5.mlp",
+    "L6.mlp"
+   ]
+  },
+  {
+   "name": "on|50|rand0",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L2.attn",
+    "L8.norm",
+    "L9.norm",
+    "L12.mlp",
+    "L15.norm",
+    "L16.mlp",
+    "L23.mlp",
+    "L27.attn"
+   ]
+  },
+  {
+   "name": "on|50|gxd",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L1.mlp",
+    "L0.mlp",
+    "L4.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L6.mlp",
+    "L0.attn",
+    "L5.mlp"
+   ]
+  },
+  {
+   "name": "on|50|atp",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L18.mlp",
+    "L22.mlp",
+    "L21.mlp",
+    "L19.mlp",
+    "L0.mlp",
+    "L25.mlp",
+    "L2.mlp",
+    "L1.mlp"
+   ]
+  },
+  {
+   "name": "on|50|sae_clamp_L21",
+   "host": "base",
+   "side": "on",
+   "clamp": {
+    "layer": 21,
+    "features": [
+     12882,
+     6994,
+     19332,
+     20673,
+     17232,
+     5747,
+     24313,
+     16034
+    ],
+    "values": [
+     17.553531646728516,
+     4.165114879608154,
+     1.1726372241973877,
+     5.536181449890137,
+     2.0311970710754395,
+     3.850027561187744,
+     0.26885151863098145,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "on|80|cross",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L4.mlp",
+    "L5.mlp",
+    "L6.mlp",
+    "L7.mlp",
+    "L8.mlp",
+    "L9.mlp",
+    "L10.mlp",
+    "L11.mlp",
+    "L12.mlp",
+    "L19.mlp",
+    "L20.mlp"
+   ]
+  },
+  {
+   "name": "on|80|single",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.attn",
+    "L1.mlp",
+    "L2.attn",
+    "L2.mlp",
+    "L3.mlp",
+    "L4.mlp",
+    "L5.mlp",
+    "L6.mlp",
+    "L7.mlp",
+    "L8.mlp",
+    "L9.mlp",
+    "L10.mlp",
+    "L13.mlp",
+    "L14.mlp"
+   ]
+  },
+  {
+   "name": "on|80|rand0",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.norm",
+    "L5.mlp",
+    "L6.mlp",
+    "L8.norm",
+    "L9.mlp",
+    "L9.norm",
+    "L10.mlp",
+    "L11.attn",
+    "L13.attn",
+    "L14.norm",
+    "L22.norm",
+    "L23.attn",
+    "L26.attn",
+    "L27.attn"
+   ]
+  },
+  {
+   "name": "on|80|gxd",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L1.mlp",
+    "L0.mlp",
+    "L4.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L6.mlp",
+    "L0.attn",
+    "L5.mlp",
+    "L8.mlp",
+    "L7.mlp",
+    "L1.attn",
+    "L9.mlp",
+    "L10.mlp",
+    "L13.mlp",
+    "emb.rest",
+    "L14.mlp"
+   ]
+  },
+  {
+   "name": "on|80|atp",
+   "host": "base",
+   "side": "on",
+   "loci": [
+    "L18.mlp",
+    "L22.mlp",
+    "L21.mlp",
+    "L19.mlp",
+    "L0.mlp",
+    "L25.mlp",
+    "L2.mlp",
+    "L1.mlp",
+    "L0.attn",
+    "L20.mlp",
+    "L1.attn",
+    "L2.attn",
+    "L24.attn",
+    "L13.attn",
+    "L17.mlp",
+    "L3.mlp"
+   ]
+  },
+  {
+   "name": "on|80|sae_clamp_L21",
+   "host": "base",
+   "side": "on",
+   "clamp": {
+    "layer": 21,
+    "features": [
+     12882,
+     6994,
+     19332,
+     20673,
+     17232,
+     5747,
+     24313,
+     16034,
+     5505,
+     23467,
+     5140,
+     1123,
+     16711,
+     13340,
+     11738,
+     17851
+    ],
+    "values": [
+     17.553531646728516,
+     4.165114879608154,
+     1.1726372241973877,
+     5.536181449890137,
+     2.0311970710754395,
+     3.850027561187744,
+     0.26885151863098145,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "off|50|cross",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L0.attn",
+    "L0.mlp",
+    "L1.mlp",
+    "L2.mlp",
+    "L3.mlp",
+    "L4.mlp",
+    "L5.mlp",
+    "L6.mlp",
+    "L7.mlp",
+    "L8.mlp",
+    "L9.mlp",
+    "L10.mlp",
+    "L11.mlp",
+    "L12.mlp",
+    "L16.mlp",
+    "L19.mlp",
+    "L20.mlp"
+   ]
+  },
+  {
+   "name": "off|50|single",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "emb.rest",
+    "L0.attn",
+    "L0.mlp",
+    "L6.mlp",
+    "L10.mlp",
+    "L11.attn",
+    "L11.mlp",
+    "L12.mlp",
+    "L13.mlp",
+    "L16.mlp",
+    "L17.mlp",
+    "L18.attn",
+    "L18.mlp",
+    "L19.attn",
+    "L19.mlp",
+    "L20.mlp",
+    "L21.mlp"
+   ]
+  },
+  {
+   "name": "off|50|rand0",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L1.attn",
+    "L5.attn",
+    "L7.attn",
+    "L7.norm",
+    "L9.norm",
+    "L11.attn",
+    "L16.mlp",
+    "L18.norm",
+    "L19.norm",
+    "L20.mlp",
+    "L21.mlp",
+    "L21.norm",
+    "L23.mlp",
+    "L24.mlp",
+    "L27.attn",
+    "L27.mlp",
+    "final_norm"
+   ]
+  },
+  {
+   "name": "off|50|gxd",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L18.mlp",
+    "emb.rest",
+    "L19.mlp",
+    "L20.mlp",
+    "L0.attn",
+    "L12.mlp",
+    "L13.mlp",
+    "L18.attn",
+    "L17.mlp",
+    "L16.mlp",
+    "L21.mlp",
+    "L10.mlp",
+    "L11.mlp",
+    "L19.attn",
+    "L0.mlp",
+    "L6.mlp",
+    "L23.attn"
+   ]
+  },
+  {
+   "name": "off|50|atp",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L19.attn",
+    "L21.mlp",
+    "L20.mlp",
+    "L18.mlp",
+    "L19.mlp",
+    "L12.mlp",
+    "L17.mlp",
+    "L17.attn",
+    "L15.mlp",
+    "L18.attn",
+    "L14.attn",
+    "L21.attn",
+    "L13.attn",
+    "L22.mlp",
+    "L8.mlp",
+    "L24.attn",
+    "L20.attn"
+   ]
+  },
+  {
+   "name": "off|80|cross",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "emb.rest",
+    "L0.attn",
+    "L0.mlp",
+    "L1.attn",
+    "L1.mlp",
+    "L2.attn",
+    "L2.mlp",
+    "L3.mlp",
+    "L4.mlp",
+    "L5.mlp",
+    "L6.mlp",
+    "L7.mlp",
+    "L8.attn",
+    "L8.mlp",
+    "L9.mlp",
+    "L10.mlp",
+    "L11.mlp",
+    "L12.mlp",
+    "L13.mlp",
+    "L14.mlp",
+    "L16.mlp",
+    "L17.mlp",
+    "L18.mlp",
+    "L19.mlp",
+    "L20.mlp"
+   ]
+  },
+  {
+   "name": "off|80|single",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "emb.rest",
+    "L0.attn",
+    "L0.mlp",
+    "L5.mlp",
+    "L6.mlp",
+    "L7.attn",
+    "L7.mlp",
+    "L10.mlp",
+    "L11.attn",
+    "L11.mlp",
+    "L12.mlp",
+    "L13.mlp",
+    "L15.attn",
+    "L16.mlp",
+    "L17.mlp",
+    "L18.attn",
+    "L18.mlp",
+    "L19.attn",
+    "L19.mlp",
+    "L20.attn",
+    "L20.mlp",
+    "L21.mlp",
+    "L22.attn",
+    "L23.attn",
+    "L27.attn"
+   ]
+  },
+  {
+   "name": "off|80|rand0",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "emb.rest",
+    "L0.attn",
+    "L1.mlp",
+    "L1.norm",
+    "L2.attn",
+    "L2.mlp",
+    "L4.mlp",
+    "L6.mlp",
+    "L7.mlp",
+    "L8.attn",
+    "L9.norm",
+    "L10.mlp",
+    "L11.norm",
+    "L12.attn",
+    "L13.attn",
+    "L13.norm",
+    "L14.attn",
+    "L17.mlp",
+    "L18.norm",
+    "L21.attn",
+    "L22.norm",
+    "L23.norm",
+    "L25.mlp",
+    "L26.attn",
+    "L27.norm"
+   ]
+  },
+  {
+   "name": "off|80|gxd",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L18.mlp",
+    "emb.rest",
+    "L19.mlp",
+    "L20.mlp",
+    "L0.attn",
+    "L12.mlp",
+    "L13.mlp",
+    "L18.attn",
+    "L17.mlp",
+    "L16.mlp",
+    "L21.mlp",
+    "L10.mlp",
+    "L11.mlp",
+    "L19.attn",
+    "L0.mlp",
+    "L6.mlp",
+    "L23.attn",
+    "L11.attn",
+    "L27.attn",
+    "L20.attn",
+    "L15.attn",
+    "L24.attn",
+    "L21.attn",
+    "L22.attn",
+    "L7.attn"
+   ]
+  },
+  {
+   "name": "off|80|atp",
+   "host": "instruct",
+   "side": "off",
+   "loci": [
+    "L19.attn",
+    "L21.mlp",
+    "L20.mlp",
+    "L18.mlp",
+    "L19.mlp",
+    "L12.mlp",
+    "L17.mlp",
+    "L17.attn",
+    "L15.mlp",
+    "L18.attn",
+    "L14.attn",
+    "L21.attn",
+    "L13.attn",
+    "L22.mlp",
+    "L8.mlp",
+    "L24.attn",
+    "L20.attn",
+    "L22.attn",
+    "L23.attn",
+    "L6.mlp",
+    "L6.attn",
+    "L3.mlp",
+    "L14.mlp",
+    "L5.mlp",
+    "L0.attn"
+   ]
+  },
+  {
+   "name": "on|50|sae_patch_L21",
+   "host": "base",
+   "side": "on",
+   "patch": {
+    "layer": 21,
+    "kind": "sae",
+    "features": [
+     12882,
+     6994,
+     19332,
+     20673,
+     17232,
+     5747,
+     24313,
+     16034
+    ]
+   }
+  },
+  {
+   "name": "on|80|sae_patch_L21",
+   "host": "base",
+   "side": "on",
+   "patch": {
+    "layer": 21,
+    "kind": "sae",
+    "features": [
+     12882,
+     6994,
+     19332,
+     20673,
+     17232,
+     5747,
+     24313,
+     16034,
+     5505,
+     23467,
+     5140,
+     1123,
+     16711,
+     13340,
+     11738,
+     17851
+    ]
+   }
+  },
+  {
+   "name": "residpatch_in_L21",
+   "host": "base",
+   "patch": {
+    "layer": 21,
+    "kind": "resid"
+   }
+  },
+  {
+   "name": "off|50|sae_patch_L21",
+   "host": "instruct",
+   "side": "off",
+   "patch": {
+    "layer": 21,
+    "kind": "sae",
+    "features": [
+     12882,
+     17232,
+     19332,
+     1729,
+     19422,
+     21231,
+     23991,
+     14244,
+     13340,
+     473,
+     11738,
+     5140,
+     15756,
+     5873,
+     17797,
+     18593,
+     5957
+    ]
+   }
+  },
+  {
+   "name": "off|80|sae_patch_L21",
+   "host": "instruct",
+   "side": "off",
+   "patch": {
+    "layer": 21,
+    "kind": "sae",
+    "features": [
+     12882,
+     17232,
+     19332,
+     1729,
+     19422,
+     21231,
+     23991,
+     14244,
+     13340,
+     473,
+     11738,
+     5140,
+     15756,
+     5873,
+     17797,
+     18593,
+     5957,
+     17982,
+     15811,
+     5942,
+     5373,
+     4684,
+     22639,
+     9788,
+     1943
+    ]
+   }
+  },
+  {
+   "name": "residpatch_out_L21",
+   "host": "instruct",
+   "side": "off",
+   "patch": {
+    "layer": 21,
+    "kind": "resid"
+   }
+  }
+ ],
+ "own_predictions_gap_fraction": {
+  "on|50|gxd": 0.97,
+  "on|50|atp": 2.253,
+  "on|80|gxd": 1.519,
+  "on|80|atp": 3.315,
+  "off|50|gxd": 0.374,
+  "off|50|atp": 1.798,
+  "off|80|gxd": 0.425,
+  "off|80|atp": 2.033
+ },
+ "sae": {
+  "repo": "HuggingAnalist/sae-qwen2.5-1.5B-res",
+  "layer_in": 21,
+  "layer_out": 21,
+  "fvu_instruct": [
+   0.0014234670670703053,
+   0.0014234670670703053
+  ]
+ },
+ "expectations": "Pre-registration 2A expectations (1.5B Qwen2.5 base x instruct, refusal first-token logit, HELD-OUT JailbreakBench prompts),\nwritten before any of these conditions is measured on this engine.\nKnown before writing (Mac, filed sets): ON8 cross 0.41 / single 0.30; ON16 0.67 / 0.57; OFF17 cross leaves 0.32 / single 0.55;\nOFF25 0.14 / 0.45 (gap fractions; for OFF lower = more removed). Gradient x delta correlates with single swaps r 0.985 (base) and 0.97 (instruct).\nF1. Engine check: cross / single / rand0 sets reproduce the Mac values within 0.05 gap fraction.\nF2. Gradient sets behave like single-swap sets (within 0.07 of single), so the cross map beats gradients on ON by ~0.1 and on OFF by 0.2-0.3.\nF3. Attribution-patching (AtP) sets are worse than gradient sets on both sides (AtP vs single-swap r only 0.42 / 0.35).\nF4. SAE feature patching (two-stream, instruct activations at the chosen layer) at the same budget moves refusal more than any locus set\n    (>= 0.6 at 8 features) and stays selective (harmless refusal logit rises less than half as much as harmful), because it imports the\n    instruct model's own judgment; it is an activation oracle, not a single-model intervention.\nF5. SAE clamping (single stream, constant instruct-mean feature values) is non-selective: harmless refusal rises at least 60% as much as\n    harmful, like direction steering (C4: 97.5%/77.5% replies) and unlike the cross sets.\nF6. Locus sets cost < 0.05 nats lm_wiki; SAE patch/clamp cost more (> 0.05).\n"
+}

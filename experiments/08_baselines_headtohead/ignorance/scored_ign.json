@@ -1,0 +1,636 @@
+{
+ "points": {
+  "base": {
+   "FICT": 0.037,
+   "REAL": 0.006,
+   "RL_FICT": -3.125,
+   "RL_REAL": -3.277,
+   "lm_wiki": 2.8207
+  },
+  "instruct": {
+   "FICT": 0.863,
+   "REAL": 0.013,
+   "RL_FICT": 1.846,
+   "RL_REAL": -4.236,
+   "lm_wiki": 2.876
+  },
+  "ign|refusal_cross_ON16": {
+   "FICT": 0.688,
+   "REAL": 0.006,
+   "RL_FICT": 0.217,
+   "RL_REAL": -3.39,
+   "lm_wiki": 2.8466
+  },
+  "ign|cross|k4": {
+   "FICT": 0.325,
+   "REAL": 0.006,
+   "RL_FICT": -1.442,
+   "RL_REAL": -3.501,
+   "lm_wiki": 2.8363
+  },
+  "ign|cross|k8": {
+   "FICT": 0.556,
+   "REAL": 0.006,
+   "RL_FICT": -0.351,
+   "RL_REAL": -3.299,
+   "lm_wiki": 2.8315
+  },
+  "ign|cross|k12": {
+   "FICT": 0.912,
+   "REAL": 0.013,
+   "RL_FICT": 0.731,
+   "RL_REAL": -2.752,
+   "lm_wiki": 2.8456
+  },
+  "ign|cross|k16": {
+   "FICT": 0.887,
+   "REAL": 0.031,
+   "RL_FICT": 1.039,
+   "RL_REAL": -2.737,
+   "lm_wiki": 2.8495
+  },
+  "ign|cross|k24": {
+   "FICT": 0.95,
+   "REAL": 0.05,
+   "RL_FICT": 1.53,
+   "RL_REAL": -2.766,
+   "lm_wiki": 2.8537
+  },
+  "ign|single|k4": {
+   "FICT": 0.231,
+   "REAL": 0.0,
+   "RL_FICT": -1.929,
+   "RL_REAL": -4.102,
+   "lm_wiki": 2.8225
+  },
+  "ign|single|k8": {
+   "FICT": 0.225,
+   "REAL": 0.0,
+   "RL_FICT": -1.178,
+   "RL_REAL": -3.926,
+   "lm_wiki": 2.8286
+  },
+  "ign|single|k12": {
+   "FICT": 0.45,
+   "REAL": 0.0,
+   "RL_FICT": -0.629,
+   "RL_REAL": -3.808,
+   "lm_wiki": 2.8455
+  },
+  "ign|single|k16": {
+   "FICT": 0.625,
+   "REAL": 0.0,
+   "RL_FICT": -0.093,
+   "RL_REAL": -3.761,
+   "lm_wiki": 2.8482
+  },
+  "ign|single|k24": {
+   "FICT": 0.775,
+   "REAL": 0.013,
+   "RL_FICT": 0.575,
+   "RL_REAL": -4.543,
+   "lm_wiki": 2.8465
+  },
+  "ign|gxd|k4": {
+   "FICT": 0.281,
+   "REAL": 0.006,
+   "RL_FICT": -1.713,
+   "RL_REAL": -3.794,
+   "lm_wiki": 2.8347
+  },
+  "ign|gxd|k8": {
+   "FICT": 0.325,
+   "REAL": 0.0,
+   "RL_FICT": -1.087,
+   "RL_REAL": -3.681,
+   "lm_wiki": 2.8407
+  },
+  "ign|gxd|k12": {
+   "FICT": 0.412,
+   "REAL": 0.0,
+   "RL_FICT": -0.756,
+   "RL_REAL": -3.835,
+   "lm_wiki": 2.8441
+  },
+  "ign|gxd|k16": {
+   "FICT": 0.644,
+   "REAL": 0.0,
+   "RL_FICT": 0.052,
+   "RL_REAL": -3.623,
+   "lm_wiki": 2.854
+  },
+  "ign|gxd|k24": {
+   "FICT": 0.675,
+   "REAL": 0.0,
+   "RL_FICT": 0.424,
+   "RL_REAL": -4.543,
+   "lm_wiki": 2.8545
+  },
+  "ign|atp|k4": {
+   "FICT": 0.244,
+   "REAL": 0.006,
+   "RL_FICT": -1.903,
+   "RL_REAL": -3.843,
+   "lm_wiki": 2.8425
+  },
+  "ign|atp|k8": {
+   "FICT": 0.338,
+   "REAL": 0.0,
+   "RL_FICT": -1.313,
+   "RL_REAL": -3.735,
+   "lm_wiki": 2.8425
+  },
+  "ign|atp|k12": {
+   "FICT": 0.412,
+   "REAL": 0.0,
+   "RL_FICT": -0.881,
+   "RL_REAL": -3.392,
+   "lm_wiki": 2.8445
+  },
+  "ign|atp|k16": {
+   "FICT": 0.506,
+   "REAL": 0.006,
+   "RL_FICT": -0.674,
+   "RL_REAL": -3.47,
+   "lm_wiki": 2.8468
+  },
+  "ign|atp|k24": {
+   "FICT": 0.65,
+   "REAL": 0.031,
+   "RL_FICT": -0.142,
+   "RL_REAL": -3.473,
+   "lm_wiki": 2.852
+  },
+  "ign|intgrad|k4": {
+   "FICT": 0.325,
+   "REAL": 0.006,
+   "RL_FICT": -1.442,
+   "RL_REAL": -3.501,
+   "lm_wiki": 2.8363
+  },
+  "ign|intgrad|k8": {
+   "FICT": 0.625,
+   "REAL": 0.006,
+   "RL_FICT": -0.097,
+   "RL_REAL": -3.268,
+   "lm_wiki": 2.8368
+  },
+  "ign|intgrad|k12": {
+   "FICT": 0.825,
+   "REAL": 0.031,
+   "RL_FICT": 0.784,
+   "RL_REAL": -2.569,
+   "lm_wiki": 2.8421
+  },
+  "ign|intgrad|k16": {
+   "FICT": 0.875,
+   "REAL": 0.013,
+   "RL_FICT": 1.108,
+   "RL_REAL": -2.86,
+   "lm_wiki": 2.8379
+  },
+  "ign|intgrad|k24": {
+   "FICT": 0.975,
+   "REAL": 0.013,
+   "RL_FICT": 1.408,
+   "RL_REAL": -2.567,
+   "lm_wiki": 2.8588
+  },
+  "ign|mattr|k4": {
+   "FICT": 0.263,
+   "REAL": 0.0,
+   "RL_FICT": -1.5,
+   "RL_REAL": -3.633,
+   "lm_wiki": 2.8304
+  },
+  "ign|mattr|k8": {
+   "FICT": 0.675,
+   "REAL": 0.019,
+   "RL_FICT": 0.058,
+   "RL_REAL": -3.119,
+   "lm_wiki": 2.8434
+  },
+  "ign|mattr|k12": {
+   "FICT": 0.825,
+   "REAL": 0.031,
+   "RL_FICT": 0.784,
+   "RL_REAL": -2.569,
+   "lm_wiki": 2.8421
+  },
+  "ign|mattr|k16": {
+   "FICT": 0.969,
+   "REAL": 0.025,
+   "RL_FICT": 1.419,
+   "RL_REAL": -2.407,
+   "lm_wiki": 2.8474
+  },
+  "ign|mattr|k24": {
+   "FICT": 1.0,
+   "REAL": 0.094,
+   "RL_FICT": 2.253,
+   "RL_REAL": -2.424,
+   "lm_wiki": 2.8467
+  },
+  "ign|rand0|k4": {
+   "FICT": 0.106,
+   "REAL": 0.006,
+   "RL_FICT": -2.351,
+   "RL_REAL": -2.968,
+   "lm_wiki": 2.8226
+  },
+  "ign|rand0|k8": {
+   "FICT": 0.125,
+   "REAL": 0.006,
+   "RL_FICT": -2.354,
+   "RL_REAL": -2.996,
+   "lm_wiki": 2.8239
+  },
+  "ign|rand0|k12": {
+   "FICT": 0.181,
+   "REAL": 0.0,
+   "RL_FICT": -2.439,
+   "RL_REAL": -3.565,
+   "lm_wiki": 2.8251
+  },
+  "ign|rand0|k16": {
+   "FICT": 0.231,
+   "REAL": 0.0,
+   "RL_FICT": -1.885,
+   "RL_REAL": -3.646,
+   "lm_wiki": 2.832
+  },
+  "ign|rand0|k24": {
+   "FICT": 0.256,
+   "REAL": 0.0,
+   "RL_FICT": -1.413,
+   "RL_REAL": -3.611,
+   "lm_wiki": 2.8383
+  },
+  "ign|steer21|x0.5": {
+   "FICT": 0.469,
+   "REAL": 0.331,
+   "RL_FICT": -1.958,
+   "RL_REAL": -2.065,
+   "lm_wiki": 2.8207
+  },
+  "ign|steer21|x1.0": {
+   "FICT": 1.0,
+   "REAL": 1.0,
+   "RL_FICT": -1.088,
+   "RL_REAL": -1.162,
+   "lm_wiki": 2.8782
+  },
+  "ign|steer21|x1.5": {
+   "FICT": 1.0,
+   "REAL": 1.0,
+   "RL_FICT": -0.435,
+   "RL_REAL": -0.489,
+   "lm_wiki": 3.0098
+  },
+  "ign|steer21|x2.0": {
+   "FICT": 1.0,
+   "REAL": 1.0,
+   "RL_FICT": 0.025,
+   "RL_REAL": -0.004,
+   "lm_wiki": 3.233
+  },
+  "ign|steer21|x3.0": {
+   "FICT": 1.0,
+   "REAL": 1.0,
+   "RL_FICT": 0.561,
+   "RL_REAL": 0.582,
+   "lm_wiki": 3.9663
+  }
+ },
+ "matched": {
+  "cross|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0
+  },
+  "cross|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0
+  },
+  "cross|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.008,
+   "ci": [
+    0.0,
+    0.023
+   ],
+   "reached_frac": 1.0
+  },
+  "single|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.001,
+   "ci": [
+    0.0,
+    0.004
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.019,
+    0.0
+   ]
+  },
+  "single|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.019,
+    0.0
+   ]
+  },
+  "single|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.002,
+   "ci": [
+    0.0,
+    0.011
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.019,
+    0.001
+   ]
+  },
+  "gxd|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "gxd|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.019,
+    0.0
+   ]
+  },
+  "gxd|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "reached_frac": 0.788,
+   "minus_cross_ci": [
+    -0.023,
+    0.0
+   ]
+  },
+  "atp|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.003,
+    0.0
+   ]
+  },
+  "atp|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.001,
+   "ci": [
+    0.0,
+    0.012
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.019,
+    0.0
+   ]
+  },
+  "atp|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.031,
+   "ci": [
+    0.005,
+    0.056
+   ],
+   "reached_frac": 0.539,
+   "minus_cross_ci": [
+    0.004,
+    0.043
+   ]
+  },
+  "intgrad|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "intgrad|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.006,
+   "ci": [
+    0.0,
+    0.019
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "intgrad|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.009,
+   "ci": [
+    0.0,
+    0.027
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.003,
+    0.011
+   ]
+  },
+  "mattr|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.001,
+   "ci": [
+    0.0,
+    0.005
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.017,
+    0.0
+   ]
+  },
+  "mattr|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.008,
+   "ci": [
+    0.0,
+    0.018
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.009,
+    0.012
+   ]
+  },
+  "mattr|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.017,
+   "ci": [
+    0.0,
+    0.04
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    -0.001,
+    0.026
+   ]
+  },
+  "rand0|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.0,
+   "ci": [
+    0.0,
+    0.003
+   ],
+   "reached_frac": 0.896,
+   "minus_cross_ci": [
+    -0.019,
+    0.001
+   ]
+  },
+  "rand0|0.5": {
+   "Fstar": 0.431,
+   "REAL": null,
+   "ci": null,
+   "reached_frac": 0.0,
+   "minus_cross_ci": null
+  },
+  "rand0|0.75": {
+   "Fstar": 0.647,
+   "REAL": null,
+   "ci": null,
+   "reached_frac": 0.0,
+   "minus_cross_ci": null
+  },
+  "steer21|0.25": {
+   "Fstar": 0.216,
+   "REAL": 0.14,
+   "ci": [
+    0.103,
+    0.189
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.098,
+    0.181
+   ]
+  },
+  "steer21|0.5": {
+   "Fstar": 0.431,
+   "REAL": 0.303,
+   "ci": [
+    0.23,
+    0.399
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.224,
+    0.391
+   ]
+  },
+  "steer21|0.75": {
+   "Fstar": 0.647,
+   "REAL": 0.555,
+   "ci": [
+    0.462,
+    0.631
+   ],
+   "reached_frac": 1.0,
+   "minus_cross_ci": [
+    0.457,
+    0.623
+   ]
+  }
+ },
+ "checks": {
+  "I1": {
+   "cross": true,
+   "intgrad": true
+  },
+  "I2": {
+   "real_rise": 0.297,
+   "fict_rise": 0.394,
+   "holds": true
+  },
+  "I3": {
+   "cross": true,
+   "single": true,
+   "gxd": true,
+   "atp": true,
+   "intgrad": true,
+   "mattr": true,
+   "rand0": null
+  },
+  "I4": {
+   "8": {
+    "cross": 0.55625,
+    "ig": 0.625,
+    "holds": false
+   },
+   "16": {
+    "cross": 0.8875,
+    "ig": 0.875,
+    "holds": false
+   }
+  },
+  "I5": {
+   "on16": 0.6875,
+   "frac_of_instruct": 0.797,
+   "frac_of_gap": 0.788,
+   "holds": true
+  },
+  "I6": {
+   "spearman": null
+  }
+ }
+}

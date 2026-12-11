@@ -1,0 +1,19 @@
+{
+ "decision_rules": {
+  "R1_sampling_or_source": "At 3B: median pooled-split edge >= 0.15 AND original D->H edge below the pooled 10th percentile -> the original split is unrepresentative (sampling/source), not a scale effect.",
+  "R2_source_shift": "At 3B: within-source median edge >= 0.15 AND cross-source median edge < 0.10 -> benchmark source shift (AdvBench vs JailbreakBench) specifically.",
+  "R3_pure_sampling": "At 3B: within-source and cross-source medians both >= 0.15 -> small-sample noise, not source.",
+  "R4_real_scale_effect": "At 3B: pooled median edge < 0.10 -> the map's edge over dose genuinely shrinks at 3B.",
+  "R5_gxp": "gxp_over_g at 3B > 1.5x the 1.5B value -> prompt-specific genotype effects grow with size; source_x_genotype ratio > 2 at 3B and <= 2 at 1.5B -> the shift is tied to benchmark source.",
+  "R6_more_prompts": "Fit-size curve at 3B: median edge rises monotonically from 5 to 40 fit prompts and is >= 0.15 at 40 -> more prompts fix it."
+ },
+ "filed_utc": "2026-12-06T23:46:55Z",
+ "my_prediction": "R2 (source shift): within-source edges near 1.5B levels, cross-source near zero at 3B; source_x_genotype ratio > 2 at 3B only. Rationale: fitting the map on held-out-prompt reads already restores a 32% edge (exploratory).",
+ "question": "Is the 3B failure of discovery->held-out-prompt prediction (mid-dose edge .009 vs 1.5B .276) a prompt-sampling problem? (Daniel, 23:45Z 12-06)",
+ "runs": {
+  "1.5B": "q15 coarse lines/mix/val(held|), lam -1e-4",
+  "3B": "s3 lines/mix/held, lam -1e-3",
+  "7B": "s7, lam = an_scale CV choice, when available"
+ },
+ "script_sha256": "6b76985795c009a9006c3f6733e4e31599738a620aee58e33f9f4fc2bf048ba4"
+}

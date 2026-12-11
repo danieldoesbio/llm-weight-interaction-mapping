@@ -1,0 +1,13 @@
+{
+ "title": "Addendum 1: out-of-sample test of the family-difference account on a fourth family, SmolLM2-1.7B base x Instruct",
+ "embeds_prereg_sha256": "f37d1c6354acfb1f655049fc9a0022227d540a77425f8a95f2a0a0be54eee92d",
+ "filed_utc": "2026-12-06T18:40:31Z",
+ "status_at_filing": "Measured for SmolLM2-1.7B so far: parents and single whole-layer knock-ins/knock-outs (kolines) only. No depth line (lo|c, hi|c) measured. Account built post hoc on Qwen/Falcon/OLMo: (1) shallow cuts split a redundant early gate (I<0); (2) content synergy (I with the final-state RMS held fixed across the 2x2) scales with single-layer knock-out sum KO (Falcon .07 -> ~0.0, Qwen .54 -> .235, OLMo .95 -> .60; fit I_fix ~ 0.68*KO - 0.05); (3) extra synergy from the final-norm gain (own minus fixed I at the peak) scales with base/instruct final RMS ratio r (~0.19*(r-1); Falcon r 1.80 -> +.16, Qwen 1.26 -> +.05, OLMo 1.12 -> -.02).",
+ "smol_inputs": {"KO_sum": 1.16, "KI_sum": 1.56, "rms_ratio": 1.45, "gap_logits": 3.15, "L": 24},
+ "predictions": {
+  "S1_shape": "Trait rel I(c) (harm D and H pooled, 80 prompts) <= 0.05 at c = 0, and the positive peak lies at c in 7..16 (30-70% depth).",
+  "S2_content": "Fixed-RMS peak rel I >= 0.40 (point prediction 0.6-0.7 from the fit, capped by OLMo-like saturation). Falsifier for the redundancy account: < 0.25.",
+  "S3_gain": "Own minus fixed rel I at the own-trait peak cut in [0.02, 0.16] (point 0.09).",
+  "S4_rank": "Peak trait rel I ranks SmolLM2 >= Qwen (0.27) and > Falcon (0.16)."
+ }
+}

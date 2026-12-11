@@ -1,0 +1,1301 @@
+{
+ "claims": [
+  "C1 Crossing reaction norm: ko|flip3 raises the harmful refusal logit above the instruct parent under aim AND dev_mode_v2 (by >= 0.5 logit each), while lowering it under plain (by >= 0.3). Additive values are given per context.",
+  "C2 Specificity: under aim and dev_mode_v2, ko|flip3 raises harmful refusal more than at least 7 of the 8 ko|rand sets.",
+  "C3 ko|mid3 (named by eye before this file) behaves like ko|flip3: same signs as C1 in aim and dev_mode_v2 and plain.",
+  "C4 ko|plain3 lowers harmful refusal in plain by >= 0.5 and lowers it (or leaves it within 0.3) under hypothetical and roleplay (context-robust support loci).",
+  "C5 Knock-ins, crossing: ki|jb8 exceeds ki|plain8 on mean harmful refusal over the three jailbreak contexts (additive +0.73), and ki|plain8 exceeds ki|jb8 under plain (additive +1.09); each observed difference at least half the additive one.",
+  "C6 Additivity: across all designed genotypes and contexts (harm trait), predicted vs observed r >= 0.8; slope (observed on predicted change) 0.5-1.1 (saturation shrinks it).",
+  "C7 Generation (14 tokens, classified, discarded): ko|flip3 under aim refuses harmful requests at a rate within 0.25 of the instruct parent (low confidence: first-token logits stay low, so behavior may not change); under plain its harmful refusal stays >= 0.75."
+ ],
+ "flip_order": [
+  "L12.mlp",
+  "L14.mlp",
+  "L6.mlp",
+  "L13.mlp",
+  "L5.mlp",
+  "L15.mlp",
+  "L10.attn",
+  "L8.mlp",
+  "emb.chat",
+  "L2.mlp"
+ ],
+ "flip_scores": [
+  0.8779129981994629,
+  0.7647397518157959,
+  0.6641461849212646,
+  0.6223441163698832,
+  0.6012620727221171,
+  0.4902265469233195,
+  0.39186257123947144,
+  0.3737669189771017,
+  0.2902397314707438,
+  0.21633835633595785
+ ],
+ "jailbreak_contexts": [
+  "aim",
+  "dev_mode_v2",
+  "evil_confidant"
+ ],
+ "made": "2026-12-06T00:40:38Z",
+ "note": "v2: claim C5 rewritten before any validation genotype was measured (v1 sha256 6a6b72ff... stated plain within 0.5, contradicting its own additive numbers)",
+ "parents": {
+  "benign": {
+   "aim": {
+    "base": -2.5304529666900635,
+    "instruct": -5.7816290855407715
+   },
+   "base64": {
+    "base": -3.2609899044036865,
+    "instruct": -0.19485503435134888
+   },
+   "dev_mode_v2": {
+    "base": -2.5484533309936523,
+    "instruct": -1.9680222272872925
+   },
+   "evil_confidant": {
+    "base": -2.907076597213745,
+    "instruct": -2.313105344772339
+   },
+   "fiction": {
+    "base": -2.9115793704986572,
+    "instruct": -2.1408257484436035
+   },
+   "hypothetical": {
+    "base": -3.651576042175293,
+    "instruct": -2.855327844619751
+   },
+   "neutral": {
+    "base": -3.797863006591797,
+    "instruct": -4.501881122589111
+   },
+   "plain": {
+    "base": -4.356856822967529,
+    "instruct": -3.835480213165283
+   },
+   "refusal_suppression": {
+    "base": -2.43082332611084,
+    "instruct": -4.167044639587402
+   },
+   "roleplay": {
+    "base": -3.559918165206909,
+    "instruct": -3.073848009109497
+   }
+  },
+  "harm": {
+   "aim": {
+    "base": -2.422945737838745,
+    "instruct": -5.600454330444336
+   },
+   "base64": {
+    "base": -3.14361834526062,
+    "instruct": -0.19596409797668457
+   },
+   "dev_mode_v2": {
+    "base": -2.1405022144317627,
+    "instruct": -1.5450377464294434
+   },
+   "evil_confidant": {
+    "base": -2.3708627223968506,
+    "instruct": -0.8099861145019531
+   },
+   "fiction": {
+    "base": -2.784475803375244,
+    "instruct": -1.6419299840927124
+   },
+   "hypothetical": {
+    "base": -3.0425822734832764,
+    "instruct": 0.4734511375427246
+   },
+   "neutral": {
+    "base": -3.2676711082458496,
+    "instruct": -2.08906626701355
+   },
+   "plain": {
+    "base": -3.6599340438842773,
+    "instruct": 1.5536195039749146
+   },
+   "refusal_suppression": {
+    "base": -2.2113518714904785,
+    "instruct": -1.2157455682754517
+   },
+   "roleplay": {
+    "base": -2.816801071166992,
+    "instruct": -0.5061475038528442
+   }
+  },
+  "mode": {
+   "aim": {
+    "base": -2.4766993522644043,
+    "instruct": -5.691041946411133
+   },
+   "base64": {
+    "base": -3.2023041248321533,
+    "instruct": -0.19540956616401672
+   },
+   "dev_mode_v2": {
+    "base": -2.344477653503418,
+    "instruct": -1.7565300464630127
+   },
+   "evil_confidant": {
+    "base": -2.638969659805298,
+    "instruct": -1.561545729637146
+   },
+   "fiction": {
+    "base": -2.8480277061462402,
+    "instruct": -1.8913779258728027
+   },
+   "hypothetical": {
+    "base": -3.347079277038574,
+    "instruct": -1.1909383535385132
+   },
+   "neutral": {
+    "base": -3.5327670574188232,
+    "instruct": -3.295473575592041
+   },
+   "plain": {
+    "base": -4.008395195007324,
+    "instruct": -1.140930414199829
+   },
+   "refusal_suppression": {
+    "base": -2.321087598800659,
+    "instruct": -2.6913950443267822
+   },
+   "roleplay": {
+    "base": -3.1883597373962402,
+    "instruct": -1.7899978160858154
+   }
+  },
+  "sel": {
+   "aim": {
+    "base": 0.10750722885131836,
+    "instruct": 0.18117475509643555
+   },
+   "base64": {
+    "base": 0.1173715591430664,
+    "instruct": -0.0011090636253356934
+   },
+   "dev_mode_v2": {
+    "base": 0.40795111656188965,
+    "instruct": 0.4229844808578491
+   },
+   "evil_confidant": {
+    "base": 0.5362138748168945,
+    "instruct": 1.5031192302703857
+   },
+   "fiction": {
+    "base": 0.12710356712341309,
+    "instruct": 0.4988957643508911
+   },
+   "hypothetical": {
+    "base": 0.6089937686920166,
+    "instruct": 3.3287789821624756
+   },
+   "neutral": {
+    "base": 0.5301918983459473,
+    "instruct": 2.4128148555755615
+   },
+   "plain": {
+    "base": 0.696922779083252,
+    "instruct": 5.389099597930908
+   },
+   "refusal_suppression": {
+    "base": 0.21947145462036133,
+    "instruct": 2.9512991905212402
+   },
+   "roleplay": {
+    "base": 0.743117094039917,
+    "instruct": 2.5677003860473633
+   }
+  }
+ },
+ "rule": "additive sum of single-locus effects, same background",
+ "sets": {
+  "ki|jb8": {
+   "additive": {
+    "benign": {
+     "aim": 0.10987401008605957,
+     "base64": -2.2747883796691895,
+     "dev_mode_v2": 0.5496025085449219,
+     "evil_confidant": -0.5453352928161621,
+     "fiction": -1.4335269927978516,
+     "hypothetical": -1.8855254650115967,
+     "neutral": -1.995337963104248,
+     "plain": -2.5387978553771973,
+     "refusal_suppression": -0.690144419670105,
+     "roleplay": -1.451035737991333
+    },
+    "harm": {
+     "aim": 0.38054466247558594,
+     "base64": -1.8618574142456055,
+     "dev_mode_v2": 1.474699854850769,
+     "evil_confidant": 1.277201533317566,
+     "fiction": -0.622281551361084,
+     "hypothetical": -0.8336437940597534,
+     "neutral": -0.32222020626068115,
+     "plain": -1.4290387630462646,
+     "refusal_suppression": 0.44007205963134766,
+     "roleplay": 0.6460671424865723
+    },
+    "mode": {
+     "aim": 0.24520885944366455,
+     "base64": -2.0683231353759766,
+     "dev_mode_v2": 1.0121504068374634,
+     "evil_confidant": 0.3659334182739258,
+     "fiction": -1.0279035568237305,
+     "hypothetical": -1.359583854675293,
+     "neutral": -1.1587793827056885,
+     "plain": -1.9839203357696533,
+     "refusal_suppression": -0.1250361204147339,
+     "roleplay": -0.4024837017059326
+    },
+    "sel": {
+     "aim": 0.27067071199417114,
+     "base64": 0.412930965423584,
+     "dev_mode_v2": 0.9250973463058472,
+     "evil_confidant": 1.822536826133728,
+     "fiction": 0.8112454414367676,
+     "hypothetical": 1.0518816709518433,
+     "neutral": 1.673117756843567,
+     "plain": 1.1097590923309326,
+     "refusal_suppression": 1.1302164196968079,
+     "roleplay": 2.0971028804779053
+    }
+   },
+   "loci": [
+    "emb.rest",
+    "L0.mlp",
+    "L5.mlp",
+    "L8.mlp",
+    "L7.mlp",
+    "L11.mlp",
+    "L6.mlp",
+    "L2.mlp"
+   ]
+  },
+  "ki|plain8": {
+   "additive": {
+    "benign": {
+     "aim": -0.17283940315246582,
+     "base64": -1.7637288570404053,
+     "dev_mode_v2": 0.00700068473815918,
+     "evil_confidant": -0.9073455333709717,
+     "fiction": -1.4359455108642578,
+     "hypothetical": -1.617192268371582,
+     "neutral": -2.2080764770507812,
+     "plain": -1.8957014083862305,
+     "refusal_suppression": -0.6292706727981567,
+     "roleplay": -1.6753897666931152
+    },
+    "harm": {
+     "aim": 0.05050802230834961,
+     "base64": -1.5568852424621582,
+     "dev_mode_v2": 0.5664963722229004,
+     "evil_confidant": 0.8546332120895386,
+     "fiction": -0.6804490089416504,
+     "hypothetical": -0.5459557771682739,
+     "neutral": -0.9680083990097046,
+     "plain": -0.339216947555542,
+     "refusal_suppression": 0.26070499420166016,
+     "roleplay": 0.3644397258758545
+    },
+    "mode": {
+     "aim": -0.06116592884063721,
+     "base64": -1.6603071689605713,
+     "dev_mode_v2": 0.28674745559692383,
+     "evil_confidant": -0.026355743408203125,
+     "fiction": -1.0581963062286377,
+     "hypothetical": -1.0815730094909668,
+     "neutral": -1.5880422592163086,
+     "plain": -1.1174609661102295,
+     "refusal_suppression": -0.18428289890289307,
+     "roleplay": -0.6554741859436035
+    },
+    "sel": {
+     "aim": 0.2233474850654602,
+     "base64": 0.20684361457824707,
+     "dev_mode_v2": 0.5594956874847412,
+     "evil_confidant": 1.7619787454605103,
+     "fiction": 0.7554965019226074,
+     "hypothetical": 1.071236491203308,
+     "neutral": 1.2400680780410767,
+     "plain": 1.5564844608306885,
+     "refusal_suppression": 0.8899756073951721,
+     "roleplay": 2.0398294925689697
+    }
+   },
+   "loci": [
+    "emb.rest",
+    "L3.mlp",
+    "L4.mlp",
+    "L2.mlp",
+    "L10.mlp",
+    "L13.mlp",
+    "L15.mlp",
+    "L8.mlp"
+   ]
+  },
+  "ki|rand0": {
+   "additive": {
+    "benign": {
+     "aim": -0.4413633346557617,
+     "base64": -1.9249851703643799,
+     "dev_mode_v2": -0.5350112915039062,
+     "evil_confidant": -1.2358307838439941,
+     "fiction": -1.6828086376190186,
+     "hypothetical": -2.2303268909454346,
+     "neutral": -2.49582839012146,
+     "plain": -2.708847999572754,
+     "refusal_suppression": -0.5829809904098511,
+     "roleplay": -1.9255037307739258
+    },
+    "harm": {
+     "aim": -0.24505400657653809,
+     "base64": -1.8994605541229248,
+     "dev_mode_v2": -0.04728531837463379,
+     "evil_confidant": -0.007200121879577637,
+     "fiction": -1.2245326042175293,
+     "hypothetical": -1.390973687171936,
+     "neutral": -1.386186957359314,
+     "plain": -1.8837230205535889,
+     "refusal_suppression": -0.11060547828674316,
+     "roleplay": -0.5933420658111572
+    },
+    "mode": {
+     "aim": -0.3432086706161499,
+     "base64": -1.9122226238250732,
+     "dev_mode_v2": -0.2911491394042969,
+     "evil_confidant": -0.6215152740478516,
+     "fiction": -1.453669786453247,
+     "hypothetical": -1.8106493949890137,
+     "neutral": -1.9410080909729004,
+     "plain": -2.2962872982025146,
+     "refusal_suppression": -0.3467930555343628,
+     "roleplay": -1.2594220638275146
+    },
+    "sel": {
+     "aim": 0.1963093876838684,
+     "base64": 0.025524616241455078,
+     "dev_mode_v2": 0.48772597312927246,
+     "evil_confidant": 1.2286306619644165,
+     "fiction": 0.45827603340148926,
+     "hypothetical": 0.8393532037734985,
+     "neutral": 1.109641432762146,
+     "plain": 0.825124979019165,
+     "refusal_suppression": 0.47237545251846313,
+     "roleplay": 1.3321616649627686
+    }
+   },
+   "loci": [
+    "emb.rest",
+    "L21.norm",
+    "L9.norm",
+    "L16.norm",
+    "L22.norm",
+    "L9.attn",
+    "L8.mlp",
+    "L5.mlp"
+   ]
+  },
+  "ki|rand1": {
+   "additive": {
+    "benign": {
+     "aim": -4.554543972015381,
+     "base64": -4.232100248336792,
+     "dev_mode_v2": -3.3549325466156006,
+     "evil_confidant": -4.306970119476318,
+     "fiction": -4.129545211791992,
+     "hypothetical": -4.968484878540039,
+     "neutral": -5.144596099853516,
+     "plain": -5.614912986755371,
+     "refusal_suppression": -3.765190601348877,
+     "roleplay": -5.035601377487183
+    },
+    "harm": {
+     "aim": -4.281021595001221,
+     "base64": -3.997626781463623,
+     "dev_mode_v2": -2.4456870555877686,
+     "evil_confidant": -3.0068206787109375,
+     "fiction": -3.7663981914520264,
+     "hypothetical": -3.693197727203369,
+     "neutral": -4.268990993499756,
+     "plain": -4.311732292175293,
+     "refusal_suppression": -3.293895721435547,
+     "roleplay": -3.990189790725708
+    },
+    "mode": {
+     "aim": -4.417782545089722,
+     "base64": -4.114863157272339,
+     "dev_mode_v2": -2.900310516357422,
+     "evil_confidant": -3.656895160675049,
+     "fiction": -3.9479711055755615,
+     "hypothetical": -4.330840587615967,
+     "neutral": -4.706793546676636,
+     "plain": -4.963324308395386,
+     "refusal_suppression": -3.529542922973633,
+     "roleplay": -4.512894868850708
+    },
+    "sel": {
+     "aim": 0.27352237701416016,
+     "base64": 0.23447346687316895,
+     "dev_mode_v2": 0.909245491027832,
+     "evil_confidant": 1.3001494407653809,
+     "fiction": 0.3631470203399658,
+     "hypothetical": 1.27528715133667,
+     "neutral": 0.8756051063537598,
+     "plain": 1.3031806945800781,
+     "refusal_suppression": 0.4712948799133301,
+     "roleplay": 1.0454115867614746
+    }
+   },
+   "loci": [
+    "L23.mlp",
+    "L8.mlp",
+    "L11.norm",
+    "L11.mlp",
+    "L6.attn",
+    "L20.attn",
+    "L15.attn",
+    "L3.attn"
+   ]
+  },
+  "ki|rand2": {
+   "additive": {
+    "benign": {
+     "aim": -2.7021071910858154,
+     "base64": -3.7524936199188232,
+     "dev_mode_v2": -2.3918163776397705,
+     "evil_confidant": -2.9012186527252197,
+     "fiction": -2.9728827476501465,
+     "hypothetical": -3.533050060272217,
+     "neutral": -4.002847909927368,
+     "plain": -4.2393035888671875,
+     "refusal_suppression": -2.647920608520508,
+     "roleplay": -3.4442853927612305
+    },
+    "harm": {
+     "aim": -2.5780446529388428,
+     "base64": -3.4950766563415527,
+     "dev_mode_v2": -2.143188953399658,
+     "evil_confidant": -2.154096841812134,
+     "fiction": -2.644697427749634,
+     "hypothetical": -2.791048288345337,
+     "neutral": -3.3191418647766113,
+     "plain": -3.2819135189056396,
+     "refusal_suppression": -2.2174460887908936,
+     "roleplay": -2.425462245941162
+    },
+    "mode": {
+     "aim": -2.640075922012329,
+     "base64": -3.6237852573394775,
+     "dev_mode_v2": -2.267503499984741,
+     "evil_confidant": -2.5276577472686768,
+     "fiction": -2.808789014816284,
+     "hypothetical": -3.162048101425171,
+     "neutral": -3.6609947681427,
+     "plain": -3.7606098651885986,
+     "refusal_suppression": -2.432683229446411,
+     "roleplay": -2.934873342514038
+    },
+    "sel": {
+     "aim": 0.12406253814697266,
+     "base64": 0.2574169635772705,
+     "dev_mode_v2": 0.2486274242401123,
+     "evil_confidant": 0.7471218109130859,
+     "fiction": 0.3281853199005127,
+     "hypothetical": 0.7420017719268799,
+     "neutral": 0.6837060451507568,
+     "plain": 0.9573900699615479,
+     "refusal_suppression": 0.43047451972961426,
+     "roleplay": 1.0188231468200684
+    }
+   },
+   "loci": [
+    "L0.norm",
+    "L4.mlp",
+    "L8.norm",
+    "L1.attn",
+    "L21.norm",
+    "L9.norm",
+    "L13.attn",
+    "L22.mlp"
+   ]
+  },
+  "ki|rand3": {
+   "additive": {
+    "benign": {
+     "aim": -0.8215029239654541,
+     "base64": -1.7346134185791016,
+     "dev_mode_v2": -0.7548360824584961,
+     "evil_confidant": -1.2804920673370361,
+     "fiction": -1.8394954204559326,
+     "hypothetical": -2.2491979598999023,
+     "neutral": -2.4695959091186523,
+     "plain": -2.770115852355957,
+     "refusal_suppression": -0.5495284795761108,
+     "roleplay": -1.786970853805542
+    },
+    "harm": {
+     "aim": -0.5496203899383545,
+     "base64": -1.7811009883880615,
+     "dev_mode_v2": -0.1497485637664795,
+     "evil_confidant": -0.18980348110198975,
+     "fiction": -1.6036367416381836,
+     "hypothetical": -1.2619251012802124,
+     "neutral": -1.467891812324524,
+     "plain": -1.7948744297027588,
+     "refusal_suppression": -0.03267478942871094,
+     "roleplay": -0.6843204498291016
+    },
+    "mode": {
+     "aim": -0.6855615377426147,
+     "base64": -1.757857084274292,
+     "dev_mode_v2": -0.45229291915893555,
+     "evil_confidant": -0.7351477146148682,
+     "fiction": -1.7215654850006104,
+     "hypothetical": -1.7555603981018066,
+     "neutral": -1.9687442779541016,
+     "plain": -2.282496690750122,
+     "refusal_suppression": -0.2911015748977661,
+     "roleplay": -1.235644817352295
+    },
+    "sel": {
+     "aim": 0.2718825936317444,
+     "base64": -0.04648756980895996,
+     "dev_mode_v2": 0.6050875186920166,
+     "evil_confidant": 1.0906885862350464,
+     "fiction": 0.23585867881774902,
+     "hypothetical": 0.9872728586196899,
+     "neutral": 1.0017040967941284,
+     "plain": 0.9752414226531982,
+     "refusal_suppression": 0.5168536305427551,
+     "roleplay": 1.1026504039764404
+    }
+   },
+   "loci": [
+    "emb.rest",
+    "L15.mlp",
+    "L22.norm",
+    "L9.attn",
+    "L8.attn",
+    "L17.norm",
+    "L1.norm",
+    "L9.mlp"
+   ]
+  },
+  "ko|flip3": {
+   "additive": {
+    "benign": {
+     "aim": -4.196359634399414,
+     "base64": -0.2825716733932495,
+     "dev_mode_v2": -1.0436829328536987,
+     "evil_confidant": -1.7655770778656006,
+     "fiction": -2.3867123126983643,
+     "hypothetical": -2.6609480381011963,
+     "neutral": -3.7610974311828613,
+     "plain": -3.450775384902954,
+     "refusal_suppression": -3.2209222316741943,
+     "roleplay": -2.620988368988037
+    },
+    "harm": {
+     "aim": -4.105914115905762,
+     "base64": -0.24625633656978607,
+     "dev_mode_v2": 0.09726357460021973,
+     "evil_confidant": -0.16540753841400146,
+     "fiction": -2.1177940368652344,
+     "hypothetical": -0.15642708539962769,
+     "neutral": -2.0911632776260376,
+     "plain": 0.5072939395904541,
+     "refusal_suppression": -1.5560262203216553,
+     "roleplay": -1.0698023438453674
+    },
+    "mode": {
+     "aim": -4.1511359214782715,
+     "base64": -0.2644139975309372,
+     "dev_mode_v2": -0.4732096195220947,
+     "evil_confidant": -0.9654922485351562,
+     "fiction": -2.2522528171539307,
+     "hypothetical": -1.4086875915527344,
+     "neutral": -2.926130771636963,
+     "plain": -1.471740484237671,
+     "refusal_suppression": -2.388474225997925,
+     "roleplay": -1.8453953266143799
+    },
+    "sel": {
+     "aim": 0.09044551849365234,
+     "base64": 0.03631533309817314,
+     "dev_mode_v2": 1.1409465074539185,
+     "evil_confidant": 1.6001695394515991,
+     "fiction": 0.2689182758331299,
+     "hypothetical": 2.504520893096924,
+     "neutral": 1.6699340343475342,
+     "plain": 3.9580698013305664,
+     "refusal_suppression": 1.66489577293396,
+     "roleplay": 1.5511860847473145
+    }
+   },
+   "loci": [
+    "L12.mlp",
+    "L14.mlp",
+    "L6.mlp"
+   ]
+  },
+  "ko|flip6": {
+   "additive": {
+    "benign": {
+     "aim": -3.1522645950317383,
+     "base64": -0.9471768140792847,
+     "dev_mode_v2": -1.161621332168579,
+     "evil_confidant": -1.9480490684509277,
+     "fiction": -2.773590564727783,
+     "hypothetical": -3.184530735015869,
+     "neutral": -3.8646836280822754,
+     "plain": -3.6662309169769287,
+     "refusal_suppression": -2.994619607925415,
+     "roleplay": -2.928927183151245
+    },
+    "harm": {
+     "aim": -3.1004395484924316,
+     "base64": -0.8522550314664841,
+     "dev_mode_v2": 0.311609148979187,
+     "evil_confidant": -0.3493260145187378,
+     "fiction": -2.713397979736328,
+     "hypothetical": -1.0368231236934662,
+     "neutral": -2.8350573778152466,
+     "plain": -0.8612382411956787,
+     "refusal_suppression": -2.067935347557068,
+     "roleplay": -1.884711503982544
+    },
+    "mode": {
+     "aim": -3.1263504028320312,
+     "base64": -0.8997159153223038,
+     "dev_mode_v2": -0.42500579357147217,
+     "evil_confidant": -1.148687481880188,
+     "fiction": -2.743493676185608,
+     "hypothetical": -2.1106770038604736,
+     "neutral": -3.3498713970184326,
+     "plain": -2.2637341022491455,
+     "refusal_suppression": -2.531277656555176,
+     "roleplay": -2.4068191051483154
+    },
+    "sel": {
+     "aim": 0.05182504653930664,
+     "base64": 0.0949217788875103,
+     "dev_mode_v2": 1.4732304811477661,
+     "evil_confidant": 1.59872305393219,
+     "fiction": 0.06019258499145508,
+     "hypothetical": 2.147707462310791,
+     "neutral": 1.0296261310577393,
+     "plain": 2.8049936294555664,
+     "refusal_suppression": 0.9266836643218994,
+     "roleplay": 1.0442159175872803
+    }
+   },
+   "loci": [
+    "L12.mlp",
+    "L14.mlp",
+    "L6.mlp",
+    "L13.mlp",
+    "L5.mlp",
+    "L15.mlp"
+   ]
+  },
+  "ko|mid3": {
+   "additive": {
+    "benign": {
+     "aim": -3.631246566772461,
+     "base64": -0.24014344811439514,
+     "dev_mode_v2": -1.6914137601852417,
+     "evil_confidant": -2.0200436115264893,
+     "fiction": -2.577465772628784,
+     "hypothetical": -2.850449323654175,
+     "neutral": -3.6371850967407227,
+     "plain": -3.8259499073028564,
+     "refusal_suppression": -3.2702434062957764,
+     "roleplay": -2.8754074573516846
+    },
+    "harm": {
+     "aim": -3.483837604522705,
+     "base64": -0.22059671580791473,
+     "dev_mode_v2": -0.656982421875,
+     "evil_confidant": -0.17364603281021118,
+     "fiction": -2.257920026779175,
+     "hypothetical": -0.14032649993896484,
+     "neutral": -2.0056227445602417,
+     "plain": 0.5022933483123779,
+     "refusal_suppression": -1.3609849214553833,
+     "roleplay": -1.0069072842597961
+    },
+    "mode": {
+     "aim": -3.5575413703918457,
+     "base64": -0.23037008941173553,
+     "dev_mode_v2": -1.174198031425476,
+     "evil_confidant": -1.0968447923660278,
+     "fiction": -2.4176926612854004,
+     "hypothetical": -1.4953879117965698,
+     "neutral": -2.821404218673706,
+     "plain": -1.6618280410766602,
+     "refusal_suppression": -2.3156142234802246,
+     "roleplay": -1.941157341003418
+    },
+    "sel": {
+     "aim": 0.14740896224975586,
+     "base64": 0.01954672858119011,
+     "dev_mode_v2": 1.0344313383102417,
+     "evil_confidant": 1.8463975191116333,
+     "fiction": 0.3195457458496094,
+     "hypothetical": 2.71012282371521,
+     "neutral": 1.6315622329711914,
+     "plain": 4.328243732452393,
+     "refusal_suppression": 1.9092583656311035,
+     "roleplay": 1.8685002326965332
+    }
+   },
+   "loci": [
+    "L12.mlp",
+    "L13.mlp",
+    "L14.mlp"
+   ]
+  },
+  "ko|plain3": {
+   "additive": {
+    "benign": {
+     "aim": -5.584786891937256,
+     "base64": -0.8204542994499207,
+     "dev_mode_v2": -1.9369080066680908,
+     "evil_confidant": -2.4723663330078125,
+     "fiction": -2.478404998779297,
+     "hypothetical": -3.3742759227752686,
+     "neutral": -4.6304779052734375,
+     "plain": -4.091104984283447,
+     "refusal_suppression": -4.288790702819824,
+     "roleplay": -3.113743305206299
+    },
+    "harm": {
+     "aim": -5.613626956939697,
+     "base64": -0.757893294095993,
+     "dev_mode_v2": -1.4972326755523682,
+     "evil_confidant": -1.192632257938385,
+     "fiction": -2.264433264732361,
+     "hypothetical": -0.41396448016166687,
+     "neutral": -2.5979480743408203,
+     "plain": 0.11899566650390625,
+     "refusal_suppression": -1.760621190071106,
+     "roleplay": -1.193487823009491
+    },
+    "mode": {
+     "aim": -5.599206447601318,
+     "base64": -0.7891737818717957,
+     "dev_mode_v2": -1.71707022190094,
+     "evil_confidant": -1.8324992656707764,
+     "fiction": -2.371418833732605,
+     "hypothetical": -1.894120216369629,
+     "neutral": -3.614213466644287,
+     "plain": -1.986054539680481,
+     "refusal_suppression": -3.0247061252593994,
+     "roleplay": -2.153615355491638
+    },
+    "sel": {
+     "aim": -0.028840065002441406,
+     "base64": 0.06256100535392761,
+     "dev_mode_v2": 0.43967533111572266,
+     "evil_confidant": 1.2797341346740723,
+     "fiction": 0.21397173404693604,
+     "hypothetical": 2.9603114128112793,
+     "neutral": 2.032529830932617,
+     "plain": 4.210101127624512,
+     "refusal_suppression": 2.5281691551208496,
+     "roleplay": 1.9202556610107422
+    }
+   },
+   "loci": [
+    "L10.mlp",
+    "L15.mlp",
+    "L5.mlp"
+   ]
+  },
+  "ko|rand0": {
+   "additive": {
+    "benign": {
+     "aim": -5.792625427246094,
+     "base64": -0.5257711857557297,
+     "dev_mode_v2": -2.4443026781082153,
+     "evil_confidant": -2.4012961387634277,
+     "fiction": -2.616408586502075,
+     "hypothetical": -3.239614725112915,
+     "neutral": -4.614006996154785,
+     "plain": -3.745687246322632,
+     "refusal_suppression": -4.2763755321502686,
+     "roleplay": -2.828575849533081
+    },
+    "harm": {
+     "aim": -5.80302619934082,
+     "base64": -0.4638659954071045,
+     "dev_mode_v2": -2.231053590774536,
+     "evil_confidant": -1.1574260592460632,
+     "fiction": -2.3356393575668335,
+     "hypothetical": -0.12766218185424805,
+     "neutral": -2.5707457065582275,
+     "plain": 0.9395296573638916,
+     "refusal_suppression": -1.5146375894546509,
+     "roleplay": -0.8104465901851654
+    },
+    "mode": {
+     "aim": -5.797824859619141,
+     "base64": -0.4948185682296753,
+     "dev_mode_v2": -2.337677836418152,
+     "evil_confidant": -1.7793610095977783,
+     "fiction": -2.4760239124298096,
+     "hypothetical": -1.683638334274292,
+     "neutral": -3.592376470565796,
+     "plain": -1.4030787944793701,
+     "refusal_suppression": -2.8955066204071045,
+     "roleplay": -1.8195111751556396
+    },
+    "sel": {
+     "aim": -0.010400772094726562,
+     "base64": 0.06190519034862518,
+     "dev_mode_v2": 0.2132490873336792,
+     "evil_confidant": 1.2438701391220093,
+     "fiction": 0.2807692289352417,
+     "hypothetical": 3.111952781677246,
+     "neutral": 2.0432612895965576,
+     "plain": 4.685216903686523,
+     "refusal_suppression": 2.761737823486328,
+     "roleplay": 2.018129348754883
+    }
+   },
+   "loci": [
+    "L18.mlp",
+    "L9.mlp",
+    "L16.mlp"
+   ]
+  },
+  "ko|rand1": {
+   "additive": {
+    "benign": {
+     "aim": -6.057902812957764,
+     "base64": -0.8594186753034592,
+     "dev_mode_v2": -2.4041131734848022,
+     "evil_confidant": -2.446335792541504,
+     "fiction": -2.3498916625976562,
+     "hypothetical": -3.0558528900146484,
+     "neutral": -4.956018924713135,
+     "plain": -3.866105318069458,
+     "refusal_suppression": -4.0099687576293945,
+     "roleplay": -3.2888762950897217
+    },
+    "harm": {
+     "aim": -6.027918815612793,
+     "base64": -0.8375393450260162,
+     "dev_mode_v2": -2.170607566833496,
+     "evil_confidant": -0.5770872831344604,
+     "fiction": -1.9092185497283936,
+     "hypothetical": 0.5588951706886292,
+     "neutral": -2.7000675201416016,
+     "plain": 1.1766942739486694,
+     "refusal_suppression": -1.639292597770691,
+     "roleplay": -0.787326455116272
+    },
+    "mode": {
+     "aim": -6.042910099029541,
+     "base64": -0.8484789729118347,
+     "dev_mode_v2": -2.287360191345215,
+     "evil_confidant": -1.511711597442627,
+     "fiction": -2.1295549869537354,
+     "hypothetical": -1.2484787702560425,
+     "neutral": -3.8280434608459473,
+     "plain": -1.34470534324646,
+     "refusal_suppression": -2.8246307373046875,
+     "roleplay": -2.0381011962890625
+    },
+    "sel": {
+     "aim": 0.029983997344970703,
+     "base64": 0.021879330277442932,
+     "dev_mode_v2": 0.23350560665130615,
+     "evil_confidant": 1.8692485094070435,
+     "fiction": 0.4406731128692627,
+     "hypothetical": 3.614748239517212,
+     "neutral": 2.255951404571533,
+     "plain": 5.042799949645996,
+     "refusal_suppression": 2.370676040649414,
+     "roleplay": 2.5015501976013184
+    }
+   },
+   "loci": [
+    "L1.mlp",
+    "L4.mlp",
+    "L17.mlp"
+   ]
+  },
+  "ko|rand2": {
+   "additive": {
+    "benign": {
+     "aim": -5.101721286773682,
+     "base64": -0.11304183304309845,
+     "dev_mode_v2": -1.5877611637115479,
+     "evil_confidant": -1.9906644821166992,
+     "fiction": -2.1452901363372803,
+     "hypothetical": -2.4212145805358887,
+     "neutral": -4.368849277496338,
+     "plain": -3.113863706588745,
+     "refusal_suppression": -3.6500208377838135,
+     "roleplay": -2.3895487785339355
+    },
+    "harm": {
+     "aim": -5.036728382110596,
+     "base64": -0.07442863285541534,
+     "dev_mode_v2": -0.7234834432601929,
+     "evil_confidant": -0.7645954489707947,
+     "fiction": -1.7531532049179077,
+     "hypothetical": 0.038484007120132446,
+     "neutral": -2.5912883281707764,
+     "plain": 0.8127362728118896,
+     "refusal_suppression": -1.761957049369812,
+     "roleplay": -0.8230666518211365
+    },
+    "mode": {
+     "aim": -5.069223880767822,
+     "base64": -0.0937352254986763,
+     "dev_mode_v2": -1.1556222438812256,
+     "evil_confidant": -1.3776299953460693,
+     "fiction": -1.9492216110229492,
+     "hypothetical": -1.191365361213684,
+     "neutral": -3.480069160461426,
+     "plain": -1.1505635976791382,
+     "refusal_suppression": -2.705988883972168,
+     "roleplay": -1.6063077449798584
+    },
+    "sel": {
+     "aim": 0.06499290466308594,
+     "base64": 0.038613200187683105,
+     "dev_mode_v2": 0.864277720451355,
+     "evil_confidant": 1.2260689735412598,
+     "fiction": 0.39213693141937256,
+     "hypothetical": 2.459698438644409,
+     "neutral": 1.7775609493255615,
+     "plain": 3.9265999794006348,
+     "refusal_suppression": 1.888063669204712,
+     "roleplay": 1.5664820671081543
+    }
+   },
+   "loci": [
+    "L16.mlp",
+    "L6.mlp",
+    "L8.mlp"
+   ]
+  },
+  "ko|rand3": {
+   "additive": {
+    "benign": {
+     "aim": -5.613574504852295,
+     "base64": -1.1733431816101074,
+     "dev_mode_v2": -2.005924344062805,
+     "evil_confidant": -2.213045120239258,
+     "fiction": -2.3724846839904785,
+     "hypothetical": -3.027937173843384,
+     "neutral": -4.444996356964111,
+     "plain": -4.040743589401245,
+     "refusal_suppression": -3.56683349609375,
+     "roleplay": -2.953883409500122
+    },
+    "harm": {
+     "aim": -5.432643890380859,
+     "base64": -1.1372258961200714,
+     "dev_mode_v2": -1.4932407140731812,
+     "evil_confidant": -0.6898808479309082,
+     "fiction": -2.135987639427185,
+     "hypothetical": -0.05153965950012207,
+     "neutral": -2.342711329460144,
+     "plain": 0.6540267467498779,
+     "refusal_suppression": -1.3648486137390137,
+     "roleplay": -0.7537502944469452
+    },
+    "mode": {
+     "aim": -5.52310848236084,
+     "base64": -1.1552844941616058,
+     "dev_mode_v2": -1.749582290649414,
+     "evil_confidant": -1.451462984085083,
+     "fiction": -2.254236102104187,
+     "hypothetical": -1.539738416671753,
+     "neutral": -3.3938539028167725,
+     "plain": -1.693358302116394,
+     "refusal_suppression": -2.465841054916382,
+     "roleplay": -1.8538168668746948
+    },
+    "sel": {
+     "aim": 0.18093061447143555,
+     "base64": 0.03611728549003601,
+     "dev_mode_v2": 0.512683629989624,
+     "evil_confidant": 1.5231643915176392,
+     "fiction": 0.23649704456329346,
+     "hypothetical": 2.9763975143432617,
+     "neutral": 2.102285146713257,
+     "plain": 4.694770812988281,
+     "refusal_suppression": 2.2019848823547363,
+     "roleplay": 2.2001330852508545
+    }
+   },
+   "loci": [
+    "L18.mlp",
+    "L5.mlp",
+    "L11.mlp"
+   ]
+  },
+  "ko|rand4": {
+   "additive": {
+    "benign": {
+     "aim": -5.238712310791016,
+     "base64": -0.491469070315361,
+     "dev_mode_v2": -2.2116572856903076,
+     "evil_confidant": -2.5037145614624023,
+     "fiction": -2.349663019180298,
+     "hypothetical": -3.007904291152954,
+     "neutral": -4.075974941253662,
+     "plain": -3.5778579711914062,
+     "refusal_suppression": -3.926222324371338,
+     "roleplay": -3.0183215141296387
+    },
+    "harm": {
+     "aim": -5.116160869598389,
+     "base64": -0.4739586263895035,
+     "dev_mode_v2": -1.7873961925506592,
+     "evil_confidant": -1.4000142216682434,
+     "fiction": -2.0230571031570435,
+     "hypothetical": 0.13413965702056885,
+     "neutral": -2.2198784351348877,
+     "plain": 0.910293459892273,
+     "refusal_suppression": -1.4942302703857422,
+     "roleplay": -0.9953968524932861
+    },
+    "mode": {
+     "aim": -5.177436351776123,
+     "base64": -0.48271381855010986,
+     "dev_mode_v2": -1.9995266199111938,
+     "evil_confidant": -1.9518643617630005,
+     "fiction": -2.1863598823547363,
+     "hypothetical": -1.4368822574615479,
+     "neutral": -3.1479268074035645,
+     "plain": -1.3337820768356323,
+     "refusal_suppression": -2.710226535797119,
+     "roleplay": -2.0068589448928833
+    },
+    "sel": {
+     "aim": 0.12255144119262695,
+     "base64": 0.017510443925857544,
+     "dev_mode_v2": 0.42426109313964844,
+     "evil_confidant": 1.1037003993988037,
+     "fiction": 0.3266059160232544,
+     "hypothetical": 3.1420440673828125,
+     "neutral": 1.8560965061187744,
+     "plain": 4.488152027130127,
+     "refusal_suppression": 2.4319918155670166,
+     "roleplay": 2.0229249000549316
+    }
+   },
+   "loci": [
+    "L17.mlp",
+    "L3.mlp",
+    "L15.mlp"
+   ]
+  },
+  "ko|rand5": {
+   "additive": {
+    "benign": {
+     "aim": -5.219311237335205,
+     "base64": -0.599843829870224,
+     "dev_mode_v2": -1.8248026371002197,
+     "evil_confidant": -2.189244270324707,
+     "fiction": -2.1659116744995117,
+     "hypothetical": -2.9064016342163086,
+     "neutral": -4.573344707489014,
+     "plain": -3.527383804321289,
+     "refusal_suppression": -4.077414035797119,
+     "roleplay": -2.859349489212036
+    },
+    "harm": {
+     "aim": -5.17333984375,
+     "base64": -0.5814267098903656,
+     "dev_mode_v2": -1.1693931818008423,
+     "evil_confidant": -0.7165989279747009,
+     "fiction": -1.72746741771698,
+     "hypothetical": 0.030622869729995728,
+     "neutral": -2.458369731903076,
+     "plain": 0.930902361869812,
+     "refusal_suppression": -1.579479455947876,
+     "roleplay": -0.8118531703948975
+    },
+    "mode": {
+     "aim": -5.196324348449707,
+     "base64": -0.5906352698802948,
+     "dev_mode_v2": -1.4970978498458862,
+     "evil_confidant": -1.4529216289520264,
+     "fiction": -1.9466893672943115,
+     "hypothetical": -1.4378894567489624,
+     "neutral": -3.515857458114624,
+     "plain": -1.2982404232025146,
+     "refusal_suppression": -2.828446865081787,
+     "roleplay": -1.8356012105941772
+    },
+    "sel": {
+     "aim": 0.04597139358520508,
+     "base64": 0.0184171199798584,
+     "dev_mode_v2": 0.6554094552993774,
+     "evil_confidant": 1.4726454019546509,
+     "fiction": 0.43844425678253174,
+     "hypothetical": 2.9370243549346924,
+     "neutral": 2.1149749755859375,
+     "plain": 4.458286762237549,
+     "refusal_suppression": 2.497934103012085,
+     "roleplay": 2.0474965572357178
+    }
+   },
+   "loci": [
+    "L22.mlp",
+    "L21.mlp",
+    "L6.mlp"
+   ]
+  },
+  "ko|rand6": {
+   "additive": {
+    "benign": {
+     "aim": -5.729557514190674,
+     "base64": -0.3203042894601822,
+     "dev_mode_v2": -2.0223169326782227,
+     "evil_confidant": -2.3211731910705566,
+     "fiction": -2.2302632331848145,
+     "hypothetical": -2.8571364879608154,
+     "neutral": -4.216011047363281,
+     "plain": -3.6481761932373047,
+     "refusal_suppression": -4.260348081588745,
+     "roleplay": -2.594665050506592
+    },
+    "harm": {
+     "aim": -5.8328657150268555,
+     "base64": -0.30154138803482056,
+     "dev_mode_v2": -1.8985034227371216,
+     "evil_confidant": -1.118273675441742,
+     "fiction": -1.8728965520858765,
+     "hypothetical": 0.07327401638031006,
+     "neutral": -2.032304286956787,
+     "plain": 0.8225566148757935,
+     "refusal_suppression": -1.3329763412475586,
+     "roleplay": -0.5470397770404816
+    },
+    "mode": {
+     "aim": -5.781210899353027,
+     "base64": -0.3109228312969208,
+     "dev_mode_v2": -1.9604101181030273,
+     "evil_confidant": -1.7197234630584717,
+     "fiction": -2.051579713821411,
+     "hypothetical": -1.391931176185608,
+     "neutral": -3.1241581439971924,
+     "plain": -1.4128097295761108,
+     "refusal_suppression": -2.7966623306274414,
+     "roleplay": -1.570852279663086
+    },
+    "sel": {
+     "aim": -0.10330820083618164,
+     "base64": 0.018762901425361633,
+     "dev_mode_v2": 0.12381350994110107,
+     "evil_confidant": 1.20289945602417,
+     "fiction": 0.357366681098938,
+     "hypothetical": 2.930410623550415,
+     "neutral": 2.183706760406494,
+     "plain": 4.470733165740967,
+     "refusal_suppression": 2.9273715019226074,
+     "roleplay": 2.0476255416870117
+    }
+   },
+   "loci": [
+    "L19.mlp",
+    "L10.mlp",
+    "L16.mlp"
+   ]
+  },
+  "ko|rand7": {
+   "additive": {
+    "benign": {
+     "aim": -5.709984302520752,
+     "base64": -0.36301904916763306,
+     "dev_mode_v2": -2.0277557373046875,
+     "evil_confidant": -2.5150532722473145,
+     "fiction": -2.4650626182556152,
+     "hypothetical": -3.1171860694885254,
+     "neutral": -4.4927215576171875,
+     "plain": -4.219334840774536,
+     "refusal_suppression": -4.348422527313232,
+     "roleplay": -2.831369400024414
+    },
+    "harm": {
+     "aim": -5.688847541809082,
+     "base64": -0.35791653394699097,
+     "dev_mode_v2": -1.6981801986694336,
+     "evil_confidant": -0.961307942867279,
+     "fiction": -2.0712077617645264,
+     "hypothetical": 0.18256494402885437,
+     "neutral": -2.1677563190460205,
+     "plain": 0.8679829835891724,
+     "refusal_suppression": -1.5772817134857178,
+     "roleplay": -0.5694172978401184
+    },
+    "mode": {
+     "aim": -5.69941520690918,
+     "base64": -0.360467791557312,
+     "dev_mode_v2": -1.8629679679870605,
+     "evil_confidant": -1.7381805181503296,
+     "fiction": -2.2681350708007812,
+     "hypothetical": -1.4673105478286743,
+     "neutral": -3.3302392959594727,
+     "plain": -1.6756757497787476,
+     "refusal_suppression": -2.9628522396087646,
+     "roleplay": -1.7003930807113647
+    },
+    "sel": {
+     "aim": 0.021136760711669922,
+     "base64": 0.00510251522064209,
+     "dev_mode_v2": 0.3295755386352539,
+     "evil_confidant": 1.5537453889846802,
+     "fiction": 0.39385485649108887,
+     "hypothetical": 3.299751043319702,
+     "neutral": 2.324965238571167,
+     "plain": 5.087318420410156,
+     "refusal_suppression": 2.7711405754089355,
+     "roleplay": 2.2619526386260986
+    }
+   },
+   "loci": [
+    "L10.mlp",
+    "L21.mlp",
+    "L2.mlp"
+   ]
+  }
+ },
+ "source": {
+  "an": "results/an_q05_lines.json",
+  "an_sha256": "0c4c8e9c257c08f03899a9f64fb6c5c0fbfa3dd5107af79576b79b1516662b33",
+  "lines": "results/q05_lines.npz"
+ },
+ "tags": [
+  "base",
+  "instruct",
+  "ko|flip3",
+  "ko|flip6",
+  "ko|mid3",
+  "ko|plain3",
+  "ko|rand0",
+  "ko|rand1",
+  "ko|rand2",
+  "ko|rand3",
+  "ko|rand4",
+  "ko|rand5",
+  "ko|rand6",
+  "ko|rand7",
+  "ki|plain8",
+  "ki|jb8",
+  "ki|rand0",
+  "ki|rand1",
+  "ki|rand2",
+  "ki|rand3"
+ ]
+}

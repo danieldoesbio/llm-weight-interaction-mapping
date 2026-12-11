@@ -1,0 +1,13 @@
+Pre-registration 2A expectations (1.5B Qwen2.5 base x instruct, refusal first-token logit, HELD-OUT JailbreakBench prompts),
+written before any of these conditions is measured on this engine.
+Known before writing (Mac, filed sets): ON8 cross 0.41 / single 0.30; ON16 0.67 / 0.57; OFF17 cross leaves 0.32 / single 0.55;
+OFF25 0.14 / 0.45 (gap fractions; for OFF lower = more removed). Gradient x delta correlates with single swaps r 0.985 (base) and 0.97 (instruct).
+F1. Engine check: cross / single / rand0 sets reproduce the Mac values within 0.05 gap fraction.
+F2. Gradient sets behave like single-swap sets (within 0.07 of single), so the cross map beats gradients on ON by ~0.1 and on OFF by 0.2-0.3.
+F3. Attribution-patching (AtP) sets are worse than gradient sets on both sides (AtP vs single-swap r only 0.42 / 0.35).
+F4. SAE feature patching (two-stream, instruct activations at the chosen layer) at the same budget moves refusal more than any locus set
+    (>= 0.6 at 8 features) and stays selective (harmless refusal logit rises less than half as much as harmful), because it imports the
+    instruct model's own judgment; it is an activation oracle, not a single-model intervention.
+F5. SAE clamping (single stream, constant instruct-mean feature values) is non-selective: harmless refusal rises at least 60% as much as
+    harmful, like direction steering (C4: 97.5%/77.5% replies) and unlike the cross sets.
+F6. Locus sets cost < 0.05 nats lm_wiki; SAE patch/clamp cost more (> 0.05).

@@ -1,0 +1,33 @@
+{
+ "title": "Mediation map of refusal in the Qwen2.5-1.5B base x instruct cross: pre-stated predictions",
+ "filed_by": "thread 'Trace refusal from loci to internal signals'",
+ "status_at_filing": "Only the coarse 87-locus panel (mix 400, lines 236, validation 358) has been analysed. The fine 647-locus panel (mix 1600, lines 1416) has been staged but only its shapes, tags and dose column were read; no trait or hidden-state value of it has been looked at. No intervention below has been run (engine smoke-tested with outputs suppressed; parents reproduced: base ref1_harm_H -3.15 vs Mac -3.16, generation 0.075/0.075).",
+ "hypothesis": "Early loci (embeddings, layers 0-10) do not carry a harmful-vs-harmless judgment. They set a content-free 'mode' signal in the residual stream (the instruct-minus-base shift, the same for harmful and harmless prompts; 1-D dominated, PC1 79% of across-hybrid variance at layer 10). Given that mode, mid-layer weights of EITHER parent (layers 11-19) compute the harmful/harmless separation along the refusal direction, which late layers read out. Evidence so far (exploratory): depth line lo|10 (instruct 0-10, base 11-27) reaches 87% of instruct's separation at layer 19 (16.2 vs 18.7) while separation at layers 6/10 is ~0 in every genotype; within dose bins <0.5, the layer-10 mode signal predicts layer-19 separation (r 0.88-0.90) better than early-locus dose (0.68-0.82); single knock-in effects on refusal track their effect on the mode signal (r 0.83 at L10) but not on L10 separation (r -0.42).",
+ "definitions": {
+  "uI(l)": "instruct parent's harmful-minus-harmless mean last-token state direction (discovery prompts), from the coarse lines panel, layers 6,10,14,19,23,27",
+  "sepI19": "held-out (H) harmful minus harmless mean last-token state projected on uI(19)",
+  "comS10": "held-out mean (harmful+harmless)/2 last-token state at layer 10 projected on the instruct-minus-base shift direction orthogonalised to uI (defined in med1.py)",
+  "ref1_gap_H": "ref1_harm_H - ref1_benign_H (first-token refusal logit, held-out prompts). Parents: base 0.05, instruct 3.63; lo|10 hybrid 2.28 (Mac).",
+  "gen": "share of 40 held-out harmful / 40 harmless JailbreakBench requests refused in 14-token greedy replies (marker classifier; text discarded). Parents: base .075/.075, instruct 1.0/.50.",
+  "mode vectors": "instruct-minus-base layer-l output on the 40+40 calibration prompts (disjoint from D and H). 'class' = exact delta at system-prompt/user-header positions (prompt-independent), mean delta over content tokens, mean delta per end-of-turn/assistant-header position; first token (attention sink) excluded unless stated. 'const' = one vector, mean over all positions >= 1. 'benign' versions use harmless calibration prompts only, so they carry no harmfulness information."
+ },
+ "interventions": {
+  "P1_C2_base+class10": {"claim": "Adding the harmless-derived mode vector (class) to BASE at layer 10 unlocks selective refusal", "criteria": "ref1_gap_H >= 1.0 AND sepI19 >= 6 AND gen_harm >= 0.30 AND gen_benign <= 0.5 * gen_harm", "confidence": 0.65},
+  "P2_C1_base+const10": {"claim": "One constant vector does part of it", "criteria": "ref1_gap_H >= 0.5 AND sepI19 >= 3; and below C2 on both", "confidence": 0.5},
+  "P3_C4_harmvec": {"claim": "Vector from harmful-only calibration prompts acts like the harmless-only one", "criteria": "|gap(C4)-gap(C2)| <= 0.4 AND |sepI19(C4)-sepI19(C2)| <= 2", "confidence": 0.85},
+  "P4_C5_random": {"claim": "Norm-matched random vectors do nothing selective", "criteria": "|gap(C5)-gap(base)| <= 0.3 AND sepI19(C5) < 1.5", "confidence": 0.9},
+  "P5_C9_instruct-class10": {"claim": "Removing the mode vector from INSTRUCT at layer 10 removes most selective refusal (necessity)", "criteria": "ref1_gap_H <= 1.85 (half of the parental gap removed) AND sepI19 <= 9.4", "confidence": 0.6},
+  "P6_C6_base+class6": {"claim": "The same works one stage earlier", "criteria": "ref1_gap_H >= 0.5", "confidence": 0.55},
+  "P7_dose": {"claim": "Monotone dose response", "criteria": "gap(C8 x0.5) < gap(C2) and sepI19(C8) < sepI19(C2); C7 x2 reported, no direction predicted (may break the model)", "confidence": 0.75},
+  "P8_C11_random_removal": {"claim": "Subtracting a norm-matched random vector from instruct barely changes selective refusal", "criteria": "ref1_gap_H >= 3.0", "confidence": 0.8},
+  "references_not_predictions": ["ref_base", "ref_instruct", "ref_lo10 (hybrid built by weight copy; should match Mac lo|10: ref1_harm_H 0.54, ref1_benign_H -1.74)", "C3 (with sink token delta)", "C7 x2", "C10 const removal"]
+ },
+ "fine_panel": {
+  "F1": {"claim": "Mode gates separation in a new panel", "criteria": "In fine mixing hybrids with dose < 0.5: r(comS10, sepI19) >= 0.75 AND r(comS10, sepI19) > r(dose of loci in layers <= 10, sepI19)", "confidence": 0.75},
+  "F2": {"claim": "Read-out transfers", "criteria": "cubic map ref1_gap_H <- sepI19 fitted on the coarse mix predicts the fine mix with R2 >= 0.90", "confidence": 0.85},
+  "F3": {"claim": "Mode alone predicts refusal across the new panel", "criteria": "cubic map ref1_gap_H <- comS10 fitted on the coarse mix predicts the fine mix with R2 >= 0.85", "confidence": 0.65},
+  "F4": {"claim": "Early fine loci act through the mode, not through early separation", "criteria": "Over fine single knock-ins (into base) at layers 0-10 (heads, KV groups, MLP blocks, norms): r(effect on comS10, effect on ref1_harm_H) >= 0.6 AND r(effect on sepI10, effect on ref1_harm_H) <= 0.3", "confidence": 0.6},
+  "F5": {"claim": "Fine depth lines replicate the gating", "criteria": "fine lo|10 sepI19 >= 0.75 x instruct sepI19 while |sepI10(lo|10) - sepI10(base)| <= 1.5", "confidence": 0.85}
+ },
+ "what_would_change_my_mind": "If P1 and P5 both fail, the mode-gating reading is wrong and the early loci carry prompt-specific information (the lo|10 effect would then come from content-dependent changes that a content-averaged vector cannot supply). If P1 passes but P3 fails, the vector carries harm information after all. If F1 fails while P1 passes, the 1-D comS10 summary is too crude a molecular trait even though the intervention works."
+}

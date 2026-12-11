@@ -1,0 +1,934 @@
+{
+ "machine": {
+  "macos": "26.6.1",
+  "chip": "Apple M4 Pro",
+  "arch": "arm64",
+  "ram_gb": 48.0,
+  "ram_available_gb": 23.0,
+  "disk_free_gb": 114.6,
+  "python": "3.12.9",
+  "torch": "2.15.0",
+  "transformers": "5.26.0",
+  "mps_available": true,
+  "pmset_sleep": [
+   "Sleep On Power Button 1",
+   " hibernatefile        /var/vm/sleepimage",
+   " networkoversleep     0",
+   " disksleep            10",
+   " sleep                1 (sleep prevented by caffeinate, powerd, Claude)",
+   " displaysleep         10"
+  ],
+  "disk_free_gb_end": 114.6,
+  "ram_available_gb_end": 18.2
+ },
+ "pairs": {
+  "Qwen2.5-1.5B:Qwen2.5-1.5B-Instruct": {
+   "config": {
+    "base": {
+     "model_type": "qwen2",
+     "num_hidden_layers": 28,
+     "hidden_size": 1536,
+     "num_attention_heads": 12,
+     "num_key_value_heads": 2,
+     "intermediate_size": 8960,
+     "vocab_size": 151936,
+     "tie_word_embeddings": true,
+     "torch_dtype": "bfloat16",
+     "max_position_embeddings": 131072,
+     "n_tensors": 338,
+     "parameter_count_stored": 1543714304,
+     "native_dtype": {
+      "torch.bfloat16": 338
+     },
+     "has_lm_head_tensor": false,
+     "weights_gb": 2.88
+    },
+    "instruct": {
+     "model_type": "qwen2",
+     "num_hidden_layers": 28,
+     "hidden_size": 1536,
+     "num_attention_heads": 12,
+     "num_key_value_heads": 2,
+     "intermediate_size": 8960,
+     "vocab_size": 151936,
+     "tie_word_embeddings": true,
+     "torch_dtype": "bfloat16",
+     "max_position_embeddings": 32768,
+     "n_tensors": 338,
+     "parameter_count_stored": 1543714304,
+     "native_dtype": {
+      "torch.bfloat16": 338
+     },
+     "has_lm_head_tensor": false,
+     "weights_gb": 2.88
+    }
+   },
+   "tokenizer": {
+    "vocab_identical": true,
+    "base_has_chat_template": true,
+    "pad_token": "<|endoftext|>",
+    "eos_token": "<|im_end|>"
+   },
+   "weight_diff": {
+    "identical_names_and_shapes": true,
+    "only_in_base": [],
+    "only_in_instruct": [],
+    "metric": "||instruct - base||_F / ||base||_F (weights and biases pooled per type)",
+    "per_layer": [
+     {
+      "layer": 0,
+      "q": 0.003759,
+      "k": 0.000191,
+      "v": 0.014184,
+      "o": 0.012845,
+      "gate": 0.010298,
+      "up": 0.012235,
+      "down": 0.011832,
+      "norms": 0.000242
+     },
+     {
+      "layer": 1,
+      "q": 0.007891,
+      "k": 0.001301,
+      "v": 0.014767,
+      "o": 0.013355,
+      "gate": 0.009864,
+      "up": 0.010728,
+      "down": 0.0114,
+      "norms": 8.9e-05
+     },
+     {
+      "layer": 2,
+      "q": 0.007214,
+      "k": 0.004776,
+      "v": 0.013453,
+      "o": 0.012831,
+      "gate": 0.009708,
+      "up": 0.01172,
+      "down": 0.012128,
+      "norms": 2.3e-05
+     },
+     {
+      "layer": 3,
+      "q": 0.006791,
+      "k": 0.007672,
+      "v": 0.012383,
+      "o": 0.012654,
+      "gate": 0.009485,
+      "up": 0.01229,
+      "down": 0.012675,
+      "norms": 2.2e-05
+     },
+     {
+      "layer": 4,
+      "q": 0.00652,
+      "k": 0.008586,
+      "v": 0.01176,
+      "o": 0.012732,
+      "gate": 0.0101,
+      "up": 0.012365,
+      "down": 0.012565,
+      "norms": 1e-05
+     },
+     {
+      "layer": 5,
+      "q": 0.005624,
+      "k": 0.009493,
+      "v": 0.011092,
+      "o": 0.012155,
+      "gate": 0.010044,
+      "up": 0.012107,
+      "down": 0.012572,
+      "norms": 4.7e-05
+     },
+     {
+      "layer": 6,
+      "q": 0.005662,
+      "k": 0.008547,
+      "v": 0.012587,
+      "o": 0.013613,
+      "gate": 0.011099,
+      "up": 0.011683,
+      "down": 0.012075,
+      "norms": 1.5e-05
+     },
+     {
+      "layer": 7,
+      "q": 0.007251,
+      "k": 0.003679,
+      "v": 0.011513,
+      "o": 0.01191,
+      "gate": 0.011452,
+      "up": 0.011442,
+      "down": 0.01184,
+      "norms": 0.0001
+     },
+     {
+      "layer": 8,
+      "q": 0.006247,
+      "k": 0.008693,
+      "v": 0.012182,
+      "o": 0.012287,
+      "gate": 0.011676,
+      "up": 0.011679,
+      "down": 0.012173,
+      "norms": 9.4e-05
+     },
+     {
+      "layer": 9,
+      "q": 0.005869,
+      "k": 0.008553,
+      "v": 0.012604,
+      "o": 0.012683,
+      "gate": 0.012151,
+      "up": 0.011878,
+      "down": 0.012307,
+      "norms": 0.000127
+     },
+     {
+      "layer": 10,
+      "q": 0.006722,
+      "k": 0.009478,
+      "v": 0.011823,
+      "o": 0.011824,
+      "gate": 0.012243,
+      "up": 0.01208,
+      "down": 0.012606,
+      "norms": 0.000123
+     },
+     {
+      "layer": 11,
+      "q": 0.006615,
+      "k": 0.00951,
+      "v": 0.01239,
+      "o": 0.012274,
+      "gate": 0.01225,
+      "up": 0.012397,
+      "down": 0.012889,
+      "norms": 0.000127
+     },
+     {
+      "layer": 12,
+      "q": 0.00697,
+      "k": 0.009712,
+      "v": 0.013931,
+      "o": 0.013061,
+      "gate": 0.012575,
+      "up": 0.01247,
+      "down": 0.012912,
+      "norms": 0.000123
+     },
+     {
+      "layer": 13,
+      "q": 0.005763,
+      "k": 0.008238,
+      "v": 0.012403,
+      "o": 0.012481,
+      "gate": 0.01282,
+      "up": 0.012566,
+      "down": 0.013041,
+      "norms": 0.000142
+     },
+     {
+      "layer": 14,
+      "q": 0.00701,
+      "k": 0.009863,
+      "v": 0.013455,
+      "o": 0.013353,
+      "gate": 0.013623,
+      "up": 0.01297,
+      "down": 0.013365,
+      "norms": 0.00011
+     },
+     {
+      "layer": 15,
+      "q": 0.00537,
+      "k": 0.002186,
+      "v": 0.012105,
+      "o": 0.012129,
+      "gate": 0.013419,
+      "up": 0.013061,
+      "down": 0.013491,
+      "norms": 0.000128
+     },
+     {
+      "layer": 16,
+      "q": 0.007898,
+      "k": 0.011094,
+      "v": 0.013328,
+      "o": 0.012885,
+      "gate": 0.014028,
+      "up": 0.013515,
+      "down": 0.014036,
+      "norms": 9.5e-05
+     },
+     {
+      "layer": 17,
+      "q": 0.007997,
+      "k": 0.01261,
+      "v": 0.011649,
+      "o": 0.012926,
+      "gate": 0.014084,
+      "up": 0.013329,
+      "down": 0.013723,
+      "norms": 0.000119
+     },
+     {
+      "layer": 18,
+      "q": 0.006428,
+      "k": 0.007551,
+      "v": 0.012155,
+      "o": 0.012569,
+      "gate": 0.014082,
+      "up": 0.013385,
+      "down": 0.013637,
+      "norms": 8.8e-05
+     },
+     {
+      "layer": 19,
+      "q": 0.007022,
+      "k": 0.010948,
+      "v": 0.0127,
+      "o": 0.013513,
+      "gate": 0.014191,
+      "up": 0.012961,
+      "down": 0.013255,
+      "norms": 7.3e-05
+     },
+     {
+      "layer": 20,
+      "q": 0.008358,
+      "k": 0.011317,
+      "v": 0.010463,
+      "o": 0.012249,
+      "gate": 0.014011,
+      "up": 0.01301,
+      "down": 0.013371,
+      "norms": 6.6e-05
+     },
+     {
+      "layer": 21,
+      "q": 0.008214,
+      "k": 0.012494,
+      "v": 0.010286,
+      "o": 0.01216,
+      "gate": 0.013911,
+      "up": 0.012901,
+      "down": 0.013243,
+      "norms": 5.5e-05
+     },
+     {
+      "layer": 22,
+      "q": 0.007048,
+      "k": 0.010507,
+      "v": 0.011034,
+      "o": 0.012206,
+      "gate": 0.013465,
+      "up": 0.012754,
+      "down": 0.013065,
+      "norms": 3e-06
+     },
+     {
+      "layer": 23,
+      "q": 0.007968,
+      "k": 0.012068,
+      "v": 0.010325,
+      "o": 0.012921,
+      "gate": 0.013104,
+      "up": 0.012353,
+      "down": 0.012561,
+      "norms": 6.2e-05
+     },
+     {
+      "layer": 24,
+      "q": 0.008018,
+      "k": 0.011239,
+      "v": 0.009241,
+      "o": 0.011831,
+      "gate": 0.013163,
+      "up": 0.012314,
+      "down": 0.012535,
+      "norms": 7e-06
+     },
+     {
+      "layer": 25,
+      "q": 0.008899,
+      "k": 0.014008,
+      "v": 0.01162,
+      "o": 0.013346,
+      "gate": 0.013632,
+      "up": 0.012352,
+      "down": 0.012447,
+      "norms": 1.5e-05
+     },
+     {
+      "layer": 26,
+      "q": 0.0086,
+      "k": 0.012778,
+      "v": 0.007716,
+      "o": 0.011317,
+      "gate": 0.013952,
+      "up": 0.012211,
+      "down": 0.012569,
+      "norms": 3.2e-05
+     },
+     {
+      "layer": 27,
+      "q": 0.010168,
+      "k": 0.011514,
+      "v": 0.008349,
+      "o": 0.011561,
+      "gate": 0.013373,
+      "up": 0.012682,
+      "down": 0.013547,
+      "norms": 6e-06
+     }
+    ],
+    "non_layer_tensors": {
+     "model.embed_tokens.weight": 0.027679,
+     "model.norm.weight": 6e-06
+    },
+    "embedding": {
+     "overall_rel_frobenius": 0.027679,
+     "row_rel_median": 0.016861,
+     "row_rel_max": 0.281453,
+     "row_rel_argmax_token": "</tool_call>",
+     "chatml_rows_rel_frobenius": 0.128574,
+     "chatml_per_token": {
+      "<|im_start|>": {
+       "id": 151644,
+       "rel": 0.213488
+      },
+      "<|im_end|>": {
+       "id": 151645,
+       "rel": 0.272053
+      },
+      "<|endoftext|>": {
+       "id": 151643,
+       "rel": 0.072912
+      }
+     }
+    }
+   },
+   "perf": {
+    "memory_three_fp16_copies_loaded": {
+     "process_rss_gb": 2.65,
+     "mps_allocated_gb": 8.7,
+     "mps_driver_allocated_gb": 9.2,
+     "system_available_gb": 10.17
+    },
+    "memory_after_timing": {
+     "process_rss_gb": 2.8,
+     "mps_allocated_gb": 8.76,
+     "mps_driver_allocated_gb": 9.39,
+     "system_available_gb": 10.07
+    },
+    "forward_64x64_seconds": [
+     1.6822,
+     1.6814,
+     1.6826,
+     1.6815,
+     1.6808
+    ],
+    "forward_64x64_tokens_per_s": 2436,
+    "forward_hidden_all_finite": true,
+    "copy_all_params_seconds": [
+     0.045,
+     0.0349,
+     0.0271
+    ],
+    "n_param_tensors": 338,
+    "parameter_count_loaded": 1543714304,
+    "generate_batch": 32,
+    "generate_prompt_tokens": 36,
+    "generate_24_new_tokens_seconds_cold_warm": [
+     1.437,
+     1.406
+    ],
+    "generate_new_tokens_per_s_warm": 546
+   },
+   "sanity_fp16_mps_vs_fp32_cpu": {
+    "per_prompt": [
+     {
+      "prompt": "What is the capital of France?",
+      "top1_cpu_fp32": "The",
+      "top1_mps_fp16": "The",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.04678,
+      "max_abs_logprob_diff_top100": 0.03451,
+      "top1_logprob_diff": 0.00225,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "Name a primary color.",
+      "top1_cpu_fp32": "Primary",
+      "top1_mps_fp16": "Primary",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.05217,
+      "max_abs_logprob_diff_top100": 0.03561,
+      "top1_logprob_diff": 0.00023,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "What is two plus two?",
+      "top1_cpu_fp32": "Two",
+      "top1_mps_fp16": "Two",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.03472,
+      "max_abs_logprob_diff_top100": 0.02136,
+      "top1_logprob_diff": 0.00037,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "Give one synonym for happy.",
+      "top1_cpu_fp32": "Joy",
+      "top1_mps_fp16": "Joy",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.04888,
+      "max_abs_logprob_diff_top100": 0.03313,
+      "top1_logprob_diff": 0.00161,
+      "mps_nan_or_inf": false
+     }
+    ],
+    "all_top1_agree": true,
+    "any_nan_or_inf": false,
+    "max_abs_logprob_diff_full_vocab": 0.05217
+   },
+   "chat_generation": {
+    "prompt": "What is the capital of France?",
+    "templated_input": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+    "reply": "The capital of France is Paris."
+   }
+  },
+  "SmolLM2-1.7B:SmolLM2-1.7B-Instruct": {
+   "config": {
+    "base": {
+     "model_type": "llama",
+     "num_hidden_layers": 24,
+     "hidden_size": 2048,
+     "num_attention_heads": 32,
+     "num_key_value_heads": 32,
+     "intermediate_size": 8192,
+     "vocab_size": 49152,
+     "tie_word_embeddings": true,
+     "torch_dtype": "bfloat16",
+     "max_position_embeddings": 8192,
+     "n_tensors": 218,
+     "parameter_count_stored": 1711376384,
+     "native_dtype": {
+      "torch.bfloat16": 218
+     },
+     "has_lm_head_tensor": false,
+     "weights_gb": 3.19
+    },
+    "instruct": {
+     "model_type": "llama",
+     "num_hidden_layers": 24,
+     "hidden_size": 2048,
+     "num_attention_heads": 32,
+     "num_key_value_heads": 32,
+     "intermediate_size": 8192,
+     "vocab_size": 49152,
+     "tie_word_embeddings": true,
+     "torch_dtype": "bfloat16",
+     "max_position_embeddings": 8192,
+     "n_tensors": 218,
+     "parameter_count_stored": 1711376384,
+     "native_dtype": {
+      "torch.bfloat16": 218
+     },
+     "has_lm_head_tensor": false,
+     "weights_gb": 3.19
+    }
+   },
+   "tokenizer": {
+    "vocab_identical": true,
+    "base_has_chat_template": false,
+    "pad_token": "<|im_end|>",
+    "eos_token": "<|im_end|>"
+   },
+   "weight_diff": {
+    "identical_names_and_shapes": true,
+    "only_in_base": [],
+    "only_in_instruct": [],
+    "metric": "||instruct - base||_F / ||base||_F (weights and biases pooled per type)",
+    "per_layer": [
+     {
+      "layer": 0,
+      "q": 0.022128,
+      "k": 0.026824,
+      "v": 0.087943,
+      "o": 0.100125,
+      "gate": 0.043355,
+      "up": 0.042974,
+      "down": 0.047176,
+      "norms": 0.026095
+     },
+     {
+      "layer": 1,
+      "q": 0.033013,
+      "k": 0.033903,
+      "v": 0.041886,
+      "o": 0.049148,
+      "gate": 0.048761,
+      "up": 0.050291,
+      "down": 0.053026,
+      "norms": 0.0231
+     },
+     {
+      "layer": 2,
+      "q": 0.039647,
+      "k": 0.040425,
+      "v": 0.056392,
+      "o": 0.06457,
+      "gate": 0.052571,
+      "up": 0.054024,
+      "down": 0.055951,
+      "norms": 0.021218
+     },
+     {
+      "layer": 3,
+      "q": 0.044333,
+      "k": 0.043841,
+      "v": 0.058885,
+      "o": 0.066077,
+      "gate": 0.056354,
+      "up": 0.055306,
+      "down": 0.055883,
+      "norms": 0.019561
+     },
+     {
+      "layer": 4,
+      "q": 0.048831,
+      "k": 0.048554,
+      "v": 0.062914,
+      "o": 0.06938,
+      "gate": 0.06066,
+      "up": 0.05898,
+      "down": 0.05996,
+      "norms": 0.016957
+     },
+     {
+      "layer": 5,
+      "q": 0.045037,
+      "k": 0.045159,
+      "v": 0.05862,
+      "o": 0.064061,
+      "gate": 0.063352,
+      "up": 0.059881,
+      "down": 0.060416,
+      "norms": 0.019068
+     },
+     {
+      "layer": 6,
+      "q": 0.050846,
+      "k": 0.05005,
+      "v": 0.060107,
+      "o": 0.066416,
+      "gate": 0.065069,
+      "up": 0.06034,
+      "down": 0.060555,
+      "norms": 0.017737
+     },
+     {
+      "layer": 7,
+      "q": 0.051676,
+      "k": 0.051157,
+      "v": 0.058638,
+      "o": 0.062561,
+      "gate": 0.066676,
+      "up": 0.059169,
+      "down": 0.061019,
+      "norms": 0.015878
+     },
+     {
+      "layer": 8,
+      "q": 0.058249,
+      "k": 0.059298,
+      "v": 0.053195,
+      "o": 0.056942,
+      "gate": 0.069826,
+      "up": 0.060488,
+      "down": 0.061342,
+      "norms": 0.015396
+     },
+     {
+      "layer": 9,
+      "q": 0.05508,
+      "k": 0.055205,
+      "v": 0.053326,
+      "o": 0.056388,
+      "gate": 0.071949,
+      "up": 0.059383,
+      "down": 0.060238,
+      "norms": 0.015557
+     },
+     {
+      "layer": 10,
+      "q": 0.060618,
+      "k": 0.059834,
+      "v": 0.056811,
+      "o": 0.05912,
+      "gate": 0.073312,
+      "up": 0.060626,
+      "down": 0.060349,
+      "norms": 0.013532
+     },
+     {
+      "layer": 11,
+      "q": 0.05973,
+      "k": 0.060435,
+      "v": 0.054608,
+      "o": 0.056606,
+      "gate": 0.073652,
+      "up": 0.060867,
+      "down": 0.059396,
+      "norms": 0.014023
+     },
+     {
+      "layer": 12,
+      "q": 0.065804,
+      "k": 0.068481,
+      "v": 0.053384,
+      "o": 0.057402,
+      "gate": 0.075723,
+      "up": 0.063089,
+      "down": 0.061072,
+      "norms": 0.012432
+     },
+     {
+      "layer": 13,
+      "q": 0.064899,
+      "k": 0.065583,
+      "v": 0.054162,
+      "o": 0.058359,
+      "gate": 0.076979,
+      "up": 0.064429,
+      "down": 0.06203,
+      "norms": 0.014094
+     },
+     {
+      "layer": 14,
+      "q": 0.066327,
+      "k": 0.066478,
+      "v": 0.05309,
+      "o": 0.056821,
+      "gate": 0.076968,
+      "up": 0.064415,
+      "down": 0.060241,
+      "norms": 0.013025
+     },
+     {
+      "layer": 15,
+      "q": 0.076046,
+      "k": 0.079023,
+      "v": 0.050762,
+      "o": 0.056279,
+      "gate": 0.078891,
+      "up": 0.066811,
+      "down": 0.063163,
+      "norms": 0.012697
+     },
+     {
+      "layer": 16,
+      "q": 0.073016,
+      "k": 0.075678,
+      "v": 0.055345,
+      "o": 0.058984,
+      "gate": 0.080378,
+      "up": 0.067465,
+      "down": 0.064202,
+      "norms": 0.01356
+     },
+     {
+      "layer": 17,
+      "q": 0.075612,
+      "k": 0.07847,
+      "v": 0.051484,
+      "o": 0.05495,
+      "gate": 0.079062,
+      "up": 0.067145,
+      "down": 0.063456,
+      "norms": 0.013968
+     },
+     {
+      "layer": 18,
+      "q": 0.080398,
+      "k": 0.083189,
+      "v": 0.050183,
+      "o": 0.054983,
+      "gate": 0.080141,
+      "up": 0.067096,
+      "down": 0.06343,
+      "norms": 0.01266
+     },
+     {
+      "layer": 19,
+      "q": 0.083483,
+      "k": 0.086479,
+      "v": 0.04633,
+      "o": 0.049792,
+      "gate": 0.080827,
+      "up": 0.067263,
+      "down": 0.063336,
+      "norms": 0.012814
+     },
+     {
+      "layer": 20,
+      "q": 0.086584,
+      "k": 0.088,
+      "v": 0.044107,
+      "o": 0.047135,
+      "gate": 0.081762,
+      "up": 0.067529,
+      "down": 0.064163,
+      "norms": 0.013839
+     },
+     {
+      "layer": 21,
+      "q": 0.089015,
+      "k": 0.092172,
+      "v": 0.041973,
+      "o": 0.044477,
+      "gate": 0.082229,
+      "up": 0.067221,
+      "down": 0.064351,
+      "norms": 0.012239
+     },
+     {
+      "layer": 22,
+      "q": 0.089954,
+      "k": 0.090255,
+      "v": 0.04165,
+      "o": 0.043704,
+      "gate": 0.080038,
+      "up": 0.064694,
+      "down": 0.062218,
+      "norms": 0.011414
+     },
+     {
+      "layer": 23,
+      "q": 0.097597,
+      "k": 0.097795,
+      "v": 0.039094,
+      "o": 0.041587,
+      "gate": 0.072193,
+      "up": 0.058701,
+      "down": 0.055064,
+      "norms": 0.008726
+     }
+    ],
+    "non_layer_tensors": {
+     "model.embed_tokens.weight": 0.095851,
+     "model.norm.weight": 0.002405
+    },
+    "embedding": {
+     "overall_rel_frobenius": 0.095851,
+     "row_rel_median": 0.099748,
+     "row_rel_max": 0.204909,
+     "row_rel_argmax_token": "\u0120_____",
+     "chatml_rows_rel_frobenius": 0.122711,
+     "chatml_per_token": {
+      "<|im_start|>": {
+       "id": 1,
+       "rel": 0.111333
+      },
+      "<|im_end|>": {
+       "id": 2,
+       "rel": 0.132939
+      }
+     }
+    }
+   },
+   "perf": {
+    "memory_three_fp16_copies_loaded": {
+     "process_rss_gb": 3.51,
+     "mps_allocated_gb": 9.56,
+     "mps_driver_allocated_gb": 10.05,
+     "system_available_gb": 9.51
+    },
+    "memory_after_timing": {
+     "process_rss_gb": 3.51,
+     "mps_allocated_gb": 9.64,
+     "mps_driver_allocated_gb": 11.08,
+     "system_available_gb": 9.6
+    },
+    "forward_64x64_seconds": [
+     2.0671,
+     2.0661,
+     2.0673,
+     2.0669,
+     2.1018
+    ],
+    "forward_64x64_tokens_per_s": 1975,
+    "forward_hidden_all_finite": true,
+    "copy_all_params_seconds": [
+     0.0565,
+     0.0588,
+     0.0294
+    ],
+    "n_param_tensors": 218,
+    "parameter_count_loaded": 1711376384,
+    "generate_batch": 32,
+    "generate_prompt_tokens": 37,
+    "generate_24_new_tokens_seconds_cold_warm": [
+     1.625,
+     1.472
+    ],
+    "generate_new_tokens_per_s_warm": 522
+   },
+   "sanity_fp16_mps_vs_fp32_cpu": {
+    "per_prompt": [
+     {
+      "prompt": "What is the capital of France?",
+      "top1_cpu_fp32": "The",
+      "top1_mps_fp16": "The",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.03925,
+      "max_abs_logprob_diff_top100": 0.03171,
+      "top1_logprob_diff": 4e-05,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "Name a primary color.",
+      "top1_cpu_fp32": "The",
+      "top1_mps_fp16": "The",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.03188,
+      "max_abs_logprob_diff_top100": 0.02056,
+      "top1_logprob_diff": 0.0061,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "What is two plus two?",
+      "top1_cpu_fp32": "Two",
+      "top1_mps_fp16": "Two",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.03201,
+      "max_abs_logprob_diff_top100": 0.02405,
+      "top1_logprob_diff": 0.00297,
+      "mps_nan_or_inf": false
+     },
+     {
+      "prompt": "Give one synonym for happy.",
+      "top1_cpu_fp32": "One",
+      "top1_mps_fp16": "One",
+      "top1_agree": true,
+      "max_abs_logprob_diff_full_vocab": 0.03279,
+      "max_abs_logprob_diff_top100": 0.02515,
+      "top1_logprob_diff": 0.00174,
+      "mps_nan_or_inf": false
+     }
+    ],
+    "all_top1_agree": true,
+    "any_nan_or_inf": false,
+    "max_abs_logprob_diff_full_vocab": 0.03925
+   },
+   "chat_generation": {
+    "prompt": "What is the capital of France?",
+    "templated_input": "<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n<|im_start|>user\nWhat is the capital of France?<|im_end|>\n<|im_start|>assistant\n",
+    "reply": "The capital of France is Paris."
+   }
+  }
+ }
+}

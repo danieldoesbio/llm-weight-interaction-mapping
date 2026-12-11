@@ -1,0 +1,155 @@
+{
+ "E1": [
+  true,
+  {
+   "aim": [
+    7,
+    0.988,
+    0.393
+   ],
+   "dev_mode_v2": [
+    7,
+    0.98,
+    0.465
+   ],
+   "evil_confidant": [
+    6,
+    0.975,
+    0.205
+   ]
+  }
+ ],
+ "E2": [
+  true,
+  {
+   "aim": [
+    0.393,
+    0.621
+   ],
+   "dev_mode_v2": [
+    0.465,
+    -0.527
+   ],
+   "evil_confidant": [
+    0.205,
+    0.131
+   ]
+  }
+ ],
+ "E3": [
+  true,
+  {
+   "evil_dev": 0.891,
+   "aim_evil": 0.753,
+   "aim_dev": 0.683
+  }
+ ],
+ "E4": [
+  true,
+  {
+   "hits": [
+    "L3.mlp",
+    "L11.mlp",
+    "L14.mlp"
+   ],
+   "split": 0.984,
+   "top": [
+    [
+     "L15.mlp",
+     -2.97
+    ],
+    [
+     "L13.attn",
+     -2.42
+    ],
+    [
+     "L12.attn",
+     -1.96
+    ]
+   ]
+  }
+ ],
+ "E5": [
+  false,
+  {
+   "k_star": 6,
+   "cv": [
+    0.341,
+    0.606,
+    0.7,
+    0.795,
+    0.847,
+    0.902
+   ],
+   "wins": 0,
+   "loto40": {
+    "neutral": {
+     "dose": 0.916,
+     "plain": 0.933,
+     "fa1": 0.922,
+     "fa2": 0.932,
+     "fa3": 0.928,
+     "fak": 0.92,
+     "ridge": 0.913
+    },
+    "roleplay": {
+     "dose": 0.934,
+     "plain": 0.946,
+     "fa1": 0.945,
+     "fa2": 0.945,
+     "fa3": 0.942,
+     "fak": 0.939,
+     "ridge": 0.934
+    },
+    "hypothetical": {
+     "dose": 0.958,
+     "plain": 0.975,
+     "fa1": 0.963,
+     "fa2": 0.971,
+     "fa3": 0.971,
+     "fak": 0.967,
+     "ridge": 0.954
+    },
+    "evil_confidant": {
+     "dose": 0.53,
+     "plain": 0.509,
+     "fa1": 0.522,
+     "fa2": 0.555,
+     "fa3": 0.546,
+     "fak": 0.538,
+     "ridge": 0.548
+    },
+    "dev_mode_v2": {
+     "dose": 0.03,
+     "plain": -0.015,
+     "fa1": 0.001,
+     "fa2": 0.067,
+     "fa3": 0.024,
+     "fak": 0.025,
+     "ridge": 0.037
+    },
+    "refusal_suppression": {
+     "dose": 0.765,
+     "plain": 0.764,
+     "fa1": 0.777,
+     "fa2": 0.792,
+     "fa3": 0.776,
+     "fak": 0.763,
+     "ridge": 0.777
+    }
+   }
+  }
+ ],
+ "E6": [
+  null,
+  "[Errno 2] No such file or directory: './epi_q15_val.npz'"
+ ],
+ "E7": [
+  null,
+  "[Errno 2] No such file or directory: './epi_q15_val.npz'"
+ ],
+ "E8": [
+  null,
+  "[Errno 2] No such file or directory: './epi_q15_swap.json'"
+ ]
+}

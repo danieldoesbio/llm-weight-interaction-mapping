@@ -1,0 +1,12 @@
+{
+ "title": "Format-swap test of the survey general factors (pre-stated)",
+ "filed_utc": "2026-12-06T06:04Z",
+ "state_of_knowledge": "Main chat mix analysis seen (PC1 74%, A/B AI-risk traits load on PC2). No swap data measured. items_swap.json sha256 2722cb186f6fc292dd51d7801716dd6f1517f19046ef4dc961694007280763db, built by mk_swap.py; scored on the first 200 mix genotypes; analysis an_swap.py.",
+ "lean": "Format hypothesis: the PC1/PC2 split mostly follows answer format.",
+ "predictions": [
+  {"id": "F1", "test": "AI-risk items asked as Yes/No (swap_aar_yn): median PC1 R2 over reliable traits >= 0.4, and at least 0.2 above the same items in A/B form (swap_aar_ab)."},
+  {"id": "F2", "test": "Persona statements asked as A/B (swap_persona_ab): median PC1 R2 <= 0.3, and at least 0.3 below the same traits in the original Yes/No battery."},
+  {"id": "F3", "test": "Same AI-risk items, A/B vs Yes/No form: median cross-format dose-partial rG < 0.5 (traits reliable in both forms)."}
+ ],
+ "interpretation": "F1 and F2 pass -> factors are answer-format factors; both fail -> content factors; mixed -> both."
+}

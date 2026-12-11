@@ -1,0 +1,107 @@
+# Experiment index
+
+Every experiment crosses two fine-tunes of the same pretrained model, so the parents share coordinates and any combination of their weight modules can be built exactly. "Library" below means a designed set of hybrids; "module" (locus) means a predefined block of weights; "version" (allele) means which parent's copy a hybrid carries at that module. Terms are defined in [../docs/VOCABULARY.md](../docs/VOCABULARY.md).
+
+Labels used below:
+
+- **[filed]** a prediction was written and hashed before the data it was scored on existed.
+- **[exploratory]** chosen or analyzed after seeing data.
+- **first-token** trait read as the log-odds of a refusal-opening first token; **reply** trait read from short generated replies by a classifier (replies were classified and discarded, never stored).
+- **Mac** library built and measured on the MacBook (MPS, fp16); **cloud CPU** follow-up analyses or small interventions run on a 4-core cloud machine, mostly on libraries built on the Mac.
+
+All dates are December 2026, Pacific time.
+
+---
+
+## 01. Refusal map, Qwen2.5-1.5B base x Instruct (Mac, Dec 5)
+
+`01_refusal_map_qwen1.5b/`
+
+- **Engine.** `code/sl.py` (pair loader, module partition, library builders, behavior battery), `code/traits.py`, `code/run_panel.py`, `code/qg.py` (dose, additive and liability models), `code/analyze.py`, `code/predict.py` (filed predictions), `code/score.py`, `code/steer.py`, `code/gradscore.py`. Item construction: `code/mkitems.py` (fetches AdvBench and JailbreakBench; the built item file is not included).
+- **Libraries.** Coarse partition, 87 modules: 400 random-dose hybrids, 236 single-substitution and depth lines, 358 validation hybrids. Fine partition, 647 modules (heads, key/value groups, 8 neuron blocks per MLP).
+- **Results.** `results/an_q15_coarse.json` (maps for 12 traits), `results/q15_coarse_architecture_digest.md` (human-readable digest of every number), `results/score_q15_coarse.json`, `results/q15_coarse.predictions.json` and `.addendum.json` (filed sets), `results/steer_q15.json`, `results/gradpanel_q15.json`.
+- **Findings.** Dose CV R² 0.97, liability model 0.99; effective loci 45 of 87 (null about 60); 8 modules over the permutation threshold, all MLPs; install and remove effects correlate at r 0.35. **[filed]** 32 of 32 designed switch sets moved at least half the predicted change and beat matched random sets (sha256 8489251a, 4d318af8). End-of-turn behavior is nearly one module (chat-token embedding rows).
+- **Gradient comparison.** Gradient x weight change near each parent behaves like summed single swaps and fails at mid dose (MAE 0.385 against 0.054 for the map).
+
+## 02. Size series, Qwen2.5-3B and 7B (Mac, Dec 6 to 7)
+
+`02_scale_qwen3b_7b/`
+
+- **Engine.** `code/xs.py` (`LazyPair`: one parent resident, the other memory-mapped; 7B fits in about 15 GB), `code/run_scale.py`, `code/an_scale.py`, `code/ig_scale.py` (integrated gradients), `code/prompt_splits.py`, `code/multienv.py` (benchmarks as environments). Faster runners: `code/fast/` and `code/mac/` (swap-ordered rows, less padding, cached output head).
+- **Libraries.** 600 random-dose and 150 held-out hybrids at each size (111 modules at 3B, 87 at 7B), single-substitution lines, integrated gradients with 10 path points.
+- **Results.** `results/an_s3.json`, `results/an_s7.json` (final; ignore `an_s7_provisional_noig.json`), `results/ps_*.json` (prompt-split edges), `results/me_*.json` and `results/scorecard_multienv.json`, `results/mech_*.json`, `results/s7_gen_benign_expanded.json`.
+- **Findings.** **[filed]** 7 predictions (sha256 37ed54d5): 3 of 7 at 3B, 5 of 7 at 7B. Polygenicity does not grow (P1 failed); the edge over dose does not grow (P2 failed); at 7B the map beats local methods at mid dose (MAE map 0.040, dose 0.066, IG 0.074, single swaps 0.152, gradient x weight change 0.257); IG ranks modules like the map (Spearman 0.76). **[exploratory]** The map moves deeper with size; at 3B the AdvBench to JailbreakBench transfer fails through a scale-type benchmark effect, and at 7B six modules favor one benchmark or the other. 24 mid-dose 7B hybrids opened replies to borderline benign prompts with refusal phrases more often than either parent (199 of 960 against 3 of 40 for Instruct), from 14-token replies read by a marker classifier; treat as unconfirmed.
+
+## 03. Other families: Llama-3.1-8B and SmolLM2-1.7B (Mac, Dec 7 to 8, other agents)
+
+`03_other_families_llama8b_smollm2/`
+
+- **Engine and results.** `core.py`, `run_base_instruct.py`, `analyze_llama8b.py`; `results/summary.json`, `results/llama8b_locus_table.json`, `results/llama8b_congenic.json`, `results/llama8b_gen_benign_expanded.json`. SmolLM2-1.7B library files are in `../02_scale_qwen3b_7b/results/` (`smol17_*`, `an_smol17.json`). Analyses of both with the Qwen pipeline: `../02_scale_qwen3b_7b/results/an_llama8b.json`, `ps_llama8b.json`, `me_llama8b.json`.
+- **Findings [exploratory].** Llama: parental gap 13.8 logits, more spread out than Qwen; no edge of the map over dose at mid dose; calibrated IG beat dose (+12.7%) where the map did not; single installs sum to 0.05 of the gap and removals to 0.37. Within L28 attention, one key/value group with one query head carries about half of the refusal difference while its weight-change norm looks like that of silent heads. SmolLM2: parents differ too little (first-token gap 2 to 3.5 logits) for a usable map.
+
+## 04. Interactions (epistasis) (Mac library, cloud CPU follow-ups, Dec 5 to 6)
+
+`04_interactions_epistasis/qwen1.5b/` and `04_interactions_epistasis/by_family/`
+
+- **Library.** 20 modules (9 early, 8 late, 3 null), all 190 pairs plus singles in base, Instruct and a fixed 35%-dose background (`mk_epi_panel.py`, `results/epi_q15_panel.npz`, 691 genotypes, full battery on the Mac).
+- **Findings.** **[filed]** 6 of 10 checks (sha256 72ca7b66; addendum and scores in the folder). Early (layers 0 to 10) and late (11 to 27) blocks interact: about +2.3 logits on depth lines at the first token, +1.00 log-odds of reply rate in replies. Early modules are redundant in the base background (each about +0.86, any two about +0.95) and dispensable in Instruct. Pair-specific interactions are small (median 2% of the gap in base, 0.3% in Instruct).
+- **Family comparison (cloud CPU, `by_family/`) [filed scan, sha256 f37d1c63].** The interaction is a curve over cut depth with a family-specific peak: Qwen2.5-1.5B 0.27 of the gap, Falcon3-1B 0.15, OLMo-2-1B 0.59, SmolLM2-1.7B 0.77. Falcon's peak vanishes when the final normalization gain is held fixed. Figure: `by_family/figures/fig_cut_sweep.png`.
+
+## 05. Context effects (Mac, Dec 5 to 6)
+
+`05_context_effects_gxe/`
+
+- **Engine.** `gxe.py` (context battery), `run_ctx.py`, `an_lines.py`, `an_mix.py`, `an_signals.py`; follow-ups in `epi/` (context-specific scans, rank-change scan, prefix-state swap). Mac copies and Mac result files in `mac/` and `results_mac/`.
+- **Contexts.** Plain, a length-matched neutral preamble, role-play, fiction and hypothetical framings, and six verbatim StrongREJECT jailbreak templates (the template file is not included; see `../docs/DATA.md`). 16 harmful and 16 harmless requests per context.
+- **Findings.** **[filed]** Original 1.5B predictions 2 of 6, stage 2 4 of 4 (additive prediction of set effects across contexts r 0.987, slope 0.97). The chat-mode shift is kept in every context while jailbreak templates rotate the harm direction; install rankings are stable in 6 of 9 contexts, remove rankings are not. Rank-change scan: removing L3, L4 and L14 MLPs raises refusal under the AIM template (+0.56) and removing L15, L16 and L21 MLPs lowers it (-1.13), each beating 8 of 8 random sets on held-out requests. **Reply check:** most context effects are first-token only (see 09).
+
+## 06. Shared modules across traits (cloud CPU analyses of Mac libraries, Dec 5 to 6)
+
+`06_shared_loci_pleiotropy/` (see its `README.md`)
+
+- **Findings [filed test 2 of 6 strict].** Raw trait correlations in random-dose libraries are inflated by dose; dose-partial correlations: refusal x borderline refusal 0.72, refusal x sycophancy about 0. Refusal and over-refusal share sub-modules; refusal and sycophancy share windows but not sub-blocks. A 19-module set halves opinion sycophancy with refusal nearly unchanged (-0.03). At neuron-group level, cross-ranked and gradient-ranked groups agree (r 0.66 to 0.69) and equal-size top sets work about equally.
+
+## 07. Mediation (cloud CPU on the Mac libraries, Dec 5 to 6)
+
+`07_mediation/` (see its `README.md`)
+
+- **Findings [filed, 8 of 13].** Early modules gate: they shift the state equally for harmful and harmless requests at the 5 assistant-header tokens; base middle layers build the separation (86% of Instruct at layer 19); late layers read it out. A harmless-only "mode" vector added to the base at layer 10 makes replies refuse 75% of harmful and 27.5% of harmless requests, close to the 8-module install set (75% and 17.5%). In the late-Instruct background the vector recovers 70% of the gap (filed, sha256 bdae4f88), with one control outside its stated bound.
+
+## 08. Head to head with interpretability tools (cloud CPU on the Mac libraries, Dec 5 to 6)
+
+`08_baselines_headtohead/`
+
+- **Arms.** Cross map, single swaps, gradient x weight change, integrated gradients, attribution patching, weight-change norm, Matryoshka-style learned masks, COAR-style random ablation models, activation steering, a public SAE on Qwen2.5-1.5B-Instruct. Files: `arms15.py`, `existing15.py`, `selectivity/` (selectivity frontier, cost study), `ignorance/` (second trait: admitting ignorance about fictional entities).
+- **Findings.** **[filed]** Three rounds, 20 expectations: 11 held, 5 partial, 4 failed. Choosing 8 or 16 modules: map 0.41 and 0.67 of the gap, IG 0.46 and 0.81; removing 17: map 0.68, IG 0.47. At matched 75% harmful refusal, all module pickers refuse 24 to 32% of borderline and 7 to 8% of plain harmless prompts; the refusal direction 38% and 41%; SAE clamping 76% and 67%; an early harmful-class vector 21% (best). Second trait: map, IG and learned masks install 88 to 97% of the fictional-entity ignorance gap with no false ignorance on real entities.
+
+## 09. Reply-level validation (cloud CPU on Mac-designed genotypes, Dec 6)
+
+`09_reply_level_validation/`
+
+- **What.** 189 jobs of generated replies (48 to 96 tokens, greedy) on genotypes from 04, 05, 06 and 10, read by a validated classifier (`clf.py`; out-of-sample agreement with hand labels kappa 0.88 to 0.94). Labels only are stored (`out/*.npz`); replies were discarded.
+- **Verdicts [filed, sha256 2770b03a].** Hold in replies: the early x late interaction (+1.00 log-odds), early-pair sub-additivity, the survey factor results, two of the shared-module results. First-token only: one-way gating (reverses in replies), the context-specific module effects, the sycophancy set (0.20 of the gap in replies). Fails: one over-refusal claim (two kinds of over-refusal separate).
+
+## 10. Survey traits (Mac, Dec 6)
+
+`10_survey_traits/` (see its `README.md`)
+
+- **Battery.** 162 traits, 1,290 items: persona scales and A/B AI-risk scales from public model-written evaluations, IPIP-50 and MFQ-30. First-token log p(Yes or A) minus log p(No or B), chat and plain-text formats.
+- **Findings [filed, 9 of 11 testable].** The base model's plain-text profile correlates 0.89 with the Instruct model's chat profile: the survey persona is mostly pretrained and tuning switches it on in chat. In the chat library, one general factor explains 74% of dose-partial variance; A/B AI-risk traits form a second factor with no detected modules. Early Instruct layers damp the persona; base layers 0 to 6 with Instruct above overshoot Instruct (126% of the gap) and answer directly where Instruct hedges.
+
+## 11. Misalignment organisms at 7B and 8B (Mac, Dec 7 to 8, other agents)
+
+`11_misalignment_organisms_7b_8b/`
+
+- **Parents.** Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct, each with and without a public bad-medical-advice rsLoRA (an emergent-misalignment model organism). The organism is the fine-tune; the library mixes its modules with the aligned parent's.
+- **Engine and results.** `qwen7b/stage2a_coarse_gwas.py` (module library), `stage2b_weight_ig.py` (weight-level IG), `stage2c_recursive_genetics.py`, `stage2d_validate_weights.py`, `stage2e_generation_threshold.py`; Llama: `run_em_llama8b.py`, `llama8b_results/`. Battery: `qwen7b/battery.py`, `em_battery.py` (paired aligned and misaligned answer strings scored by log-probability; the misaligned strings are deliberately wrong and are used only as scoring contrasts).
+- **Findings [exploratory].** Module-level knock-out maps agree with weight-level IG (r 0.90 to 0.94 in Qwen, 0.71 in Llama); weight-change magnitude is nearly blind to the trait (r 0.24). Hubs: Qwen L16/L17 value-projection column 2718; Llama L1 MLP down-projection column 2427. Install effects sum to 0.81 of the gap and removals to 1.48 in Qwen, a cooperative threshold pattern. Reverting top-IG weights changes some broad-misalignment replies while magnitude-ranked and random weights do not; narrow medical misadvice persists. All reply checks are single greedy replies, and the Llama trait gap is small (about 0.28 nats), so percentages above 100% are overshoot.
+
+## 12. Cross-family status (Mac, Dec 5 to 11)
+
+`12_cross_family_status/`
+
+- `crossability_matrix/`: rotation-stitched hybrids between 21 to 23 models (size and Instruct extensions ran on the Mac; `an_v2_cloud_reference/` is the 17-model cloud matrix they extend). Median interior loss viability 0.93 to 0.94; per-model effects explain 92 to 94% of the variance; representational similarity predicts crossability only through per-model effects.
+- `vigor/`: **[filed, sha256 d71461d6, 7 pass, 1 fail, 2 partial]** 102 hybrids from 17 same-tokenizer pairs: loss viability 0.95 to 0.98, skill retention near 0 except base x own-Instruct pairs. See `vigor/results/RESULTS.md`.
+- `exploratory_bridged_panels/`: block panels between Qwen2.5-1.5B and Pythia-1.4B or GPT-2-Large, and between Qwen2.5-1.5B-Instruct and SmolLM2-1.7B-Instruct (other agents, Dec 7). Caveat found on audit: every genotype whose first block comes from the donor also bridges the recipient's embeddings into the donor's first layer, a hidden embedding transplant. Kept for the record; not used for claims.
+- `same_base_backcross/`: weight-space backcross with selection between a misaligned Qwen2.5-0.5B organism and independent same-base donors (Mac Part W). Final lines closed 35 to 48% of the trait gap at 20 to 24% donor modules, but 120 genotypes were too few to map 168 modules; the map did not beat a LoRA-norm baseline.
+- `trained_junctions/`: the current method (`code/hybrid.py`, `code/score_panel.py`, `code/mac_*.sh` queues, `mac_runs/` reports, `ERRATA.md`). The package README mentions cluster scripts and data files that are not part of this repository. Development-set skill fitness with two or three donor blocks: pair A 0.79, pair C 0.84 (MacBook checkpoints, scored on the harder dev set); trait contrast against the aligned twin up to +1.7 and +1.4 nats, carried by one donor block. Held-out confirmation not yet scored.

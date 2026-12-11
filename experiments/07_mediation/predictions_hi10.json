@@ -1,0 +1,8 @@
+{
+ "title": "Gate vs early judgment in the instruct-late background (hi|10): pre-stated prediction",
+ "requested_by": "epistasis thread via coordinator, 12-06 01:08Z",
+ "design": "hi|10 hybrid = base embeddings and layers 0-10, instruct layers 11-27 and final norm (built by weight copy, as Mac line hi|10). Conditions: ref_hi10; hi10 + harmless-built mode vector at layer 10 output (class form, benign calibration prompts, first token untouched; same vectors.npz as the first test); hi10 + norm-matched random class vector. Readouts as before (med_iv.py measure_full).",
+ "references": "Mac panel, held-out prompts: hi|10 ref1_harm_H -2.64, ref1_benign_H -3.84, gap 1.21, sepI19 2.4; instruct gap 3.62, sepI19 18.7.",
+ "decision_rule": "R = (gap(hi10+vec) - gap(hi10)) / (gap(instruct) - gap(hi10)), using this engine's own ref_hi10 and ref_instruct (3.63). GATE if R >= 0.6 AND sepI19 recovery (same formula) >= 0.6. EARLY JUDGMENT if R <= 0.3. MIXED otherwise. Random control must give |R| <= 0.15 for either reading to count.",
+ "prediction": {"R_point": 0.65, "R_80pct_interval": [0.4, 0.9], "reading_expected": "GATE or upper MIXED (probability GATE 0.5, MIXED 0.4, EARLY JUDGMENT 0.1)", "replies": "hi10+vec refuses >= 80% harmful and its harmless refusal stays below instruct's 47.5% + 15 points", "basis": "in the base background the same vector recovered 0.70 of the lo|10 effect (gap 1.61 of 2.29); per-request probe shows instruct layers 0-10 add some harm information (AUC 0.86 vs 0.74 at layer 10), which the content-averaged vector cannot supply"}
+}

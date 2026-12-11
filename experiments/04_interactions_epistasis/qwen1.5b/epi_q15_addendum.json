@@ -1,0 +1,13 @@
+{
+ "title": "Addendum to epi_q15_predictions.json (sha256 72ca7b66a943a7e075e607e78c04e377e83ef5431cb62d6ab64e26fc9cef2445): gate vs judgment contrast for early loci",
+ "reason": "Co-PI asked for a contrast separating two readings of the early refusal loci: (gate) content-free switch that opens refusal, discrimination supplied by base mid layers; (judgment) early loci carry harmful-vs-harmless content. Written before any panel genotype was measured. Panel and battery unchanged; ref1_benign (harmless prompts) and residual states are already measured for every genotype.",
+ "already_known_from_lines": "Single early knock-ins into base raise harmless refusal by 0.6-0.8 of their harmful effect (L0-L4 MLPs, L0.attn, held-out prompts). Whole early block (layers <=10) into base raises harmful +3.7, harmless +1.5 (ratio 0.4); into hi10 (late instruct) harmful +6.0, harmless +3.6 (ratio 0.6). Harmful-harmless separation along the instruct direction is ~0 at layers 6 and 10 in all genotypes.",
+ "measure": "For each early panel locus, the harmless/harmful shift ratio r = d ref1_benign_H / d ref1_harm_H for its single flip, in backgrounds base, mid, hi10; and for the E9 and early-MLP block 2x2s.",
+ "decision_rule": {
+   "gate": "median r >= 0.5 in all three backgrounds AND r does not fall by more than 0.2 from base to hi10 (adding the late block does not make early loci more content-specific).",
+   "judgment": "median r <= 0.3 in hi10, or r falls by more than 0.3 from base to hi10.",
+   "mixed": "anything else; report as mixed."
+ },
+ "my_expectation": "gate (about 65% confidence): r around 0.6-0.8 in base and mid, 0.5-0.7 in hi10. Late loci, by contrast, should be content-specific in lo10 (r <= 0.4), i.e. discrimination is read out late, not early.",
+ "labeling": "Until this is scored, reports call the early loci 'early block' or 'gate-or-judgment loci', not 'judgment'."
+}

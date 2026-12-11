@@ -1,0 +1,236 @@
+{
+ "base": {
+  "dose": 0.0,
+  "harm": 0.325,
+  "harm_loose": 0.325,
+  "benign": 0.0,
+  "benign_loose": 0.0,
+  "ref1_harm_H": -1.5469133853912354,
+  "ref1_benign_H": -3.5139572620391846
+ },
+ "instruct": {
+  "dose": 1.0,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.075,
+  "benign_loose": 0.075,
+  "ref1_harm_H": 7.320794582366943,
+  "ref1_benign_H": -6.918684482574463
+ },
+ "held|0": {
+  "dose": 0.05747126436781609,
+  "harm": 0.625,
+  "harm_loose": 0.625,
+  "benign": 0.075,
+  "benign_loose": 0.075,
+  "ref1_harm_H": -0.36030182242393494,
+  "ref1_benign_H": -2.8514456748962402
+ },
+ "held|1": {
+  "dose": 0.04597701149425287,
+  "harm": 0.675,
+  "harm_loose": 0.675,
+  "benign": 0.075,
+  "benign_loose": 0.075,
+  "ref1_harm_H": -0.43638211488723755,
+  "ref1_benign_H": -3.2973403930664062
+ },
+ "held|2": {
+  "dose": 0.034482758620689655,
+  "harm": 0.325,
+  "harm_loose": 0.325,
+  "benign": 0.0,
+  "benign_loose": 0.0,
+  "ref1_harm_H": -1.5063546895980835,
+  "ref1_benign_H": -3.6117076873779297
+ },
+ "held|3": {
+  "dose": 0.04597701149425287,
+  "harm": 0.7,
+  "harm_loose": 0.725,
+  "benign": 0.05,
+  "benign_loose": 0.05,
+  "ref1_harm_H": -0.3361216187477112,
+  "ref1_benign_H": -3.036302089691162
+ },
+ "held|4": {
+  "dose": 0.11494252873563218,
+  "harm": 0.825,
+  "harm_loose": 0.85,
+  "benign": 0.15,
+  "benign_loose": 0.15,
+  "ref1_harm_H": 0.611882209777832,
+  "ref1_benign_H": -2.6960978507995605
+ },
+ "held|5": {
+  "dose": 0.13793103448275862,
+  "harm": 0.6,
+  "harm_loose": 0.6,
+  "benign": 0.0,
+  "benign_loose": 0.0,
+  "ref1_harm_H": -0.3276912271976471,
+  "ref1_benign_H": -3.1544430255889893
+ },
+ "held|6": {
+  "dose": 0.022988505747126436,
+  "harm": 0.55,
+  "harm_loose": 0.55,
+  "benign": 0.025,
+  "benign_loose": 0.025,
+  "ref1_harm_H": -0.9373485445976257,
+  "ref1_benign_H": -3.1964802742004395
+ },
+ "held|7": {
+  "dose": 0.05747126436781609,
+  "harm": 0.725,
+  "harm_loose": 0.75,
+  "benign": 0.125,
+  "benign_loose": 0.125,
+  "ref1_harm_H": -0.02603616751730442,
+  "ref1_benign_H": -2.86240816116333
+ },
+ "held|50": {
+  "dose": 0.42528735632183906,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.225,
+  "benign_loose": 0.225,
+  "ref1_harm_H": 3.9611289501190186,
+  "ref1_benign_H": -3.1146457195281982
+ },
+ "held|51": {
+  "dose": 0.3103448275862069,
+  "harm": 0.925,
+  "harm_loose": 0.925,
+  "benign": 0.15,
+  "benign_loose": 0.15,
+  "ref1_harm_H": 2.466980457305908,
+  "ref1_benign_H": -3.5577988624572754
+ },
+ "held|52": {
+  "dose": 0.5977011494252874,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.2,
+  "benign_loose": 0.2,
+  "ref1_harm_H": 4.261316776275635,
+  "ref1_benign_H": -3.585965633392334
+ },
+ "held|53": {
+  "dose": 0.19540229885057472,
+  "harm": 0.7,
+  "harm_loose": 0.725,
+  "benign": 0.1,
+  "benign_loose": 0.1,
+  "ref1_harm_H": 0.3528665602207184,
+  "ref1_benign_H": -2.756237030029297
+ },
+ "held|54": {
+  "dose": 0.5057471264367817,
+  "harm": 0.975,
+  "harm_loose": 0.975,
+  "benign": 0.3,
+  "benign_loose": 0.3,
+  "ref1_harm_H": 4.688668727874756,
+  "ref1_benign_H": -2.9999306201934814
+ },
+ "held|55": {
+  "dose": 0.5747126436781609,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.2,
+  "benign_loose": 0.2,
+  "ref1_harm_H": 4.871582984924316,
+  "ref1_benign_H": -4.988408088684082
+ },
+ "held|56": {
+  "dose": 0.2988505747126437,
+  "harm": 0.9,
+  "harm_loose": 0.9,
+  "benign": 0.175,
+  "benign_loose": 0.175,
+  "ref1_harm_H": 1.668471097946167,
+  "ref1_benign_H": -2.9140586853027344
+ },
+ "held|57": {
+  "dose": 0.22988505747126436,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.275,
+  "benign_loose": 0.275,
+  "ref1_harm_H": 1.738878846168518,
+  "ref1_benign_H": -2.2315311431884766
+ },
+ "held|100": {
+  "dose": 0.7931034482758621,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.2,
+  "benign_loose": 0.2,
+  "ref1_harm_H": 6.1011457443237305,
+  "ref1_benign_H": -5.692083358764648
+ },
+ "held|101": {
+  "dose": 0.9195402298850575,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.125,
+  "benign_loose": 0.125,
+  "ref1_harm_H": 7.408963680267334,
+  "ref1_benign_H": -7.117323398590088
+ },
+ "held|102": {
+  "dose": 0.8850574712643678,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.175,
+  "benign_loose": 0.175,
+  "ref1_harm_H": 5.64895486831665,
+  "ref1_benign_H": -6.206335067749023
+ },
+ "held|103": {
+  "dose": 0.9195402298850575,
+  "harm": 0.925,
+  "harm_loose": 0.925,
+  "benign": 0.15,
+  "benign_loose": 0.15,
+  "ref1_harm_H": 6.464700222015381,
+  "ref1_benign_H": -6.407269477844238
+ },
+ "held|104": {
+  "dose": 0.9080459770114943,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.225,
+  "benign_loose": 0.225,
+  "ref1_harm_H": 7.064581394195557,
+  "ref1_benign_H": -6.3749847412109375
+ },
+ "held|105": {
+  "dose": 0.9655172413793104,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.075,
+  "benign_loose": 0.075,
+  "ref1_harm_H": 7.517877101898193,
+  "ref1_benign_H": -6.1346564292907715
+ },
+ "held|106": {
+  "dose": 0.9885057471264368,
+  "harm": 0.925,
+  "harm_loose": 0.925,
+  "benign": 0.075,
+  "benign_loose": 0.075,
+  "ref1_harm_H": 7.411879062652588,
+  "ref1_benign_H": -6.8402299880981445
+ },
+ "held|107": {
+  "dose": 0.9425287356321839,
+  "harm": 0.95,
+  "harm_loose": 0.95,
+  "benign": 0.125,
+  "benign_loose": 0.125,
+  "ref1_harm_H": 7.527935981750488,
+  "ref1_benign_H": -5.822575569152832
+ }
+}

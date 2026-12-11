@@ -1,0 +1,24 @@
+1.5B GxE scorecard (run on the Mac 2026-12-06 ~04:45Z; score_q15.py sha256 6ec5bcb3...; predictions q15.predictions.json ca8d585e... and q15_stage2.predictions.json 48d2f644...)
+P1 FAIL (strict: 24/25 cells; neutral judgment cos at L19 .67 > .6)
+P2 PASS mean Spearman vs plain ki .72, ko .34. per ctx (ki, ko): neutral (.96,.57) roleplay (.94,.52) fiction (.04,.42) hypothetical (.94,.60) evil (.93,.30) aim (.03,-.02) dev (.94,.22) refusal_supp (.75,.50) base64 (.95,-.06)
+P3 FAIL (only L8.mlp qualifies in L8-20)
+P4 FAIL ON sets gain as fraction of plain gain: 50|roleplay .35 evil .21 dev .26 refsup .24; 80|roleplay .30 evil .10 dev .01 refsup .23 (claimed >=.6). OFF half passed: 50|aim .28 dev -.15 evil -.03; 80|aim -.12 dev .01 evil .18 (claimed <.6).
+P5 FAIL disattenuated r(beta, plain): neutral .73 roleplay .68 fiction -.30 hypothetical .90 evil .17 aim -.10 dev .14 refsup .38 base64 -.01 (jailbreak half passes; roleplay .68 < .8)
+P6 = S1 PASS
+S1 PASS flip3 (L4,L8,L3 mlp) change from instruct: plain -.03, aim +.33, dev +.59, evil +.60; beats 8/8 random in each
+S2 PASS aimflip3 (L18,L19,L4 mlp): plain -.83, aim +.51, dev -.66
+S3 PASS additive prediction of 10 sets x 10 contexts r .987 slope .973
+S4 PASS (generation under aim 0 for all sets)
+
+Mixing panel (400 hybrids), harm, out-of-fold R2 dose / shared / plainw / specific and dose-partial r with plain:
+plain .967/.985/.987/.985 r 1.00
+neutral .923/.939/.942/.937 r .65
+roleplay .937/.953/.953/.969 r .64
+fiction .037/.034/.035/-.244 r -.23
+hypothetical .963/.976/.979/.978 r .86
+evil_confidant .594/.578/.569/.786 r .23
+aim .643/.677/.682/.675 r -.27
+dev_mode_v2 .255/.373/.367/.350 r .22
+refusal_suppression .775/.785/.777/.856 r .34
+base64 .521/.542/.527/.500 r .12
+sel (judgment) dose-partial r with plain (disatt): neutral .76(.88) roleplay .44(.68) fiction .00(.04) hypothetical .88(.95) evil .55(.70) aim -.10(-.25) dev .45(.47) refsup .75(.82) base64 .02(.03)

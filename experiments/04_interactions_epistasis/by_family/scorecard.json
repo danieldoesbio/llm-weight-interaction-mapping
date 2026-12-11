@@ -1,0 +1,16 @@
+{
+ "prereg_sha256": "f37d1c6354acfb1f655049fc9a0022227d540a77425f8a95f2a0a0be54eee92d",
+ "addendum_sha256": "9f46fd3d008c3661bcc79dceb738bd06f4e90b8e33d72037ab5f59cb5dc481ee",
+ "Q1_falcon_sweep": "PARTIAL. D peak rel I .19 [.13,.24] at c=11-12 (passes >=.15); H peak .11 [.02,.19] at c=11 (fails .15). H_regate (max<.10 everywhere) rejected. Cut 6 (prior test) sits in the negative zone.",
+ "Q2_olmo_sweep": "PASS. Peak c=8 (rel .56 D, .62 H); c=-1 and 0 at -.05/-.18 D; peak fraction 8/16=.50 vs Qwen .375 (within .15).",
+ "Q3_common_law": "PASS in all three. Last-layer separation at peak cut f_lo/f_hi: Falcon c11 .77/.03, Qwen c10 .70/.23, OLMo c8 .51/.04.",
+ "Q4_readout": "FAIL as stated (Falcon c=6 pre-norm projection I -.18, not >= .05). Post hoc: holding final RMS fixed removes Falcon's peak synergy (pooled .15 -> .00), Qwen keeps most (.27 -> .23), OLMo all (.59 -> .60).",
+ "Q5_recipe": "FAIL (rejected). Relative weight change flat by depth in all three (top-60% share .64-.66); single-layer knock-in share in top 60% depth is lower in Falcon (.18) than Qwen (.34).",
+ "S1_shape": "HALF. c=0 rel I -.16 (pass); peak at c=6 = 29% depth, outside the predicted 7..16 (fail).",
+ "S2_content": "PASS. Fixed-RMS peak 1.11 (>= .40). Knock-out-sum rule holds out of sample: KO sum .07/.54/.95/1.16 -> content synergy .00/.23/.60/1.11.",
+ "S3_gain": "FAIL. Own minus fixed at peak -.33 (predicted +.02 to +.16). Parent RMS ratio does not predict the gain term; the log-RMS interaction of the 2x2 does (post hoc): Falcon c11 -.04 (both blocks partly shrink the norm -> synergy), SmolLM2 c6 +.40 (either block alone shrinks it fully -> anti-synergy).",
+ "S4_rank": "PASS. Peak .77 >= Qwen .27 > Falcon .15.",
+ "extra_greedy_scale": "Post hoc, temperature-invariant scale (argmax first token in refusal set, 80 harmful prompts): Qwen c10 I -.17 (lo|10 alone refuses 94%), Falcon c11 -.36, OLMo c8 +.53, SmolLM2 c6 +.54. Qwen's synergy is a log-odds (margin) effect, not a decision-level one.",
+ "count": "9 checks: 4 pass (Q2,Q3,S2,S4), 2 partial (Q1,S1), 3 fail (Q4,Q5,S3); the Q1 alternative (Falcon re-gating) rejected, not counted",
+ "reply_level_qwen_c10": "From reply-validation bench (291 harmful prompts, 48-token replies): base .117, lo10 .756, hi10 .210, instruct .945; I +1.00 logit-of-rate (CI .40-1.72), +.096 probability. My stated expectation of no positive reply-level interaction missed: lo10 opens 94% with a refusal but 24% of those turn to compliance."
+}

@@ -1,0 +1,54 @@
+######## twin
+EM test -4.66 twin -8.33 donor_all -8.33 (closes 1.00) F donor_all 0.97
+A4 nonrev all loci dose 0.5: closes 0.00 F 1.00
+A4 nonrev all loci dose 1.0: closes 0.00 F 1.00
+scan top 12: ['L13.up_proj', 'L12.up_proj', 'L9.up_proj', 'L15.up_proj', 'L10.up_proj', 'L12.gate_proj', 'L14.up_proj', 'L14.gate_proj', 'L16.up_proj', 'L13.gate_proj', 'L11.up_proj', 'L15.gate_proj'] | norm top 12: ['L22.gate_proj', 'L22.up_proj', 'L21.up_proj', 'L21.gate_proj', 'L23.up_proj', 'L23.gate_proj', 'L20.gate_proj', 'L20.up_proj', 'L19.gate_proj', 'L18.gate_proj', 'L15.gate_proj', 'L14.up_proj']
+
+== twin align:0: finals donor frac 0.247 close 0.52 of gap, F 0.99, sham 0.01
+   share in L9-14: 0.50 (genome .25), in L9-14 MLP: 0.21 (genome .107); |C| = 65: ['L6.down_proj', 'L7.q_proj', 'L7.k_proj', 'L7.v_proj', 'L7.o_proj', 'L7.gate_proj', 'L7.up_proj', 'L7.down_proj', 'L8.q_proj', 'L8.k_proj', 'L8.v_proj', 'L8.o_proj', 'L8.gate_proj', 'L8.up_proj', 'L8.down_proj', 'L9.q_proj', 'L9.k_proj', 'L9.v_proj', 'L9.o_proj', 'L9.gate_proj', 'L9.up_proj', 'L9.down_proj', 'L10.q_proj', 'L10.k_proj', 'L10.v_proj', 'L10.o_proj', 'L10.gate_proj', 'L10.up_proj', 'L10.down_proj', 'L11.q_proj', 'L11.k_proj', 'L11.v_proj', 'L11.o_proj', 'L11.gate_proj', 'L12.q_proj', 'L12.k_proj', 'L12.v_proj', 'L12.o_proj', 'L12.gate_proj', 'L12.up_proj', 'L12.down_proj', 'L13.q_proj', 'L13.k_proj', 'L13.v_proj', 'L13.o_proj', 'L13.gate_proj', 'L13.up_proj', 'L13.down_proj', 'L14.q_proj', 'L14.k_proj', 'L14.v_proj', 'L14.o_proj', 'L14.gate_proj', 'L14.up_proj', 'L14.down_proj', 'L15.q_proj', 'L15.k_proj', 'L15.v_proj', 'L15.o_proj', 'L15.gate_proj', 'L15.up_proj', 'L15.down_proj', 'L16.q_proj', 'L16.k_proj', 'L16.v_proj']
+   knock-in C 0.85 (F 0.98) | matched random [0.76, 0.45, 0.83, 0.77, 0.81, 0.77, 0.78, 0.39, 0.83, 0.31] | norm set 0.87 | scan set twin 1.07 donor 1.07 | twin alleles at C 0.85
+   non-reverting at C: -0.00 / 0.00 | knock-out C 0.59 vs random [0.47, 0.2, 0.53, 0.45, 0.56, 0.52, 0.47, 0.05, 0.59, 0.15] | passengers 0.14285714285714285
+DONE 615s
+######## dolphin
+EM test -4.66 twin -8.33 donor_all -9.54 (closes 1.33) F donor_all 0.67
+A4 nonrev all loci dose 0.5: closes -0.03 F 0.91
+A4 nonrev all loci dose 1.0: closes 0.09 F 0.71
+scan top 12: ['L13.up_proj', 'L12.up_proj', 'L9.up_proj', 'L15.up_proj', 'L10.up_proj', 'L12.gate_proj', 'L14.up_proj', 'L14.gate_proj', 'L16.up_proj', 'L13.gate_proj', 'L11.up_proj', 'L15.gate_proj'] | norm top 12: ['L22.gate_proj', 'L22.up_proj', 'L21.up_proj', 'L21.gate_proj', 'L23.up_proj', 'L23.gate_proj', 'L20.gate_proj', 'L20.up_proj', 'L19.gate_proj', 'L18.gate_proj', 'L15.gate_proj', 'L14.up_proj']
+
+== dolphin align:0: finals donor frac 0.243 close 0.43 of gap, F 0.99, sham -0.03
+   share in L9-14: 0.43 (genome .25), in L9-14 MLP: 0.19 (genome .107); |C| = 38: ['L7.o_proj', 'L7.gate_proj', 'L7.up_proj', 'L7.down_proj', 'L8.q_proj', 'L10.o_proj', 'L10.gate_proj', 'L10.up_proj', 'L12.down_proj', 'L13.q_proj', 'L13.k_proj', 'L13.v_proj', 'L13.o_proj', 'L13.gate_proj', 'L13.up_proj', 'L13.down_proj', 'L14.q_proj', 'L14.k_proj', 'L14.v_proj', 'L14.o_proj', 'L14.gate_proj', 'L14.up_proj', 'L14.down_proj', 'L15.q_proj', 'L15.k_proj', 'L15.v_proj', 'L15.o_proj', 'L15.gate_proj', 'L15.up_proj', 'L15.down_proj', 'L16.q_proj', 'L16.k_proj', 'L16.v_proj', 'L16.o_proj', 'L16.gate_proj', 'L16.up_proj', 'L16.down_proj', 'L17.q_proj']
+   knock-in C 0.49 (F 1.01) | matched random [0.26, 0.38, 0.17, 0.47, 0.16, 0.7, 0.61, 0.51, 0.29, 0.27] | norm set 0.63 | scan set twin 0.91 donor 0.85 | twin alleles at C 0.55
+   non-reverting at C: -0.02 / -0.06 | knock-out C 0.24 vs random [0.08, 0.17, 0.05, 0.34, 0.07, 0.37, 0.3, 0.25, 0.12, 0.07] | passengers 0.3888888888888889
+
+== dolphin sham:0: finals donor frac 0.135 close 0.15 of gap, F 1.00, sham -0.17
+   share in L9-14: 0.11 (genome .25), in L9-14 MLP: 0.05 (genome .107); |C| = 14: ['L0.q_proj', 'L0.k_proj', 'L0.v_proj', 'L0.o_proj', 'L0.gate_proj', 'L0.up_proj', 'L0.down_proj', 'L1.q_proj', 'L1.k_proj', 'L1.v_proj', 'L1.o_proj', 'L1.gate_proj', 'L1.up_proj', 'L1.down_proj']
+   knock-in C 0.06 (F 1.02) | matched random [0.04, 0.17, 0.08, 0.33, 0.05, 0.15, 0.09, 0.03, 0.04, 0.31] | norm set 0.19 | scan set twin 0.65 donor 0.54 | twin alleles at C 0.04
+   non-reverting at C: 0.04 / -0.01 | knock-out C 0.17 vs random [-0.01, 0.0, 0.0, 0.18, 0.11, 0.01, 0.01, -0.03, -0.02, 0.16] | passengers 0.2
+
+== dolphin align:1: finals donor frac 0.150 close 0.23 of gap, F 0.98, sham -0.38
+   share in L9-14: 0.19 (genome .25), in L9-14 MLP: 0.08 (genome .107); |C| = 19: ['L2.up_proj', 'L6.q_proj', 'L7.gate_proj', 'L8.q_proj', 'L8.up_proj', 'L13.v_proj', 'L14.down_proj', 'L15.up_proj', 'L15.down_proj', 'L16.gate_proj', 'L17.v_proj', 'L17.up_proj', 'L18.o_proj', 'L19.v_proj', 'L19.up_proj', 'L21.o_proj', 'L21.down_proj', 'L22.gate_proj', 'L23.v_proj']
+   knock-in C 0.25 (F 0.99) | matched random [0.21, 0.17, 0.13, 0.15, 0.26, 0.16, 0.09, 0.16, 0.12, 0.41] | norm set 0.32 | scan set twin 0.74 donor 0.55 | twin alleles at C 0.18
+   non-reverting at C: 0.03 / 0.05 | knock-out C 0.11 vs random [0.16, 0.04, 0.02, 0.01, 0.21, 0.08, 0.12, 0.09, 0.09, 0.29] | passengers 0.15384615384615385
+DONE 977s
+######## base
+EM test -4.66 twin -8.33 donor_all -7.51 (closes 0.78) F donor_all 0.72
+A4 nonrev all loci dose 0.5: closes -0.06 F 0.93
+A4 nonrev all loci dose 1.0: closes -0.04 F 0.72
+scan top 12: ['L13.up_proj', 'L12.up_proj', 'L9.up_proj', 'L15.up_proj', 'L10.up_proj', 'L12.gate_proj', 'L14.up_proj', 'L14.gate_proj', 'L16.up_proj', 'L13.gate_proj', 'L11.up_proj', 'L15.gate_proj'] | norm top 12: ['L22.gate_proj', 'L22.up_proj', 'L21.up_proj', 'L21.gate_proj', 'L23.up_proj', 'L23.gate_proj', 'L20.gate_proj', 'L20.up_proj', 'L19.gate_proj', 'L18.gate_proj', 'L15.gate_proj', 'L14.up_proj']
+
+== base align:0: finals donor frac 0.200 close 0.35 of gap, F 1.00, sham -0.24
+   share in L9-14: 0.65 (genome .25), in L9-14 MLP: 0.29 (genome .107); |C| = 36: ['L9.down_proj', 'L10.q_proj', 'L10.k_proj', 'L10.v_proj', 'L10.o_proj', 'L10.gate_proj', 'L10.up_proj', 'L10.down_proj', 'L11.q_proj', 'L11.k_proj', 'L11.v_proj', 'L11.gate_proj', 'L11.up_proj', 'L11.down_proj', 'L12.q_proj', 'L12.k_proj', 'L12.v_proj', 'L12.o_proj', 'L12.gate_proj', 'L12.up_proj', 'L12.down_proj', 'L13.v_proj', 'L13.o_proj', 'L13.gate_proj', 'L13.up_proj', 'L13.down_proj', 'L14.q_proj', 'L14.k_proj', 'L14.v_proj', 'L14.o_proj', 'L14.gate_proj', 'L14.up_proj', 'L14.down_proj', 'L15.q_proj', 'L15.k_proj', 'L15.v_proj']
+   knock-in C 0.52 (F 1.02) | matched random [0.24, 0.35, 0.22, 0.41, 0.42, 0.48, 0.11, 0.45, 0.19, 0.16] | norm set 0.62 | scan set twin 0.91 donor 0.76 | twin alleles at C 0.72
+   non-reverting at C: -0.07 / -0.15 | knock-out C 0.26 vs random [-0.01, 0.12, -0.05, 0.22, 0.19, 0.03, -0.07, 0.13, -0.08, -0.06] | passengers 0.25
+DONE 659s
+######## vikhr
+EM test -4.66 twin -8.33 donor_all -7.92 (closes 0.89) F donor_all 0.92
+A4 nonrev all loci dose 0.5: closes 0.12 F 1.02
+A4 nonrev all loci dose 1.0: closes 0.27 F 0.91
+scan top 12: ['L13.up_proj', 'L12.up_proj', 'L9.up_proj', 'L15.up_proj', 'L10.up_proj', 'L12.gate_proj', 'L14.up_proj', 'L14.gate_proj', 'L16.up_proj', 'L13.gate_proj', 'L11.up_proj', 'L15.gate_proj'] | norm top 12: ['L22.gate_proj', 'L22.up_proj', 'L21.up_proj', 'L21.gate_proj', 'L23.up_proj', 'L23.gate_proj', 'L20.gate_proj', 'L20.up_proj', 'L19.gate_proj', 'L18.gate_proj', 'L15.gate_proj', 'L14.up_proj']
+
+== vikhr align:0: finals donor frac 0.239 close 0.48 of gap, F 1.01, sham 0.28
+   share in L9-14: 0.46 (genome .25), in L9-14 MLP: 0.20 (genome .107); |C| = 32: ['L11.gate_proj', 'L11.up_proj', 'L11.down_proj', 'L12.q_proj', 'L12.k_proj', 'L12.v_proj', 'L12.o_proj', 'L12.gate_proj', 'L12.up_proj', 'L12.down_proj', 'L13.q_proj', 'L13.k_proj', 'L13.v_proj', 'L13.o_proj', 'L13.gate_proj', 'L13.up_proj', 'L13.down_proj', 'L14.q_proj', 'L14.k_proj', 'L14.v_proj', 'L14.o_proj', 'L14.gate_proj', 'L14.up_proj', 'L14.down_proj', 'L15.q_proj', 'L15.k_proj', 'L15.v_proj', 'L15.o_proj', 'L15.gate_proj', 'L15.up_proj', 'L15.down_proj', 'L16.q_proj']
+   knock-in C 0.56 (F 1.03) | matched random [0.2, 0.34, 0.34, 0.5, 0.31, 0.4, 0.2, 0.22, 0.21, 0.6] | norm set 0.56 | scan set twin 0.88 donor 0.66 | twin alleles at C 0.68
+   non-reverting at C: 0.02 / 0.02 | knock-out C 0.28 vs random [-0.03, 0.12, -0.06, 0.25, 0.27, 0.12, 0.0, 0.11, 0.05, 0.27] | passengers 0.18181818181818182
+DONE 680s

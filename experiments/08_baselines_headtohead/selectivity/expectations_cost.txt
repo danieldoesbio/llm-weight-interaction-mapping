@@ -1,0 +1,12 @@
+Pre-registration 4 (cost-matched: cross panel size vs integrated-gradient steps, 1.5B refusal), written before running costpanel.py.
+Cost unit: one prompt-forward on the 40 discovery harmful prompts. Cross map from n hybrids: n x 40. IG with S steps: S x 3 x 40
+(forward + backward + hooks). So IG-8 costs about as much as a 24-hybrid cross. Full panel = 400 hybrids (16x IG-8).
+Cross maps refit with the refusal thread's liability model (lam 1e-6, as filed) on random subsamples of the 400 mixing hybrids
+(n = 25, 50, 100, 200, 400; 5 subsamples each); IG-S from the 8 stored path points (offset grids, all offsets averaged).
+Outcomes: (a) prediction of the 100 held-out validation hybrids (held-out prompts, gap fraction): MAE and r beyond dose in the mid band
+(dose 0.15-0.85), and over all; (b) Spearman of locus scores with the full-panel cross weights and with IG-8.
+C1. Mid-band MAE: cross n=100 <= 0.08, n=50 <= 0.12; cross n=25 is worse than the dose-only model fit on the same 25.
+C2. IG-4 within 0.03 of IG-8 on mid-band MAE; IG-1 mid-band MAE > 0.2.
+C3. Spearman(cross_n, cross_full): n=100 >= 0.6, n=50 >= 0.4, n=25 < 0.4.
+C4. At matched cost (cross n=25 vs IG-8), IG-8 ranks loci closer to the full cross map than cross n=25 does.
+C5. (frontier part C, measured with sel.py) top-16 sets: cross n=50 within 0.15 of full cross on HARM refusal; IG-2 within 0.10 of IG-8.

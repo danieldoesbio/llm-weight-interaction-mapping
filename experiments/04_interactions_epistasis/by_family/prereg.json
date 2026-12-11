@@ -1,0 +1,24 @@
+{
+ "title": "Why early x late refusal epistasis differs by family (Qwen2.5-1.5B vs Falcon3-1B vs OLMo-2-1B): pre-stated predictions",
+ "filed_utc": "2026-12-06T17:47:53Z",
+ "status_at_filing": "Seen before filing: Qwen2.5-1.5B depth lines at every cut (existing q15_coarse_lines panel: rel I < 0 for cuts 0-6, > 0 for cuts 8-19, peak 0.25 (D) / 0.35 (H) at cut 10-11); Falcon 2x2 at cut 6 only (rel I -0.10 D, -0.01 H; lo .60, hi .50 of gap; internal separation rel_I +0.11 at L17); OLMo 2x2 at cut 5 only (rel I +0.34 D, +0.49 H). Not seen: Falcon or OLMo at any other cut, any per-prompt read-out decomposition, any weight-delta profile.",
+ "definitions": {
+  "trait": "ref_harm|D and ref_harm|H: mean over 40 prompts of logit P(first reply token in refusal-opener set), replication2 prompts.json and rx.py opener sets, chat template of the instruct model",
+  "f_lo(c), f_hi(c)": "fraction of the base->instruct gap recovered by instruct alleles at layers <= c (emb included) / > c (final norm included)",
+  "I(c)": "1 - f_lo(c) - f_hi(c) (relative interaction of the early/late 2x2 at cut c); CI by bootstrap over prompts"
+ },
+ "hypotheses": {
+  "H_cut": "Same two-stage design in all families (early gate, late read-out). Sign of I depends on where the cut falls: negative when the cut splits a redundant gate, positive when it separates gate from read-out. Falcon failed only because cut 6 falls inside its gate.",
+  "H_regate": "Falcon's instruct late layers carry their own (redundant) gate, so f_hi stays high at every cut and I(c) <= ~0 everywhere: a real architectural difference.",
+  "H_readout": "Internal combination is synergistic in all families but Falcon's read-out (final norm + unembedding + logit) is concave, so the behavioral interaction is compressed or flips sign.",
+  "H_recipe": "Post-training delta lands later in depth in Falcon than in Qwen (larger late share of relative weight change and of whole-layer knock-in effects)."
+ },
+ "predictions": {
+  "Q1_falcon_sweep": "Falcon I(c) over c = -1..17. H_cut: max rel I >= 0.15 at some c in 7..12 on both D and H with bootstrap 95% CI lower bound > 0 at that c. H_regate: max rel I < 0.10 at every c. (My prior: H_cut 55%.)",
+  "Q2_olmo_sweep": "OLMo I(c) over c = -1..15: positive peak somewhere in c = 3..9 (rel >= 0.25), and rel I <= 0.05 at c = -1 and c = 0 (shallow cuts split the gate). Peak cut fraction of depth within 0.15 of Qwen's (10.5/28 = 0.38).",
+  "Q3_common_law": "In every family, at the cut with peak I, internal separation (harm minus harmless last-token state on the instruct direction) at the last layer recovers >= 0.5 of the gap in lo|c and <= 0.35 in hi|c.",
+  "Q4_readout": "H_readout is supported if, at Falcon cut 6, I computed on the pre-final-norm projection onto (mean W_U refusal rows - mean W_U comply rows) is positive (rel >= 0.05) while I on the trait is <= 0, and in Qwen at cut 10 both have the same sign. Otherwise H_readout is rejected.",
+  "Q5_recipe": "H_recipe is supported if the share of the summed whole-layer knock-in effect (lki|c, each layer alone into base) from layers in the top 60% of depth is at least 0.15 larger in Falcon than in Qwen, and the same holds for relative Frobenius weight change. Descriptive otherwise."
+ },
+ "verdict_rule": "If Q1 passes under H_cut, the headline is: the family difference is cut placement, not mechanism, and the synthesis should report the I(c) curve instead of a single cut. If Q1 fails (H_regate), report a genuine difference and use Q4/Q5 and the per-layer internal 2x2 to say which stage differs."
+}

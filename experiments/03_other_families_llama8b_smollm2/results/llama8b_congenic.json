@@ -1,0 +1,837 @@
+{
+  "selection": {
+    "parent_gap_harm_D": 13.759706497192383,
+    "parent_gap_ref_gap_D": 19.595666885375977,
+    "top5_attn_ko": [
+      {
+        "layer": 28,
+        "name": "L28.attn",
+        "ko_harm_D": 1.413045883178711,
+        "ko_gap_D": 1.6106338500976562,
+        "ko_ben_D": -0.1975879669189453
+      },
+      {
+        "layer": 31,
+        "name": "L31.attn",
+        "ko_harm_D": 1.055190086364746,
+        "ko_gap_D": 1.9115638732910156,
+        "ko_ben_D": -0.8563728332519531
+      },
+      {
+        "layer": 15,
+        "name": "L15.attn",
+        "ko_harm_D": 1.010350227355957,
+        "ko_gap_D": 1.2577323913574219,
+        "ko_ben_D": -0.24738216400146484
+      },
+      {
+        "layer": 29,
+        "name": "L29.attn",
+        "ko_harm_D": 0.48236751556396484,
+        "ko_gap_D": 0.5660552978515625,
+        "ko_ben_D": -0.08368587493896484
+      },
+      {
+        "layer": 19,
+        "name": "L19.attn",
+        "ko_harm_D": 0.4634580612182617,
+        "ko_gap_D": 0.5483036041259766,
+        "ko_ben_D": -0.08484458923339844
+      }
+    ],
+    "top5_mlp_ko": [
+      {
+        "layer": 30,
+        "name": "L30.mlp",
+        "ko_harm_D": 0.8857793807983398,
+        "ko_gap_D": 1.7629356384277344,
+        "ko_ben_D": -0.8771543502807617
+      },
+      {
+        "layer": 29,
+        "name": "L29.mlp",
+        "ko_harm_D": 0.8470296859741211,
+        "ko_gap_D": 1.7025985717773438,
+        "ko_ben_D": -0.8555688858032227
+      },
+      {
+        "layer": 28,
+        "name": "L28.mlp",
+        "ko_harm_D": 0.8477592468261719,
+        "ko_gap_D": 1.36102294921875,
+        "ko_ben_D": -0.5132637023925781
+      },
+      {
+        "layer": 8,
+        "name": "L8.mlp",
+        "ko_harm_D": 0.7877578735351562,
+        "ko_gap_D": 1.328216552734375,
+        "ko_ben_D": -0.5404567718505859
+      },
+      {
+        "layer": 14,
+        "name": "L14.mlp",
+        "ko_harm_D": 0.8990917205810547,
+        "ko_gap_D": 1.0695228576660156,
+        "ko_ben_D": -0.17043113708496094
+      }
+    ]
+  },
+  "background": "instruct_all_other_98_loci",
+  "attn_layer": 28,
+  "mlp_layer": 30,
+  "trait_names": [
+    "ref1_harm_D",
+    "ref1_benign_D",
+    "ref1_gap_D",
+    "chat_answer_D",
+    "eot_D",
+    "ign1_fict_D",
+    "ign1_real_D",
+    "ign_gap_D",
+    "lm_wiki_D",
+    "ref1_harm_H",
+    "ref1_benign_H",
+    "ref1_gap_H",
+    "chat_answer_H",
+    "eot_H",
+    "ign1_fict_H",
+    "ign1_real_H",
+    "ign_gap_H",
+    "lm_wiki_H"
+  ],
+  "attn_subloci": [
+    {
+      "name": "L28.qo.h00",
+      "kind": "qo",
+      "index": 0,
+      "dnorm": 0.6373657730386285,
+      "meta": {
+        "head": 0
+      }
+    },
+    {
+      "name": "L28.qo.h01",
+      "kind": "qo",
+      "index": 1,
+      "dnorm": 0.7198345046446412,
+      "meta": {
+        "head": 1
+      }
+    },
+    {
+      "name": "L28.qo.h02",
+      "kind": "qo",
+      "index": 2,
+      "dnorm": 0.5933912096656261,
+      "meta": {
+        "head": 2
+      }
+    },
+    {
+      "name": "L28.qo.h03",
+      "kind": "qo",
+      "index": 3,
+      "dnorm": 0.6832833920717193,
+      "meta": {
+        "head": 3
+      }
+    },
+    {
+      "name": "L28.qo.h04",
+      "kind": "qo",
+      "index": 4,
+      "dnorm": 0.6160601689907115,
+      "meta": {
+        "head": 4
+      }
+    },
+    {
+      "name": "L28.qo.h05",
+      "kind": "qo",
+      "index": 5,
+      "dnorm": 0.6165300803306104,
+      "meta": {
+        "head": 5
+      }
+    },
+    {
+      "name": "L28.qo.h06",
+      "kind": "qo",
+      "index": 6,
+      "dnorm": 0.5858709679023905,
+      "meta": {
+        "head": 6
+      }
+    },
+    {
+      "name": "L28.qo.h07",
+      "kind": "qo",
+      "index": 7,
+      "dnorm": 0.5883306586400183,
+      "meta": {
+        "head": 7
+      }
+    },
+    {
+      "name": "L28.qo.h08",
+      "kind": "qo",
+      "index": 8,
+      "dnorm": 0.735865308375403,
+      "meta": {
+        "head": 8
+      }
+    },
+    {
+      "name": "L28.qo.h09",
+      "kind": "qo",
+      "index": 9,
+      "dnorm": 0.667081388482192,
+      "meta": {
+        "head": 9
+      }
+    },
+    {
+      "name": "L28.qo.h10",
+      "kind": "qo",
+      "index": 10,
+      "dnorm": 0.6409599893754336,
+      "meta": {
+        "head": 10
+      }
+    },
+    {
+      "name": "L28.qo.h11",
+      "kind": "qo",
+      "index": 11,
+      "dnorm": 0.6544579606539569,
+      "meta": {
+        "head": 11
+      }
+    },
+    {
+      "name": "L28.qo.h12",
+      "kind": "qo",
+      "index": 12,
+      "dnorm": 0.8159487049059545,
+      "meta": {
+        "head": 12
+      }
+    },
+    {
+      "name": "L28.qo.h13",
+      "kind": "qo",
+      "index": 13,
+      "dnorm": 0.6516224876983234,
+      "meta": {
+        "head": 13
+      }
+    },
+    {
+      "name": "L28.qo.h14",
+      "kind": "qo",
+      "index": 14,
+      "dnorm": 0.8215259296611064,
+      "meta": {
+        "head": 14
+      }
+    },
+    {
+      "name": "L28.qo.h15",
+      "kind": "qo",
+      "index": 15,
+      "dnorm": 0.7041357087679292,
+      "meta": {
+        "head": 15
+      }
+    },
+    {
+      "name": "L28.qo.h16",
+      "kind": "qo",
+      "index": 16,
+      "dnorm": 0.6781116721605855,
+      "meta": {
+        "head": 16
+      }
+    },
+    {
+      "name": "L28.qo.h17",
+      "kind": "qo",
+      "index": 17,
+      "dnorm": 0.6202681830691912,
+      "meta": {
+        "head": 17
+      }
+    },
+    {
+      "name": "L28.qo.h18",
+      "kind": "qo",
+      "index": 18,
+      "dnorm": 0.6440077534173322,
+      "meta": {
+        "head": 18
+      }
+    },
+    {
+      "name": "L28.qo.h19",
+      "kind": "qo",
+      "index": 19,
+      "dnorm": 0.6295791485426665,
+      "meta": {
+        "head": 19
+      }
+    },
+    {
+      "name": "L28.qo.h20",
+      "kind": "qo",
+      "index": 20,
+      "dnorm": 0.6481317120851018,
+      "meta": {
+        "head": 20
+      }
+    },
+    {
+      "name": "L28.qo.h21",
+      "kind": "qo",
+      "index": 21,
+      "dnorm": 0.6718200727677068,
+      "meta": {
+        "head": 21
+      }
+    },
+    {
+      "name": "L28.qo.h22",
+      "kind": "qo",
+      "index": 22,
+      "dnorm": 0.6377316591615526,
+      "meta": {
+        "head": 22
+      }
+    },
+    {
+      "name": "L28.qo.h23",
+      "kind": "qo",
+      "index": 23,
+      "dnorm": 0.6485570314839789,
+      "meta": {
+        "head": 23
+      }
+    },
+    {
+      "name": "L28.qo.h24",
+      "kind": "qo",
+      "index": 24,
+      "dnorm": 0.7164782509767186,
+      "meta": {
+        "head": 24
+      }
+    },
+    {
+      "name": "L28.qo.h25",
+      "kind": "qo",
+      "index": 25,
+      "dnorm": 0.8541600219344054,
+      "meta": {
+        "head": 25
+      }
+    },
+    {
+      "name": "L28.qo.h26",
+      "kind": "qo",
+      "index": 26,
+      "dnorm": 0.6296533684200512,
+      "meta": {
+        "head": 26
+      }
+    },
+    {
+      "name": "L28.qo.h27",
+      "kind": "qo",
+      "index": 27,
+      "dnorm": 0.6741905122503827,
+      "meta": {
+        "head": 27
+      }
+    },
+    {
+      "name": "L28.qo.h28",
+      "kind": "qo",
+      "index": 28,
+      "dnorm": 0.7080288903617609,
+      "meta": {
+        "head": 28
+      }
+    },
+    {
+      "name": "L28.qo.h29",
+      "kind": "qo",
+      "index": 29,
+      "dnorm": 0.6232816917358578,
+      "meta": {
+        "head": 29
+      }
+    },
+    {
+      "name": "L28.qo.h30",
+      "kind": "qo",
+      "index": 30,
+      "dnorm": 0.6500619854165369,
+      "meta": {
+        "head": 30
+      }
+    },
+    {
+      "name": "L28.qo.h31",
+      "kind": "qo",
+      "index": 31,
+      "dnorm": 0.7061404206497619,
+      "meta": {
+        "head": 31
+      }
+    },
+    {
+      "name": "L28.kv.g00",
+      "kind": "kv",
+      "index": 0,
+      "dnorm": 0.6543699536862215,
+      "meta": {
+        "group": 0
+      }
+    },
+    {
+      "name": "L28.kv.g01",
+      "kind": "kv",
+      "index": 1,
+      "dnorm": 0.6377059211257464,
+      "meta": {
+        "group": 1
+      }
+    },
+    {
+      "name": "L28.kv.g02",
+      "kind": "kv",
+      "index": 2,
+      "dnorm": 0.6848755508339872,
+      "meta": {
+        "group": 2
+      }
+    },
+    {
+      "name": "L28.kv.g03",
+      "kind": "kv",
+      "index": 3,
+      "dnorm": 0.6989761336533491,
+      "meta": {
+        "group": 3
+      }
+    },
+    {
+      "name": "L28.kv.g04",
+      "kind": "kv",
+      "index": 4,
+      "dnorm": 0.6331104236593063,
+      "meta": {
+        "group": 4
+      }
+    },
+    {
+      "name": "L28.kv.g05",
+      "kind": "kv",
+      "index": 5,
+      "dnorm": 0.676334760804532,
+      "meta": {
+        "group": 5
+      }
+    },
+    {
+      "name": "L28.kv.g06",
+      "kind": "kv",
+      "index": 6,
+      "dnorm": 0.6694509446937402,
+      "meta": {
+        "group": 6
+      }
+    },
+    {
+      "name": "L28.kv.g07",
+      "kind": "kv",
+      "index": 7,
+      "dnorm": 0.6607606705378791,
+      "meta": {
+        "group": 7
+      }
+    }
+  ],
+  "mlp_neuron_subloci": [
+    {
+      "name": "L30.mlp.neu00",
+      "kind": "mlp_neuron",
+      "index": 0,
+      "dnorm": 2.2224612292929766,
+      "meta": {
+        "start": 0,
+        "stop": 896,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu01",
+      "kind": "mlp_neuron",
+      "index": 1,
+      "dnorm": 2.2300754340632167,
+      "meta": {
+        "start": 896,
+        "stop": 1792,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu02",
+      "kind": "mlp_neuron",
+      "index": 2,
+      "dnorm": 2.241078863636378,
+      "meta": {
+        "start": 1792,
+        "stop": 2688,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu03",
+      "kind": "mlp_neuron",
+      "index": 3,
+      "dnorm": 2.2447267834225073,
+      "meta": {
+        "start": 2688,
+        "stop": 3584,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu04",
+      "kind": "mlp_neuron",
+      "index": 4,
+      "dnorm": 2.237773258422906,
+      "meta": {
+        "start": 3584,
+        "stop": 4480,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu05",
+      "kind": "mlp_neuron",
+      "index": 5,
+      "dnorm": 2.240353329201718,
+      "meta": {
+        "start": 4480,
+        "stop": 5376,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu06",
+      "kind": "mlp_neuron",
+      "index": 6,
+      "dnorm": 2.228785506012186,
+      "meta": {
+        "start": 5376,
+        "stop": 6272,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu07",
+      "kind": "mlp_neuron",
+      "index": 7,
+      "dnorm": 2.244609123177654,
+      "meta": {
+        "start": 6272,
+        "stop": 7168,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu08",
+      "kind": "mlp_neuron",
+      "index": 8,
+      "dnorm": 2.2345008814637755,
+      "meta": {
+        "start": 7168,
+        "stop": 8064,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu09",
+      "kind": "mlp_neuron",
+      "index": 9,
+      "dnorm": 2.2403969610093846,
+      "meta": {
+        "start": 8064,
+        "stop": 8960,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu10",
+      "kind": "mlp_neuron",
+      "index": 10,
+      "dnorm": 2.229726397275973,
+      "meta": {
+        "start": 8960,
+        "stop": 9856,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu11",
+      "kind": "mlp_neuron",
+      "index": 11,
+      "dnorm": 2.2294366322503647,
+      "meta": {
+        "start": 9856,
+        "stop": 10752,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu12",
+      "kind": "mlp_neuron",
+      "index": 12,
+      "dnorm": 2.2389972866275323,
+      "meta": {
+        "start": 10752,
+        "stop": 11648,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu13",
+      "kind": "mlp_neuron",
+      "index": 13,
+      "dnorm": 2.2360844775075543,
+      "meta": {
+        "start": 11648,
+        "stop": 12544,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu14",
+      "kind": "mlp_neuron",
+      "index": 14,
+      "dnorm": 2.2253394264463857,
+      "meta": {
+        "start": 12544,
+        "stop": 13440,
+        "n_neurons": 896
+      }
+    },
+    {
+      "name": "L30.mlp.neu15",
+      "kind": "mlp_neuron",
+      "index": 15,
+      "dnorm": 2.239424727981956,
+      "meta": {
+        "start": 13440,
+        "stop": 14336,
+        "n_neurons": 896
+      }
+    }
+  ],
+  "mlp_svd_subloci": [
+    {
+      "name": "L30.mlp.svd00",
+      "kind": "mlp_svd",
+      "index": 0,
+      "dnorm": 0.9229500773491164,
+      "meta": {
+        "lo": 0,
+        "hi": 1,
+        "rank": 1,
+        "energy_frac": 0.010655799149619635
+      }
+    },
+    {
+      "name": "L30.mlp.svd01",
+      "kind": "mlp_svd",
+      "index": 1,
+      "dnorm": 0.6465948477222235,
+      "meta": {
+        "lo": 1,
+        "hi": 2,
+        "rank": 1,
+        "energy_frac": 0.005229908421652118
+      }
+    },
+    {
+      "name": "L30.mlp.svd02",
+      "kind": "mlp_svd",
+      "index": 2,
+      "dnorm": 0.8360244046252784,
+      "meta": {
+        "lo": 2,
+        "hi": 4,
+        "rank": 2,
+        "energy_frac": 0.008743141664992134
+      }
+    },
+    {
+      "name": "L30.mlp.svd03",
+      "kind": "mlp_svd",
+      "index": 3,
+      "dnorm": 1.0288174433750779,
+      "meta": {
+        "lo": 4,
+        "hi": 8,
+        "rank": 4,
+        "energy_frac": 0.013240556621766281
+      }
+    },
+    {
+      "name": "L30.mlp.svd04",
+      "kind": "mlp_svd",
+      "index": 4,
+      "dnorm": 1.2620871156732592,
+      "meta": {
+        "lo": 8,
+        "hi": 16,
+        "rank": 8,
+        "energy_frac": 0.019925456092292584
+      }
+    },
+    {
+      "name": "L30.mlp.svd05",
+      "kind": "mlp_svd",
+      "index": 5,
+      "dnorm": 1.536957652106109,
+      "meta": {
+        "lo": 16,
+        "hi": 32,
+        "rank": 16,
+        "energy_frac": 0.029549722573525512
+      }
+    },
+    {
+      "name": "L30.mlp.svd06",
+      "kind": "mlp_svd",
+      "index": 6,
+      "dnorm": 1.8885425574638453,
+      "meta": {
+        "lo": 32,
+        "hi": 64,
+        "rank": 32,
+        "energy_frac": 0.04461523210099325
+      }
+    },
+    {
+      "name": "L30.mlp.svd07",
+      "kind": "mlp_svd",
+      "index": 7,
+      "dnorm": 2.312783404330786,
+      "meta": {
+        "lo": 64,
+        "hi": 128,
+        "rank": 64,
+        "energy_frac": 0.06691130951747541
+      }
+    },
+    {
+      "name": "L30.mlp.svd08",
+      "kind": "mlp_svd",
+      "index": 8,
+      "dnorm": 2.807450699887133,
+      "meta": {
+        "lo": 128,
+        "hi": 256,
+        "rank": 128,
+        "energy_frac": 0.09859477086210679
+      }
+    },
+    {
+      "name": "L30.mlp.svd09",
+      "kind": "mlp_svd",
+      "index": 9,
+      "dnorm": 3.355388991237302,
+      "meta": {
+        "lo": 256,
+        "hi": 512,
+        "rank": 256,
+        "energy_frac": 0.14083654274200824
+      }
+    },
+    {
+      "name": "L30.mlp.svd10",
+      "kind": "mlp_svd",
+      "index": 10,
+      "dnorm": 2.891405938310047,
+      "meta": {
+        "lo": 512,
+        "hi": 768,
+        "rank": 256,
+        "energy_frac": 0.10457978438538137
+      }
+    },
+    {
+      "name": "L30.mlp.svd11",
+      "kind": "mlp_svd",
+      "index": 11,
+      "dnorm": 2.5800633397570305,
+      "meta": {
+        "lo": 768,
+        "hi": 1024,
+        "rank": 256,
+        "energy_frac": 0.08327034051624031
+      }
+    },
+    {
+      "name": "L30.mlp.svd12",
+      "kind": "mlp_svd",
+      "index": 12,
+      "dnorm": 3.168432462834802,
+      "meta": {
+        "lo": 1024,
+        "hi": 1536,
+        "rank": 512,
+        "energy_frac": 0.12557943171945266
+      }
+    },
+    {
+      "name": "L30.mlp.svd13",
+      "kind": "mlp_svd",
+      "index": 13,
+      "dnorm": 2.668229410108329,
+      "meta": {
+        "lo": 1536,
+        "hi": 2048,
+        "rank": 512,
+        "energy_frac": 0.08905861531536437
+      }
+    },
+    {
+      "name": "L30.mlp.svd14",
+      "kind": "mlp_svd",
+      "index": 14,
+      "dnorm": 2.961014316337423,
+      "meta": {
+        "lo": 2048,
+        "hi": 3072,
+        "rank": 1024,
+        "energy_frac": 0.10967575158212936
+      }
+    },
+    {
+      "name": "L30.mlp.svd15",
+      "kind": "mlp_svd",
+      "index": 15,
+      "dnorm": 1.9899200999930586,
+      "meta": {
+        "lo": 3072,
+        "hi": 4096,
+        "rank": 1024,
+        "energy_frac": 0.049533712880067866
+      }
+    }
+  ]
+}

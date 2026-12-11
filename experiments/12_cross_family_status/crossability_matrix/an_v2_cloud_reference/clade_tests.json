@@ -1,0 +1,110 @@
+{
+ "sca_interior_ts": {
+  "GPT-2": {
+   "members": 2,
+   "mean_within": 0.011901206274827603,
+   "p_upper": 0.16391804097951024
+  },
+  "GPT-Neo": {
+   "members": 2,
+   "mean_within": -0.019583779076734475,
+   "p_upper": 0.9600199900049975
+  },
+  "Pythia": {
+   "members": 5,
+   "mean_within": 0.012117678357495193,
+   "p_upper": 0.0004997501249375312
+  },
+  "Qwen": {
+   "members": 2,
+   "mean_within": 0.0024090910951298783,
+   "p_upper": 0.40729635182408797
+  },
+  "SmolLM": {
+   "members": 4,
+   "mean_within": -0.005593774550490547,
+   "p_upper": 0.8935532233883059
+  }
+ },
+ "sca_f1.0_ts": {
+  "GPT-2": {
+   "members": 2,
+   "mean_within": 0.16685352078056953,
+   "p_upper": 0.11894052973513243
+  },
+  "GPT-Neo": {
+   "members": 2,
+   "mean_within": -0.09362928469005594,
+   "p_upper": 0.9510244877561219
+  },
+  "Pythia": {
+   "members": 5,
+   "mean_within": 0.11118493299659657,
+   "p_upper": 0.00849575212393803
+  },
+  "Qwen": {
+   "members": 2,
+   "mean_within": -0.025865125149721557,
+   "p_upper": 0.6116941529235382
+  },
+  "SmolLM": {
+   "members": 4,
+   "mean_within": 0.07721667485505686,
+   "p_upper": 0.10444777611194403
+  }
+ },
+ "interior_ts": {
+  "GPT-2": {
+   "members": 2,
+   "mean_within": 0.9757147332032521,
+   "p_upper": 0.01699150424787606
+  },
+  "GPT-Neo": {
+   "members": 2,
+   "mean_within": 0.776213139295578,
+   "p_upper": 0.992503748125937
+  },
+  "Pythia": {
+   "members": 5,
+   "mean_within": 0.9063171337048214,
+   "p_upper": 0.5387306346826587
+  },
+  "Qwen": {
+   "members": 2,
+   "mean_within": 0.9716037114461262,
+   "p_upper": 0.04397801099450275
+  },
+  "SmolLM": {
+   "members": 4,
+   "mean_within": 0.9358533769845961,
+   "p_upper": 0.19390304847576212
+  }
+ },
+ "f1.0_ts": {
+  "GPT-2": {
+   "members": 2,
+   "mean_within": 0.9395261108875275,
+   "p_upper": 0.013493253373313344
+  },
+  "GPT-Neo": {
+   "members": 2,
+   "mean_within": 0.7245494723320007,
+   "p_upper": 0.567216391804098
+  },
+  "Pythia": {
+   "members": 5,
+   "mean_within": 0.7918315306305885,
+   "p_upper": 0.1454272863568216
+  },
+  "Qwen": {
+   "members": 2,
+   "mean_within": 0.908889502286911,
+   "p_upper": 0.027486256871564217
+  },
+  "SmolLM": {
+   "members": 4,
+   "mean_within": 0.847078800201416,
+   "p_upper": 0.041979010494752625
+  }
+ }
+}

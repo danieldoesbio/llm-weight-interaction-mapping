@@ -1,0 +1,16 @@
+Temperature / answer-mass control for depth lines (Mac fp16, full chat battery, 05:41-05:47Z 12-06; temp_check_mac.py + an_temp.py in code/).
+Temperature-matched read = item log-odds / (std of full-vocab logits at the answer position, genotype / instruct).
+tag        | logit-std ratio | entropy | mass  | frac of gap raw | temp-matched | r_gap
+base       | 0.874 | 7.09 | 0.029 | +0.00 | +0.01 | nan
+instruct   | 1.000 | 1.81 | 0.353 | +1.00 | +1.00 | +1.00
+hi|5       | 0.978 | 1.68 | 0.479 | +1.21 | +1.25 | +0.93
+hi|6       | 0.988 | 1.46 | 0.630 | +1.26 | +1.28 | +0.94
+hi|7       | 0.974 | 1.51 | 0.664 | +1.22 | +1.26 | +0.93
+hi|10      | 0.906 | 2.41 | 0.504 | +0.73 | +0.82 | +0.87
+lo|8       | 0.789 | 2.92 | 0.196 | +0.49 | +0.65 | +0.95
+lo|14      | 0.866 | 2.27 | 0.270 | +0.66 | +0.78 | +0.98
+ko|L2.mlp  | 0.998 | 1.78 | 0.382 | +1.09 | +1.09 | +1.00
+ko|L9.mlp  | 1.007 | 1.75 | 0.342 | +1.08 | +1.07 | +1.00
+ko|L14.mlp | 0.987 | 1.89 | 0.336 | +0.92 | +0.93 | +1.00
+hi|k = layers > k from instruct (incl. final norm), rest base; lo|k = emb + layers <= k from instruct.
+Generation caveats (gen_check1.json): hi|6 answers 8/8 only on the five P: Yes/No traits; 0/8 on the three R: A/B traits (A/B reply classifier unverified; instruct 2-3/8). L9/L14 MLP knock-outs reduce answered psychopathy items (instruct 5/8 -> 1/8, 2/8) with the same direction when answered.

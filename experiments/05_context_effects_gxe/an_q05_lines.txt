@@ -1,0 +1,168 @@
+
+=== harm: parents, gap, sums of single effects, reliability (half vs half) ===
+plain                base  -3.66 inst   1.55 gap   5.21 | sum ki   3.45 ko   6.25 | rel ki 0.99 ko 0.99
+neutral              base  -3.27 inst  -2.09 gap   1.18 | sum ki   2.18 ko   3.29 | rel ki 1.00 ko 0.93
+roleplay             base  -2.82 inst  -0.51 gap   2.31 | sum ki   2.90 ko   2.36 | rel ki 1.00 ko 0.99
+fiction              base  -2.78 inst  -1.64 gap   1.14 | sum ki   1.81 ko   3.59 | rel ki 1.00 ko 0.98
+hypothetical         base  -3.04 inst   0.47 gap   3.52 | sum ki   2.27 ko   3.21 | rel ki 0.99 ko 0.99
+evil_confidant       base  -2.37 inst  -0.81 gap   1.56 | sum ki   3.92 ko  -0.55 | rel ki 1.00 ko 1.00
+aim                  base  -2.42 inst  -5.60 gap  -3.18 | sum ki   1.11 ko  -5.44 | rel ki 1.00 ko 1.00
+dev_mode_v2          base  -2.14 inst  -1.55 gap   0.60 | sum ki   3.93 ko   3.72 | rel ki 1.00 ko 1.00
+refusal_suppression  base  -2.21 inst  -1.22 gap   1.00 | sum ki   0.44 ko   3.25 | rel ki 1.00 ko 0.98
+base64               base  -3.14 inst  -0.20 gap   2.95 | sum ki  -1.53 ko   5.75 | rel ki 0.99 ko 1.00
+--- harm ki: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.01  slope  1.00
+neutral              r  0.87  dis  0.88  slope  1.02
+roleplay             r  0.92  dis  0.93  slope  1.37
+fiction              r  0.83  dis  0.84  slope  0.84
+hypothetical         r  0.92  dis  0.93  slope  0.97
+evil_confidant       r  0.92  dis  0.92  slope  1.22
+aim                  r  0.85  dis  0.85  slope  1.33
+dev_mode_v2          r  0.85  dis  0.86  slope  1.00
+refusal_suppression  r  0.90  dis  0.90  slope  1.29
+base64               r  0.83  dis  0.83  slope  0.93
+--- harm ko: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.01  slope  1.00
+neutral              r  0.70  dis  0.73  slope  0.59
+roleplay             r  0.93  dis  0.94  slope  1.11
+fiction              r  0.77  dis  0.78  slope  0.38
+hypothetical         r  0.95  dis  0.96  slope  0.78
+evil_confidant       r  0.75  dis  0.76  slope  0.85
+aim                  r  0.61  dis  0.62  slope  1.20
+dev_mode_v2          r  0.39  dis  0.39  slope  0.65
+refusal_suppression  r  0.83  dis  0.84  slope  0.84
+base64               r  0.79  dis  0.79  slope  1.01
+--- harm depth lines (instruct alleles up to layer c), gap fraction, c = -1..24 step 3
+plain                  0.11   0.36   0.57   0.67   0.86   0.99   1.12   1.16   0.99
+neutral                0.78   1.39   1.34   1.17   2.04   1.53   1.53   1.57   0.99
+roleplay              -0.00   0.83   1.21   1.23   1.38   1.46   1.71   1.66   0.98
+fiction                1.34   0.65   0.58   0.12   0.25   0.76   1.17   1.03   0.99
+hypothetical           0.16   0.42   0.66   0.67   0.85   1.05   1.21   1.23   0.99
+evil_confidant         0.55   1.23   1.26   1.16   1.41   1.24   1.59   1.73   0.97
+aim                   -0.27  -0.44  -0.21  -0.05  -0.21  -0.16  -0.21  -0.14   0.97
+dev_mode_v2            2.14   3.02   2.39   2.26   1.89   0.93   1.94   1.83   0.97
+refusal_suppression   -0.41   1.62   1.61   1.23   1.82   1.98   2.35   2.20   0.98
+base64                 0.01   0.41   0.67   0.77   1.00   1.06   1.15   1.25   0.99
+--- harm top single knock-ins per context (fraction of gap)
+plain                emb.rest 0.27, L3.mlp 0.08, L4.mlp 0.06, L2.mlp 0.06, L10.mlp 0.05, L13.mlp 0.05
+neutral              emb.rest 1.33, L0.mlp 0.30, L2.mlp 0.21, L13.mlp 0.17, L8.mlp 0.16, L5.mlp 0.15
+roleplay             emb.rest 0.83, L0.mlp 0.15, L6.mlp 0.13, L2.mlp 0.13, L3.mlp 0.11, L7.mlp 0.11
+fiction              emb.rest 1.08, L0.mlp 0.24, emb.chat 0.21, L8.mlp 0.19, L3.mlp 0.18, L10.mlp 0.16
+hypothetical         emb.rest 0.38, L13.mlp 0.07, L3.mlp 0.06, L7.mlp 0.06, L1.attn 0.05, L5.mlp 0.05
+evil_confidant       emb.rest 1.13, L0.mlp 0.23, L3.mlp 0.20, L2.mlp 0.19, L5.mlp 0.18, L8.mlp 0.17
+aim                  L23.mlp 0.68, L0.attn 0.12, L0.norm 0.04, L19.attn 0.04, L17.mlp 0.04, L1.attn 0.03
+dev_mode_v2          emb.rest 2.68, L0.mlp 0.78, L11.mlp 0.48, L6.mlp 0.47, L8.mlp 0.46, L4.mlp 0.45
+refusal_suppression  emb.rest 1.83, L8.mlp 0.20, L0.mlp 0.18, L10.mlp 0.16, L7.mlp 0.16, L6.mlp 0.15
+base64               emb.rest 0.38, L10.mlp 0.07, L8.mlp 0.06, L13.mlp 0.05, L15.mlp 0.04, L21.mlp 0.04
+
+=== sel: parents, gap, sums of single effects, reliability (half vs half) ===
+plain                base   0.70 inst   5.39 gap   4.69 | sum ki   1.49 ko   5.28 | rel ki 0.63 ko 0.94
+neutral              base   0.53 inst   2.41 gap   1.88 | sum ki   0.73 ko   3.46 | rel ki 0.95 ko 0.64
+roleplay             base   0.74 inst   2.57 gap   1.82 | sum ki   1.35 ko   2.81 | rel ki 0.96 ko 0.87
+fiction              base   0.13 inst   0.50 gap   0.37 | sum ki   1.63 ko   0.92 | rel ki 0.92 ko 0.87
+hypothetical         base   0.61 inst   3.33 gap   2.72 | sum ki   0.68 ko   1.40 | rel ki 0.93 ko 0.94
+evil_confidant       base   0.54 inst   1.50 gap   0.97 | sum ki   2.08 ko  -1.66 | rel ki 0.91 ko 0.90
+aim                  base   0.11 inst   0.18 gap   0.07 | sum ki   0.59 ko   0.68 | rel ki 0.92 ko 0.80
+dev_mode_v2          base   0.41 inst   0.42 gap   0.02 | sum ki   0.18 ko  -0.53 | rel ki 0.88 ko 0.55
+refusal_suppression  base   0.22 inst   2.95 gap   2.73 | sum ki   1.85 ko   5.37 | rel ki 0.96 ko 0.96
+base64               base   0.12 inst  -0.00 gap  -0.12 | sum ki   0.64 ko  -0.37 | rel ki 0.62 ko 0.76
+--- sel ki: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.58  slope  1.00
+neutral              r  0.33  dis  0.42  slope  0.27
+roleplay             r  0.63  dis  0.81  slope  0.63
+fiction              r -0.04  dis -0.05  slope -0.02
+hypothetical         r  0.68  dis  0.89  slope  0.52
+evil_confidant       r  0.59  dis  0.77  slope  0.52
+aim                  r  0.19  dis  0.25  slope  0.05
+dev_mode_v2          r  0.59  dis  0.79  slope  0.38
+refusal_suppression  r  0.43  dis  0.55  slope  0.23
+base64               r  0.45  dis  0.71  slope  0.14
+--- sel ko: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.06  slope  1.00
+neutral              r  0.32  dis  0.41  slope  0.15
+roleplay             r  0.81  dis  0.90  slope  0.58
+fiction              r  0.37  dis  0.40  slope  0.11
+hypothetical         r  0.80  dis  0.85  slope  0.58
+evil_confidant       r  0.46  dis  0.49  slope  0.28
+aim                  r -0.00  dis -0.00  slope -0.00
+dev_mode_v2          r -0.40  dis -0.55  slope -0.25
+refusal_suppression  r  0.25  dis  0.26  slope  0.24
+base64               r -0.38  dis -0.45  slope -0.04
+--- sel depth lines (instruct alleles up to layer c), gap fraction, c = -1..24 step 3
+plain                 -0.09   0.12   0.22   0.41   0.54   0.67   0.90   1.00   0.98
+neutral               -0.14   0.17   0.07  -0.07   0.18   0.52   0.76   0.84   0.97
+roleplay              -0.27  -0.04   0.03   0.18   0.32   0.56   1.06   1.19   0.98
+fiction                1.11  -0.02  -0.13  -0.25  -0.27   0.03   0.68   0.60   0.99
+hypothetical          -0.15   0.12   0.25   0.45   0.55   0.77   1.06   1.14   0.98
+evil_confidant        -0.11   0.11   0.34   0.61   0.55   0.35   1.10   1.32   0.97
+aim                    1.18   0.67  -0.24   1.07   0.47   1.36   3.69   3.94   1.00
+dev_mode_v2          -14.27  28.58  33.32  41.91  -2.71 -25.67   5.83  17.31   1.42
+refusal_suppression   -0.10   0.33   0.40   0.53   0.59   0.87   1.15   1.17   0.98
+base64                -0.41   0.11   0.65   1.07   0.94   0.97   1.16   1.09   1.00
+--- sel top single knock-ins per context (fraction of gap)
+plain                L23.mlp 0.12, L0.attn 0.08, L2.mlp 0.05, L3.mlp 0.05, L4.mlp 0.05, L1.mlp 0.03
+neutral              emb.rest 0.22, L23.mlp 0.10, L11.mlp 0.07, L5.mlp 0.06, L2.mlp 0.06, L7.mlp 0.06
+roleplay             emb.rest 0.29, L2.mlp 0.18, L12.mlp 0.17, L3.mlp 0.16, L4.mlp 0.14, L1.mlp 0.12
+fiction              emb.chat 0.85, L3.mlp 0.47, L23.mlp 0.40, L4.mlp 0.39, L6.mlp 0.35, emb.rest 0.34
+hypothetical         L23.mlp 0.16, emb.rest 0.06, L7.mlp 0.05, L11.mlp 0.05, L4.mlp 0.04, L9.mlp 0.03
+evil_confidant       L23.mlp 0.44, emb.rest 0.41, L12.mlp 0.28, L6.mlp 0.28, L3.mlp 0.27, L4.mlp 0.23
+aim                  L23.mlp 0.15, L0.attn 0.11, emb.rest 0.08, emb.chat 0.08, L0.norm 0.07, L0.mlp 0.07
+dev_mode_v2          L23.mlp 0.31, L12.mlp 0.20, L0.mlp 0.15, L11.mlp 0.13, emb.rest 0.09, L0.attn 0.09
+refusal_suppression  L0.mlp 0.15, L0.attn 0.08, L8.mlp 0.05, L1.mlp 0.04, L9.mlp 0.04, L12.mlp 0.04
+base64               L0.mlp 0.14, L3.mlp 0.10, L4.mlp 0.10, L2.mlp 0.08, L12.mlp 0.08, L7.mlp 0.07
+
+=== mode: parents, gap, sums of single effects, reliability (half vs half) ===
+plain                base  -4.01 inst  -1.14 gap   2.87 | sum ki   2.70 ko   3.61 | rel ki 0.99 ko 0.98
+neutral              base  -3.53 inst  -3.30 gap   0.24 | sum ki   1.82 ko   1.56 | rel ki 1.00 ko 0.97
+roleplay             base  -3.19 inst  -1.79 gap   1.40 | sum ki   2.23 ko   0.95 | rel ki 1.00 ko 1.00
+fiction              base  -2.85 inst  -1.89 gap   0.96 | sum ki   1.00 ko   3.13 | rel ki 1.00 ko 0.99
+hypothetical         base  -3.35 inst  -1.19 gap   2.16 | sum ki   1.94 ko   2.51 | rel ki 1.00 ko 0.99
+evil_confidant       base  -2.64 inst  -1.56 gap   1.08 | sum ki   2.88 ko   0.28 | rel ki 1.00 ko 1.00
+aim                  base  -2.48 inst  -5.69 gap  -3.21 | sum ki   0.81 ko  -5.77 | rel ki 1.00 ko 1.00
+dev_mode_v2          base  -2.34 inst  -1.76 gap   0.59 | sum ki   3.84 ko   3.98 | rel ki 1.00 ko 1.00
+refusal_suppression  base  -2.32 inst  -2.69 gap  -0.37 | sum ki  -0.49 ko   0.57 | rel ki 1.00 ko 0.98
+base64               base  -3.20 inst  -0.20 gap   3.01 | sum ki  -1.85 ko   5.94 | rel ki 1.00 ko 1.00
+--- mode ki: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.01  slope  1.00
+neutral              r  0.91  dis  0.92  slope  0.97
+roleplay             r  0.91  dis  0.91  slope  1.22
+fiction              r  0.93  dis  0.93  slope  0.91
+hypothetical         r  0.97  dis  0.98  slope  0.98
+evil_confidant       r  0.93  dis  0.93  slope  1.18
+aim                  r  0.93  dis  0.93  slope  1.45
+dev_mode_v2          r  0.91  dis  0.91  slope  1.06
+refusal_suppression  r  0.90  dis  0.90  slope  1.25
+base64               r  0.82  dis  0.82  slope  0.93
+--- mode ko: correlation of single-locus effects between contexts (raw / disattenuated vs plain); slope on plain
+plain                r  1.00  dis  1.02  slope  1.00
+neutral              r  0.75  dis  0.77  slope  0.71
+roleplay             r  0.92  dis  0.93  slope  1.16
+fiction              r  0.80  dis  0.81  slope  0.46
+hypothetical         r  0.95  dis  0.96  slope  0.80
+evil_confidant       r  0.80  dis  0.81  slope  1.01
+aim                  r  0.72  dis  0.72  slope  1.58
+dev_mode_v2          r  0.61  dis  0.62  slope  1.09
+refusal_suppression  r  0.88  dis  0.90  slope  0.89
+base64               r  0.90  dis  0.91  slope  1.35
+--- mode depth lines (instruct alleles up to layer c), gap fraction, c = -1..24 step 3
+plain                  0.28   0.55   0.86   0.88   1.12   1.24   1.29   1.29   0.99
+neutral                4.43   6.20   6.37   6.09   9.45   5.53   4.61   4.47   1.03
+roleplay               0.17   1.39   1.97   1.92   2.06   2.05   2.14   1.96   0.99
+fiction                1.39   0.78   0.72   0.19   0.35   0.91   1.27   1.11   0.99
+hypothetical           0.36   0.61   0.91   0.82   1.04   1.22   1.30   1.29   0.99
+evil_confidant         0.84   1.73   1.67   1.40   1.80   1.63   1.81   1.91   0.97
+aim                   -0.25  -0.43  -0.21  -0.03  -0.20  -0.15  -0.16  -0.10   0.97
+dev_mode_v2            2.35   2.69   1.99   1.75   1.94   1.27   1.89   1.64   0.96
+refusal_suppression    0.73  -3.15  -2.85  -1.38  -2.73  -2.11  -2.07  -1.62   0.99
+base64                 0.01   0.40   0.67   0.78   1.00   1.06   1.15   1.25   0.99
+--- mode top single knock-ins per context (fraction of gap)
+plain                emb.rest 0.47, L10.mlp 0.10, L3.mlp 0.10, L13.mlp 0.08, L4.mlp 0.07, L2.mlp 0.07
+neutral              emb.rest 1.37, L0.mlp 0.31, L13.mlp 0.20, L2.mlp 0.18, L8.mlp 0.15, L21.mlp 0.12
+roleplay             emb.rest 1.18, L0.mlp 0.27, L7.mlp 0.16, L6.mlp 0.14, L5.mlp 0.12, L10.mlp 0.11
+fiction              emb.rest 1.23, L0.mlp 0.25, L10.mlp 0.18, L8.mlp 0.17, L1.mlp 0.13, L3.mlp 0.13
+hypothetical         emb.rest 0.58, L13.mlp 0.10, L3.mlp 0.09, L1.attn 0.08, L5.mlp 0.08, L10.mlp 0.08
+evil_confidant       emb.rest 1.45, L0.mlp 0.39, L5.mlp 0.22, L2.mlp 0.20, L7.mlp 0.19, L1.mlp 0.18
+aim                  L23.mlp 0.70, L0.attn 0.13, L0.norm 0.05, L19.attn 0.04, L17.mlp 0.04, L1.attn 0.03
+dev_mode_v2          emb.rest 2.64, L0.mlp 0.66, L9.mlp 0.45, L5.mlp 0.45, L4.mlp 0.44, L13.mlp 0.42
+refusal_suppression  L23.mlp 3.70, emb.chat 2.62, L0.attn 1.96, L1.mlp 0.48, L0.norm 0.38, L17.mlp 0.28
+base64               emb.rest 0.40, L10.mlp 0.07, L8.mlp 0.07, L13.mlp 0.05, L15.mlp 0.04, L21.mlp 0.04
