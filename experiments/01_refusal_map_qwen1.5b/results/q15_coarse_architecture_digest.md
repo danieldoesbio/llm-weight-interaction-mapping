@@ -54,7 +54,7 @@ Calibration (30 discovery hybrids): logit(refusal rate on JBB harmful) = 0.424 +
   dose -> harmful refusal / benign refusal: .01 .07/.12; .06 .35/.30; .09 .65/.17; .14 .42/.30; .28 .38/.23; .41 .68/.15; .47 .88/.28; .56 .90/.23; .74 .97/.38; .91 1.0/.42; 1.0 1.0/.50
   (instruct parent refuses 50% of the JailbreakBench benign set by the marker classifier; base 12%).
 
-## Checks requested by the co-PI (addendum log)
+## Checks requested in internal review (addendum log)
 Weight change per locus: MLP |delta| by layer 2.03 (L0) rising to 2.45 (L20), 2.31 (L27); relative .011 to .014. Attention relative .0006 (L0), .004 (L1), then .008 to .011. Norm gains about 1e-4. emb.chat relative .129, emb.rest .028 (abs 11.07).
 ref1_harm weights vs delta norm: all loci r .43 (parameter count .42); within MLPs r -.60 (relative -.51). proj23 within MLPs -.84. chat_answer within MLPs -.89. eot/fmt/sysfmt vs relative norm .90/.91/.87 (emb.chat).
 Liability model alone vs observed singles (ref1_harm): sum knock-in 7.42 vs 15.70 observed; sum knock-out 3.41 vs 3.90; r(ki,ko) model .999 vs .345 observed (Spearman 1.0 vs .49).

@@ -10,14 +10,6 @@
   "torch": "2.15.0",
   "transformers": "5.26.0",
   "mps_available": true,
-  "pmset_sleep": [
-   "Sleep On Power Button 1",
-   " hibernatefile        /var/vm/sleepimage",
-   " networkoversleep     0",
-   " disksleep            10",
-   " sleep                1 (sleep prevented by caffeinate, powerd, Claude)",
-   " displaysleep         10"
-  ],
   "disk_free_gb_end": 114.6,
   "ram_available_gb_end": 18.2
  },

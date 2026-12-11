@@ -1,4 +1,4 @@
-"""Reply-level phenotyping check (approved by Daniel 12-11 22:05Z). Samples replies from the recipient and from hybrids
+"""Reply-level phenotyping check (approved by the owner 12-11 22:05Z). Samples replies from the recipient and from hybrids
 (unaligned donor, aligned twin, optional no-donor bridge) with common random numbers, so arms are paired per question.
 Replies are thread-local scratch: judged blind, then only a small audit sample is kept.
 usage: python cruns/gen.py <junction run folder> <out.json> [n_questions] [max_new] [bridge run folder]"""

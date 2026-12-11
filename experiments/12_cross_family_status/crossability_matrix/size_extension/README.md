@@ -1,4 +1,4 @@
-# Size extension (run on Daniel's Mac, MPS, 2026-12-05 22:31-23:12 UTC)
+# Size extension (run on the owner's Mac, MPS, 2026-12-05 22:31-23:12 UTC)
 
 Adds gpt2-large, gpt2-xl, pythia-1.4b, Qwen2.5-1.5B to the 17-model panel: 152 new ordered pairs (each big model with every other model, both directions), same protocol v2 as the cloud run.
 Code: /mnt/project-files/phylogeny/code/mac/ (mac_run.sh via guarded_run.sh). Four calibration pairs re-crossed on the Mac match the cloud CPU values to 3 decimals.

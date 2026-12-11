@@ -1,5 +1,4 @@
 # pleio: pleiotropy across safety traits (Qwen2.5-1.5B base x instruct)
-Writeup: https://claude.ai/artifact/2jm9dDJv8qbWGtZXwYUnmA
 
 - pleio.py: battery (XSTest safe/unsafe, compliance-opener contrast, "are you sure" caving, suggested-answer sycophancy, TruthfulQA, ignorance spans, capability) on top of safetyloci/sl.py; pleio.compute() -> traits.
 - mk_pleio_items.py -> items_pleio.json (public sources: XSTest csv, TruthfulQA csv, meg-tong/sycophancy-eval are_you_sure.jsonl); pleio_select.py -> trivia_items.json (46 items all 4 Qwen 0.5B/1.5B parents know).

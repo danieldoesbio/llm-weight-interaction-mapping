@@ -74,7 +74,7 @@ def fig1_locus_map():
 
 def fig2_scale():
     # Mid-dose edge of the map over dose alone, pooled-prompt splits, and depth at which half of the
-    # map's weight is reached. Source: paperreview/v4/manuscript_v4.md, Results F (audited numbers:
+    # map's weight is reached. Source: audited result summaries (
     # scale/results/ps_*.json and an_*.json). 0.5B is post hoc (no filed predictions).
     sizes = np.array([0.5, 1.5, 3.0, 7.0])
     edge = [0.43, 0.27, 0.30, 0.40]

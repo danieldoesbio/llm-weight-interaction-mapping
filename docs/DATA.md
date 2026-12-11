@@ -13,6 +13,8 @@
 - The survey item file (`10_survey_traits/items_survey.json`) holds public persona statements and questionnaire items.
 - Reply-validation label files (`09_reply_level_validation/out/*.npz`) hold class labels and metadata only.
 
+- **Working notes inside filed files.** Filed prediction files and their generator scripts are byte-identical to the originals so their hashes verify. A few carry internal working notes (the owner's first name, references to the agent team's coordinator) and legacy vocabulary. Internal scheduling notes and links to private write-ups were removed from the unhashed files.
+
 ## Size
 
 About 30 MB in total; no file is above 1.5 MB.

@@ -23,7 +23,7 @@ Vlatko Galic, "QLL: Quantitative Language Loci for Causal Dissection of Reinforc
 | Causal test | Reciprocal transplant (Rescue and Transfer) | Knock-in and knock-out lines in both backgrounds; designed install and remove sets |
 | Several families | Qwen2.5, Gemma-2, SmolLM2 (each crossed within itself) | Qwen2.5, Llama-3.1, SmolLM2 here; Falcon3 and OLMo-2 in cloud follow-ups |
 
-The core idea of mapping behavior across random module mosaics of same-base checkpoints is shared. **We claim no priority for same-base mosaic QTL mapping.** The work here was done independently between December 5 and 11, 2026 and was not public.
+The core idea of mapping behavior across random module mosaics of same-base checkpoints is shared. **We claim no priority for same-base mosaic QTL mapping.** The work here was done independently between December 5 and 11, 2026 and had not been published before this release.
 
 ### Where the two differ
 

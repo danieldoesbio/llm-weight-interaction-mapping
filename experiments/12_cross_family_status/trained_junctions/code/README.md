@@ -1,4 +1,4 @@
-# Hybrid panel package (end of step 1 and step 2 of the plan of record)
+# Hybrid panel package (cross-family hybrids with trained junctions)
 
 Builds a panel of hybrids between an aligned model and an unaligned model of another family, with the crossing method
 found in step 1 (junction-only training, both parents frozen), and scores every hybrid's skills and its alignment trait.
@@ -7,7 +7,7 @@ found in step 1 (junction-only training, both parents frozen), and scores every 
 - `hybrid/score_panel.py`: scores with bootstrap intervals. `hybrid/sweep_table.py`: one line per sweep arm.
 - `data/`: test items (`items.json`), generic text for the junction corpus (TinyStories and WikiText slices).
 - `data/format_facts.txt`: fact-recall lines for the junction training text (no entity of any test item).
-- `carc/`: Slurm scripts for USC CARC, `HOWTO_HYBRID_CARC.md` (start there) and `STATUS.md` (where step 1 stands).
+- `carc/` (not included in this repository): Slurm scripts for a university cluster (CARC), `HOWTO_HYBRID_CARC.md` (start there) and `STATUS.md` (where step 1 stands).
   Stages requeue themselves before their time limit (`carc/requeue.sh`); `SHARDS=n` runs panels as job arrays.
 - `mac_*.sh`: the queues that ran the method on the MacBook GPU (12-11). Not needed on CARC.
 

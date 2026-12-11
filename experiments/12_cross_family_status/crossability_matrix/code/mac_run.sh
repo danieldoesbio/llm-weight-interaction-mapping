@@ -1,5 +1,5 @@
 #!/bin/bash
-# Size extension of the crossability matrix on Daniel's Mac (MPS). Resumable: rerun after any interruption.
+# Size extension of the crossability matrix on the owner's Mac (MPS). Resumable: rerun after any interruption.
 # Usage: caffeinate -i nohup bash mac_run.sh > ../logs/run.log 2>&1 &
 set -e
 WD=$HOME/model-gwas-phylogeny; HERE=$WD/phylo

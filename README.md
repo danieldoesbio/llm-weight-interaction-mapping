@@ -8,7 +8,7 @@ The approach borrows its logic from combinatorial mutagenesis of proteins, where
 
 What is here works for **fine-tunes of the same model**. Crossing **independently trained models** does not work yet; the current status of that effort is in [Status and limitations](#status-and-limitations).
 
-> Private working repository. Numbers are as of December 11, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
+> Working repository. Numbers are as of December 11, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
 
 ---
 
@@ -75,7 +75,7 @@ The full per-experiment index, with numbers, files and filing status, is in [exp
 - **Modules are predefined.** Locus counts depend on the chosen partition; there is no recombination within a module.
 - **Filing is internal.** Predictions were hashed (SHA-256) before scoring by the AI agents running the work; they were not registered with an external time-stamping service.
 - **AI-agent provenance.** Experiments were designed, run and analyzed by Claude agents directed by the repository owner; the December 7 to 8 runs on Llama-3.1-8B, SmolLM2-1.7B, the 7B and 8B misalignment organisms and the bridged block panels were run by Gemini and Codex agents and later re-checked. See [docs/PROVENANCE.md](docs/PROVENANCE.md).
-- **Not included here:** runs on the USC CARC cluster, the earlier cloud-only toy and 0.5B benches, and the tool-call and word-choice cross (cloud CPU).
+- **Not included here:** runs on a university GPU cluster, the earlier cloud-only toy and 0.5B benches, and the tool-call and word-choice cross (cloud CPU).
 
 ---
 

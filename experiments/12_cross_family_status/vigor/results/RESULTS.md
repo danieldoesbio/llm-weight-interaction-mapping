@@ -1,6 +1,6 @@
 # Hybrid vigor run: results and prediction scores (2026-12-10)
 
-Run: Daniel's Mac, 19:35-21:33 UTC, 17 same-tokenizer pairs, 102 chimeras + parents (vigor.py sha cc997300...,
+Run: the owner's Mac, 19:35-21:33 UTC, 17 same-tokenizer pairs, 102 chimeras + parents (vigor.py sha cc997300...,
 items.json sha 4a0ce5ec...). Statistics: analyze_vigor.py (paired bootstrap 4,000, BH q=0.05), run on the Mac;
 per-item files stay in ~/model-gwas-phylogeny/vigor/out/, all rows in vigor/vigor_result.json there.
 Pre-registration: ../PREREG.md (sha256 d71461d6...).

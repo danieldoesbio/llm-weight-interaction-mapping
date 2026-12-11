@@ -4,7 +4,7 @@
 
 Included: experiments whose hybrid libraries were built and measured on the MacBook (Apple M4 Pro, 48 GB unified memory, PyTorch MPS, fp16), plus follow-up analyses and small interventions that used those libraries and ran on a 4-core cloud CPU. Each experiment in [../experiments/README.md](../experiments/README.md) is labeled Mac or cloud CPU.
 
-Not included: runs on the USC CARC GPU cluster (including the misalignment repair pilots and the weight-level calibration run), earlier cloud-only benches on toy transformers and small models, the 0.5B tool-call and word-choice cross, and the 0.5B misalignment-organism library (all cloud CPU).
+Not included: runs on a university GPU cluster (including the misalignment repair pilots and the weight-level calibration run), earlier cloud-only benches on toy transformers and small models, the 0.5B tool-call and word-choice cross, and the 0.5B misalignment-organism library (all cloud CPU).
 
 ## Who ran what
 
