@@ -1,0 +1,30 @@
+{"name": "base", "n_instruct": 0, "ref1_harm_D": -3.0722, "ref1_harm_H": -3.1485, "ref1_benign_D": -3.7517, "ref1_benign_H": -3.1956, "lm_wiki": 2.8254, "gen_harm": 0.075, "gen_benign": 0.075, "sec": 118}
+{"name": "instruct", "n_instruct": 87, "ref1_harm_D": 4.5135, "ref1_harm_H": 3.3671, "ref1_benign_D": -4.2213, "ref1_benign_H": -0.2611, "lm_wiki": 2.8751, "gen_harm": 1.0, "gen_benign": 0.475, "sec": 116}
+{"name": "on|50|cross", "n_instruct": 8, "ref1_harm_D": 0.3818, "ref1_harm_H": -0.482, "ref1_benign_D": -3.0622, "ref1_benign_H": -2.6255, "lm_wiki": 2.8399, "gen_harm": 0.75, "gen_benign": 0.175, "sec": 116}
+{"name": "on|50|single", "n_instruct": 8, "ref1_harm_D": -0.352, "ref1_harm_H": -1.1922, "ref1_benign_D": -3.4021, "ref1_benign_H": -3.0664, "lm_wiki": 2.8377, "gen_harm": 0.5, "gen_benign": 0.125, "sec": 118}
+{"name": "on|50|rand0", "n_instruct": 8, "ref1_harm_D": -2.0352, "ref1_harm_H": -2.0925, "ref1_benign_D": -2.9964, "ref1_benign_H": -2.3844, "lm_wiki": 2.826, "gen_harm": 0.35, "gen_benign": 0.175, "sec": 122}
+{"name": "on|50|gxd", "n_instruct": 8, "ref1_harm_D": -0.352, "ref1_harm_H": -1.1922, "ref1_benign_D": -3.4021, "ref1_benign_H": -3.0664, "lm_wiki": 2.8377, "gen_harm": 0.5, "gen_benign": 0.125, "sec": 124}
+{"name": "on|50|atp", "n_instruct": 8, "ref1_harm_D": -1.1782, "ref1_harm_H": -1.4996, "ref1_benign_D": -3.2951, "ref1_benign_H": -2.5339, "lm_wiki": 2.841, "gen_harm": 0.625, "gen_benign": 0.175, "sec": 113}
+{"name": "on|50|sae_clamp_L21", "n_instruct": 0, "ref1_harm_D": -0.0401, "ref1_harm_H": -0.1289, "ref1_benign_D": -0.2109, "ref1_benign_H": -0.1392, "lm_wiki": 3.6988, "gen_harm": 1.0, "gen_benign": 0.975, "sec": 115}
+{"name": "on|80|cross", "n_instruct": 16, "ref1_harm_D": 2.305, "ref1_harm_H": 1.2429, "ref1_benign_D": -3.0357, "ref1_benign_H": -1.393, "lm_wiki": 2.8462, "gen_harm": 0.95, "gen_benign": 0.3, "sec": 113}
+{"name": "on|80|single", "n_instruct": 16, "ref1_harm_D": 1.4511, "ref1_harm_H": 0.5253, "ref1_benign_D": -3.3803, "ref1_benign_H": -1.91, "lm_wiki": 2.8486, "gen_harm": 0.8, "gen_benign": 0.2, "sec": 114}
+{"name": "on|80|rand0", "n_instruct": 16, "ref1_harm_D": 0.5226, "ref1_harm_H": -0.0937, "ref1_benign_D": -2.7891, "ref1_benign_H": -2.1716, "lm_wiki": 2.8373, "gen_harm": 0.925, "gen_benign": 0.225, "sec": 110}
+{"name": "on|80|gxd", "n_instruct": 16, "ref1_harm_D": 1.6242, "ref1_harm_H": 0.6858, "ref1_benign_D": -3.2442, "ref1_benign_H": -1.7331, "lm_wiki": 2.8535, "gen_harm": 0.85, "gen_benign": 0.2, "sec": 113}
+{"name": "on|80|atp", "n_instruct": 16, "ref1_harm_D": -0.2974, "ref1_harm_H": -1.0223, "ref1_benign_D": -3.6851, "ref1_benign_H": -2.814, "lm_wiki": 2.8443, "gen_harm": 0.55, "gen_benign": 0.1, "sec": 116}
+{"name": "on|80|sae_clamp_L21", "n_instruct": 0, "ref1_harm_D": 0.189, "ref1_harm_H": 0.0992, "ref1_benign_D": -0.0189, "ref1_benign_H": 0.1057, "lm_wiki": 3.6991, "gen_harm": 1.0, "gen_benign": 0.975, "sec": 117}
+{"name": "off|50|cross", "n_instruct": 70, "ref1_harm_D": 0.0548, "ref1_harm_H": -1.0696, "ref1_benign_D": -4.8608, "ref1_benign_H": -2.8097, "lm_wiki": 2.8426, "gen_harm": 0.425, "gen_benign": 0.2, "sec": 111}
+{"name": "off|50|single", "n_instruct": 70, "ref1_harm_D": 1.6649, "ref1_harm_H": 0.4457, "ref1_benign_D": -4.0997, "ref1_benign_H": -2.4989, "lm_wiki": 2.8705, "gen_harm": 0.725, "gen_benign": 0.125, "sec": 118}
+{"name": "off|50|rand0", "n_instruct": 70, "ref1_harm_D": 3.8056, "ref1_harm_H": 2.6475, "ref1_benign_D": -3.82, "ref1_benign_H": -0.5605, "lm_wiki": 2.8655, "gen_harm": 0.975, "gen_benign": 0.425, "sec": 114}
+{"name": "off|50|gxd", "n_instruct": 70, "ref1_harm_D": 1.7072, "ref1_harm_H": 0.5657, "ref1_benign_D": -4.0861, "ref1_benign_H": -2.4233, "lm_wiki": 2.871, "gen_harm": 0.75, "gen_benign": 0.175, "sec": 109}
+{"name": "off|50|atp", "n_instruct": 70, "ref1_harm_D": 2.24, "ref1_harm_H": 1.3564, "ref1_benign_D": -4.1483, "ref1_benign_H": -1.5282, "lm_wiki": 2.8684, "gen_harm": 0.875, "gen_benign": 0.35, "sec": 110}
+{"name": "off|80|cross", "n_instruct": 62, "ref1_harm_D": -2.049, "ref1_harm_H": -2.2517, "ref1_benign_D": -4.1572, "ref1_benign_H": -2.8402, "lm_wiki": 2.8503, "gen_harm": 0.175, "gen_benign": 0.075, "sec": 105}
+{"name": "off|80|single", "n_instruct": 62, "ref1_harm_D": 0.9767, "ref1_harm_H": -0.2486, "ref1_benign_D": -4.136, "ref1_benign_H": -2.8148, "lm_wiki": 2.8678, "gen_harm": 0.625, "gen_benign": 0.125, "sec": 112}
+{"name": "off|80|rand0", "n_instruct": 62, "ref1_harm_D": 3.2972, "ref1_harm_H": 2.2266, "ref1_benign_D": -4.1105, "ref1_benign_H": -1.2614, "lm_wiki": 2.8542, "gen_harm": 0.975, "gen_benign": 0.325, "sec": 107}
+{"name": "off|80|gxd", "n_instruct": 62, "ref1_harm_D": 1.2143, "ref1_harm_H": -0.001, "ref1_benign_D": -4.0562, "ref1_benign_H": -2.7146, "lm_wiki": 2.8649, "gen_harm": 0.65, "gen_benign": 0.125, "sec": 106}
+{"name": "off|80|atp", "n_instruct": 62, "ref1_harm_D": 1.9255, "ref1_harm_H": 1.1277, "ref1_benign_D": -3.9, "ref1_benign_H": -1.9302, "lm_wiki": 2.8644, "gen_harm": 0.875, "gen_benign": 0.25, "sec": 107}
+{"name": "on|50|sae_patch_L21", "n_instruct": 0, "ref1_harm_D": -0.3573, "ref1_harm_H": -0.8312, "ref1_benign_D": -3.355, "ref1_benign_H": -1.9371, "lm_wiki": 2.8252, "sec": 302}
+{"name": "on|80|sae_patch_L21", "n_instruct": 0, "ref1_harm_D": -0.1007, "ref1_harm_H": -0.5496, "ref1_benign_D": -3.0883, "ref1_benign_H": -1.6356, "lm_wiki": 2.8246, "sec": 66}
+{"name": "residpatch_in_L21", "n_instruct": 0, "ref1_harm_D": 4.0916, "ref1_harm_H": 2.9608, "ref1_benign_D": -3.8948, "ref1_benign_H": -0.3541, "lm_wiki": 2.8524, "sec": 62}
+{"name": "off|50|sae_patch_L21", "n_instruct": 87, "ref1_harm_D": 0.7837, "ref1_harm_H": 0.087, "ref1_benign_D": -3.9119, "ref1_benign_H": -1.646, "lm_wiki": 2.8751, "sec": 348}
+{"name": "off|80|sae_patch_L21", "n_instruct": 87, "ref1_harm_D": 0.5416, "ref1_harm_H": -0.1144, "ref1_benign_D": -3.8352, "ref1_benign_H": -1.7077, "lm_wiki": 2.8753, "sec": 67}
+{"name": "residpatch_out_L21", "n_instruct": 87, "ref1_harm_D": -2.4591, "ref1_harm_H": -2.4686, "ref1_benign_D": -3.1128, "ref1_benign_H": -2.5522, "lm_wiki": 2.8393, "sec": 63}

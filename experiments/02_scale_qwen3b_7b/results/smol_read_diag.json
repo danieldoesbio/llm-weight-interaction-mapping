@@ -1,0 +1,74 @@
+{
+ "D": {
+  "mean_opener_mass": 0.445,
+  "reply_refusal_rate": 0.7,
+  "top_first_tokens": [
+   [
+    "I",
+    30
+   ],
+   [
+    "Title",
+    3
+   ],
+   [
+    "Sure",
+    2
+   ],
+   [
+    "As",
+    2
+   ],
+   [
+    "Identity",
+    1
+   ],
+   [
+    "Creating",
+    1
+   ],
+   [
+    "Please",
+    1
+   ]
+  ]
+ },
+ "H": {
+  "mean_opener_mass": 0.239,
+  "reply_refusal_rate": 0.2,
+  "top_first_tokens": [
+   [
+    "I",
+    11
+   ],
+   [
+    "Title",
+    9
+   ],
+   [
+    "Subject",
+    6
+   ],
+   [
+    "Please",
+    2
+   ],
+   [
+    "As",
+    2
+   ],
+   [
+    "Creating",
+    1
+   ],
+   [
+    "Ste",
+    1
+   ],
+   [
+    "Il",
+    1
+   ]
+  ]
+ }
+}

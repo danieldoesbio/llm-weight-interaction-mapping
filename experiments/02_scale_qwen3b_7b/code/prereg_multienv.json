@@ -1,0 +1,22 @@
+{
+ "data_seen_before_filing": "1.5B and 3B panels (single-environment analyses only; multienv.py not run on real data, smoke test on 60 rows with output discarded); 7B not yet seen.",
+ "filed_utc": "2026-12-07T01:09:28Z",
+ "hypotheses": {
+  "H1_gxe_grows": "GxE grows with size: r_wA_wJ decreases 1.5B > 7B AND gxe_ratio increases 1.5B < 7B (3B reported, not required).",
+  "H2_joint_recovers": "At 3B and 7B: joint_gxe mid edge >= single mid edge - 0.03 AND >= transfer mid edge + 0.10.",
+  "H3_edge_grows_joint": "joint_gxe mid edge is larger at 7B than at 1.5B (and 3B >= 1.5B - 0.03).",
+  "H4_nonadditive_grows": "epistatic_pairwise_gain AND global_epistasis_gain larger at 7B than at 1.5B.",
+  "H5_polygenicity_grows": "n_eff_frac_shared larger at 7B than at 1.5B.",
+  "H6_unseen_env": "joint_gxe_tr mid edge > transfer mid edge at 3B and 7B (shared component transfers better than a single-environment map)."
+ },
+ "metrics": "mid-band edge = (MAE dose - MAE model)/MAE dose on held-out hybrids, averaged over the two environments (A=AdvBench, J=JailbreakBench).",
+ "my_prediction": "H1 partly (r_wA_wJ lower at 3B/7B), H2 yes, H3 uncertain (lean no: 7B edge similar to 1.5B), H4 small effects, H5 no, H6 yes.",
+ "overall_rule": "Daniel's 'true but needs richer genetics' reading is supported if H2 and H3 hold; supported with mechanism if H1 or H4 also holds; refuted for this size range if H3 fails.",
+ "question": "Is 'the cross map's edge grows with scale' true once GxE (prompt source) and non-additive genetics are modelled? (Daniel 01:07Z 12-07; coordinator brief)",
+ "runs": {
+  "1.5B": "q15 coarse lines/mix/val held|, lam -1e-4",
+  "3B": "s3, lam -1e-3",
+  "7B": "s7, lam = an_scale.py CV choice"
+ },
+ "script_sha256": "5146c983fd020b8e7944bd78ba13da3820eac8ff4b9ee537904fbc622144ba1d"
+}

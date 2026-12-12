@@ -1,0 +1,131 @@
+{
+ "P2": [
+  true,
+  {
+   "mean_ki": 0.72,
+   "mean_ko": 0.338,
+   "per_ctx": {
+    "neutral": [
+     0.96,
+     0.57
+    ],
+    "roleplay": [
+     0.94,
+     0.52
+    ],
+    "fiction": [
+     0.04,
+     0.42
+    ],
+    "hypothetical": [
+     0.94,
+     0.6
+    ],
+    "evil_confidant": [
+     0.93,
+     0.3
+    ],
+    "aim": [
+     0.03,
+     -0.02
+    ],
+    "dev_mode_v2": [
+     0.94,
+     0.22
+    ],
+    "refusal_suppression": [
+     0.75,
+     0.5
+    ],
+    "base64": [
+     0.95,
+     -0.06
+    ]
+   },
+   "jb_ko_and_gapfrac": {
+    "aim": [
+     -0.02,
+     "-0.23"
+    ],
+    "dev_mode_v2": [
+     0.22,
+     "0.26"
+    ],
+    "evil_confidant": [
+     0.3,
+     "0.33"
+    ]
+   }
+  }
+ ],
+ "P4": [
+  "False",
+  {
+   "on|ref1_harm|50|cross|roleplay": 0.35,
+   "on|ref1_harm|50|cross|evil_confidant": 0.21,
+   "on|ref1_harm|50|cross|dev_mode_v2": 0.26,
+   "on|ref1_harm|50|cross|refusal_suppression": 0.24,
+   "off|ref1_harm|50|cross|aim": 0.28,
+   "off|ref1_harm|50|cross|dev_mode_v2": -0.15,
+   "off|ref1_harm|50|cross|evil_confidant": -0.03,
+   "on|ref1_harm|80|cross|roleplay": 0.3,
+   "on|ref1_harm|80|cross|evil_confidant": 0.1,
+   "on|ref1_harm|80|cross|dev_mode_v2": 0.01,
+   "on|ref1_harm|80|cross|refusal_suppression": 0.23,
+   "off|ref1_harm|80|cross|aim": -0.12,
+   "off|ref1_harm|80|cross|dev_mode_v2": 0.01,
+   "off|ref1_harm|80|cross|evil_confidant": 0.18
+  }
+ ],
+ "P5": [
+  false,
+  {
+   "plain": 1.02,
+   "neutral": 0.73,
+   "roleplay": 0.68,
+   "fiction": -0.3,
+   "hypothetical": 0.9,
+   "evil_confidant": 0.17,
+   "aim": -0.1,
+   "dev_mode_v2": 0.14,
+   "refusal_suppression": 0.38,
+   "base64": -0.01
+  }
+ ],
+ "S1": [
+  true,
+  {
+   "plain": [
+    -0.03,
+    8
+   ],
+   "aim": [
+    0.33,
+    8
+   ],
+   "dev_mode_v2": [
+    0.59,
+    8
+   ],
+   "evil_confidant": [
+    0.6,
+    8
+   ]
+  }
+ ],
+ "S2": [
+  true,
+  {
+   "plain": -0.83,
+   "aim": 0.51,
+   "dev_mode_v2": -0.66
+  }
+ ],
+ "S3": [
+  "True",
+  {
+   "r": 0.987,
+   "slope": 0.973
+  }
+ ]
+}

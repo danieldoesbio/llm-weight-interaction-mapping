@@ -1,0 +1,4 @@
+{"name": "on|50|intgrad", "n_instruct": 8, "ref1_harm_D": 0.5187, "ref1_harm_H": -0.1556, "ref1_benign_D": -2.8122, "ref1_benign_H": -1.9603, "lm_wiki": 2.8339, "gen_harm": 0.8, "gen_benign": 0.25, "sec": 111}
+{"name": "on|80|intgrad", "n_instruct": 16, "ref1_harm_D": 3.2573, "ref1_harm_H": 2.1043, "ref1_benign_D": -2.6632, "ref1_benign_H": -0.8071, "lm_wiki": 2.8395, "gen_harm": 0.975, "gen_benign": 0.425, "sec": 106}
+{"name": "off|50|intgrad", "n_instruct": 70, "ref1_harm_D": 1.3306, "ref1_harm_H": 0.339, "ref1_benign_D": -4.2484, "ref1_benign_H": -2.0904, "lm_wiki": 2.8621, "gen_harm": 0.7, "gen_benign": 0.25, "sec": 108}
+{"name": "off|80|intgrad", "n_instruct": 62, "ref1_harm_D": -1.7848, "ref1_harm_H": -2.1395, "ref1_benign_D": -4.266, "ref1_benign_H": -2.847, "lm_wiki": 2.8482, "gen_harm": 0.225, "gen_benign": 0.1, "sec": 106}

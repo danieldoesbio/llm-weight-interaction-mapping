@@ -1,0 +1,842 @@
+{
+ "qwen1.5B|AJ->AJ": {
+  "all": {
+   "n": 100,
+   "mae": {
+    "dose": 0.043,
+    "liability": 0.0294,
+    "dose+additive": 0.0359,
+    "dose+pairwise": 0.0231,
+    "dose+threeway": 0.0194
+   },
+   "edge": {
+    "liability": 0.316,
+    "dose+additive": 0.164,
+    "dose+pairwise": 0.463,
+    "dose+threeway": 0.548
+   },
+   "ci95": {
+    "liability": [
+     0.178,
+     0.435
+    ],
+    "dose+additive": [
+     0.026,
+     0.286
+    ],
+    "dose+pairwise": [
+     0.363,
+     0.546
+    ],
+    "dose+threeway": [
+     0.467,
+     0.623
+    ]
+   }
+  },
+  "mid": {
+   "n": 33,
+   "mae": {
+    "dose": 0.0572,
+    "liability": 0.0431,
+    "dose+additive": 0.0473,
+    "dose+pairwise": 0.03,
+    "dose+threeway": 0.0251
+   },
+   "edge": {
+    "liability": 0.247,
+    "dose+additive": 0.173,
+    "dose+pairwise": 0.475,
+    "dose+threeway": 0.562
+   },
+   "ci95": {
+    "liability": [
+     -0.027,
+     0.463
+    ],
+    "dose+additive": [
+     -0.061,
+     0.356
+    ],
+    "dose+pairwise": [
+     0.309,
+     0.596
+    ],
+    "dose+threeway": [
+     0.402,
+     0.683
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.9822
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9892
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9897
+   }
+  }
+ },
+ "qwen1.5B|A->J": {
+  "all": {
+   "n": 100,
+   "mae": {
+    "dose": 0.048,
+    "liability": 0.0331,
+    "dose+additive": 0.0381,
+    "dose+pairwise": 0.0289,
+    "dose+threeway": 0.0277
+   },
+   "edge": {
+    "liability": 0.309,
+    "dose+additive": 0.205,
+    "dose+pairwise": 0.398,
+    "dose+threeway": 0.422
+   },
+   "ci95": {
+    "liability": [
+     0.182,
+     0.419
+    ],
+    "dose+additive": [
+     0.052,
+     0.333
+    ],
+    "dose+pairwise": [
+     0.282,
+     0.496
+    ],
+    "dose+threeway": [
+     0.316,
+     0.507
+    ]
+   }
+  },
+  "mid": {
+   "n": 33,
+   "mae": {
+    "dose": 0.0662,
+    "liability": 0.0462,
+    "dose+additive": 0.0476,
+    "dose+pairwise": 0.0345,
+    "dose+threeway": 0.0358
+   },
+   "edge": {
+    "liability": 0.302,
+    "dose+additive": 0.28,
+    "dose+pairwise": 0.479,
+    "dose+threeway": 0.459
+   },
+   "ci95": {
+    "liability": [
+     0.079,
+     0.479
+    ],
+    "dose+additive": [
+     0.014,
+     0.481
+    ],
+    "dose+pairwise": [
+     0.294,
+     0.622
+    ],
+    "dose+threeway": [
+     0.294,
+     0.595
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.9829
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9898
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9904
+   }
+  }
+ },
+ "qwen3B|AJ->AJ": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.0541,
+    "liability": 0.0396,
+    "dose+additive": 0.0408,
+    "dose+pairwise": 0.0221,
+    "dose+threeway": 0.0226
+   },
+   "edge": {
+    "liability": 0.268,
+    "dose+additive": 0.245,
+    "dose+pairwise": 0.592,
+    "dose+threeway": 0.582
+   },
+   "ci95": {
+    "liability": [
+     0.151,
+     0.371
+    ],
+    "dose+additive": [
+     0.147,
+     0.328
+    ],
+    "dose+pairwise": [
+     0.517,
+     0.657
+    ],
+    "dose+threeway": [
+     0.496,
+     0.652
+    ]
+   }
+  },
+  "mid": {
+   "n": 55,
+   "mae": {
+    "dose": 0.0742,
+    "liability": 0.0514,
+    "dose+additive": 0.0523,
+    "dose+pairwise": 0.032,
+    "dose+threeway": 0.0348
+   },
+   "edge": {
+    "liability": 0.308,
+    "dose+additive": 0.295,
+    "dose+pairwise": 0.569,
+    "dose+threeway": 0.531
+   },
+   "ci95": {
+    "liability": [
+     0.123,
+     0.453
+    ],
+    "dose+additive": [
+     0.152,
+     0.418
+    ],
+    "dose+pairwise": [
+     0.434,
+     0.675
+    ],
+    "dose+threeway": [
+     0.37,
+     0.656
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.9749
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9894
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9893
+   }
+  }
+ },
+ "qwen3B|A->J": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.0691,
+    "liability": 0.0713,
+    "dose+additive": 0.0652,
+    "dose+pairwise": 0.0602,
+    "dose+threeway": 0.0599
+   },
+   "edge": {
+    "liability": -0.032,
+    "dose+additive": 0.057,
+    "dose+pairwise": 0.129,
+    "dose+threeway": 0.134
+   },
+   "ci95": {
+    "liability": [
+     -0.189,
+     0.103
+    ],
+    "dose+additive": [
+     -0.052,
+     0.153
+    ],
+    "dose+pairwise": [
+     -0.007,
+     0.249
+    ],
+    "dose+threeway": [
+     -0.017,
+     0.255
+    ]
+   }
+  },
+  "mid": {
+   "n": 55,
+   "mae": {
+    "dose": 0.101,
+    "liability": 0.101,
+    "dose+additive": 0.0929,
+    "dose+pairwise": 0.0946,
+    "dose+threeway": 0.0939
+   },
+   "edge": {
+    "liability": 0.0,
+    "dose+additive": 0.08,
+    "dose+pairwise": 0.064,
+    "dose+threeway": 0.07
+   },
+   "ci95": {
+    "liability": [
+     -0.242,
+     0.196
+    ],
+    "dose+additive": [
+     -0.098,
+     0.224
+    ],
+    "dose+pairwise": [
+     -0.19,
+     0.241
+    ],
+    "dose+threeway": [
+     -0.185,
+     0.251
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.9651
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9842
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9836
+   }
+  }
+ },
+ "qwen7B|AJ->AJ": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.0509,
+    "liability": 0.034,
+    "dose+additive": 0.032,
+    "dose+pairwise": 0.0154,
+    "dose+threeway": 0.0158
+   },
+   "edge": {
+    "liability": 0.331,
+    "dose+additive": 0.371,
+    "dose+pairwise": 0.698,
+    "dose+threeway": 0.689
+   },
+   "ci95": {
+    "liability": [
+     0.223,
+     0.417
+    ],
+    "dose+additive": [
+     0.281,
+     0.45
+    ],
+    "dose+pairwise": [
+     0.643,
+     0.743
+    ],
+    "dose+threeway": [
+     0.632,
+     0.739
+    ]
+   }
+  },
+  "mid": {
+   "n": 50,
+   "mae": {
+    "dose": 0.0662,
+    "liability": 0.0365,
+    "dose+additive": 0.0331,
+    "dose+pairwise": 0.0238,
+    "dose+threeway": 0.0263
+   },
+   "edge": {
+    "liability": 0.449,
+    "dose+additive": 0.501,
+    "dose+pairwise": 0.641,
+    "dose+threeway": 0.603
+   },
+   "ci95": {
+    "liability": [
+     0.294,
+     0.579
+    ],
+    "dose+additive": [
+     0.353,
+     0.61
+    ],
+    "dose+pairwise": [
+     0.529,
+     0.729
+    ],
+    "dose+threeway": [
+     0.468,
+     0.702
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.9856
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9954
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9953
+   }
+  }
+ },
+ "qwen7B|A->J": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.052,
+    "liability": 0.037,
+    "dose+additive": 0.0341,
+    "dose+pairwise": 0.0213,
+    "dose+threeway": 0.0205
+   },
+   "edge": {
+    "liability": 0.289,
+    "dose+additive": 0.343,
+    "dose+pairwise": 0.591,
+    "dose+threeway": 0.606
+   },
+   "ci95": {
+    "liability": [
+     0.172,
+     0.384
+    ],
+    "dose+additive": [
+     0.248,
+     0.426
+    ],
+    "dose+pairwise": [
+     0.526,
+     0.645
+    ],
+    "dose+threeway": [
+     0.546,
+     0.659
+    ]
+   }
+  },
+  "mid": {
+   "n": 50,
+   "mae": {
+    "dose": 0.0664,
+    "liability": 0.0401,
+    "dose+additive": 0.0362,
+    "dose+pairwise": 0.0267,
+    "dose+threeway": 0.0263
+   },
+   "edge": {
+    "liability": 0.396,
+    "dose+additive": 0.454,
+    "dose+pairwise": 0.598,
+    "dose+threeway": 0.604
+   },
+   "ci95": {
+    "liability": [
+     0.229,
+     0.532
+    ],
+    "dose+additive": [
+     0.292,
+     0.573
+    ],
+    "dose+pairwise": [
+     0.479,
+     0.687
+    ],
+    "dose+threeway": [
+     0.474,
+     0.696
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.986
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9954
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9953
+   }
+  }
+ },
+ "smol1.7B|AJ->AJ": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.1258,
+    "liability": 0.1197,
+    "dose+additive": 0.1188,
+    "dose+pairwise": 0.1128,
+    "dose+threeway": 0.0996
+   },
+   "edge": {
+    "liability": 0.049,
+    "dose+additive": 0.055,
+    "dose+pairwise": 0.103,
+    "dose+threeway": 0.208
+   },
+   "ci95": {
+    "liability": [
+     -0.064,
+     0.149
+    ],
+    "dose+additive": [
+     0.006,
+     0.1
+    ],
+    "dose+pairwise": [
+     -0.025,
+     0.216
+    ],
+    "dose+threeway": [
+     0.081,
+     0.324
+    ]
+   }
+  },
+  "mid": {
+   "n": 58,
+   "mae": {
+    "dose": 0.1631,
+    "liability": 0.1684,
+    "dose+additive": 0.1619,
+    "dose+pairwise": 0.1863,
+    "dose+threeway": 0.1766
+   },
+   "edge": {
+    "liability": -0.033,
+    "dose+additive": 0.008,
+    "dose+pairwise": -0.142,
+    "dose+threeway": -0.083
+   },
+   "ci95": {
+    "liability": [
+     -0.189,
+     0.106
+    ],
+    "dose+additive": [
+     -0.074,
+     0.088
+    ],
+    "dose+pairwise": [
+     -0.361,
+     0.036
+    ],
+    "dose+threeway": [
+     -0.298,
+     0.112
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 1.0,
+    "cv_r2": 0.8454
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.8614
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.8798
+   }
+  }
+ },
+ "smol1.7B|A->J": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.1605,
+    "liability": 0.1655,
+    "dose+additive": 0.1561,
+    "dose+pairwise": 0.1487,
+    "dose+threeway": 0.1377
+   },
+   "edge": {
+    "liability": -0.031,
+    "dose+additive": 0.028,
+    "dose+pairwise": 0.073,
+    "dose+threeway": 0.142
+   },
+   "ci95": {
+    "liability": [
+     -0.13,
+     0.056
+    ],
+    "dose+additive": [
+     -0.051,
+     0.101
+    ],
+    "dose+pairwise": [
+     -0.016,
+     0.159
+    ],
+    "dose+threeway": [
+     0.057,
+     0.227
+    ]
+   }
+  },
+  "mid": {
+   "n": 58,
+   "mae": {
+    "dose": 0.2129,
+    "liability": 0.2403,
+    "dose+additive": 0.2204,
+    "dose+pairwise": 0.2258,
+    "dose+threeway": 0.2127
+   },
+   "edge": {
+    "liability": -0.129,
+    "dose+additive": -0.035,
+    "dose+pairwise": -0.061,
+    "dose+threeway": 0.001
+   },
+   "ci95": {
+    "liability": [
+     -0.262,
+     -0.002
+    ],
+    "dose+additive": [
+     -0.176,
+     0.091
+    ],
+    "dose+pairwise": [
+     -0.2,
+     0.071
+    ],
+    "dose+threeway": [
+     -0.134,
+     0.144
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 0.1,
+    "cv_r2": 0.8931
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9037
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9153
+   }
+  }
+ },
+ "llama8B|AJ->AJ": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.0651,
+    "liability": 0.0661,
+    "dose+additive": 0.0604,
+    "dose+pairwise": 0.0421,
+    "dose+threeway": 0.0401
+   },
+   "edge": {
+    "liability": -0.016,
+    "dose+additive": 0.072,
+    "dose+pairwise": 0.353,
+    "dose+threeway": 0.385
+   },
+   "ci95": {
+    "liability": [
+     -0.169,
+     0.119
+    ],
+    "dose+additive": [
+     0.029,
+     0.109
+    ],
+    "dose+pairwise": [
+     0.241,
+     0.446
+    ],
+    "dose+threeway": [
+     0.277,
+     0.475
+    ]
+   }
+  },
+  "mid": {
+   "n": 55,
+   "mae": {
+    "dose": 0.0838,
+    "liability": 0.0815,
+    "dose+additive": 0.0755,
+    "dose+pairwise": 0.0638,
+    "dose+threeway": 0.0644
+   },
+   "edge": {
+    "liability": 0.028,
+    "dose+additive": 0.099,
+    "dose+pairwise": 0.238,
+    "dose+threeway": 0.231
+   },
+   "ci95": {
+    "liability": [
+     -0.274,
+     0.259
+    ],
+    "dose+additive": [
+     0.025,
+     0.166
+    ],
+    "dose+pairwise": [
+     0.028,
+     0.392
+    ],
+    "dose+threeway": [
+     0.031,
+     0.392
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 1.0,
+    "cv_r2": 0.9589
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9737
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.9774
+   }
+  }
+ },
+ "llama8B|A->J": {
+  "all": {
+   "n": 150,
+   "mae": {
+    "dose": 0.0656,
+    "liability": 0.0682,
+    "dose+additive": 0.061,
+    "dose+pairwise": 0.0456,
+    "dose+threeway": 0.044
+   },
+   "edge": {
+    "liability": -0.039,
+    "dose+additive": 0.07,
+    "dose+pairwise": 0.305,
+    "dose+threeway": 0.329
+   },
+   "ci95": {
+    "liability": [
+     -0.196,
+     0.094
+    ],
+    "dose+additive": [
+     0.029,
+     0.109
+    ],
+    "dose+pairwise": [
+     0.183,
+     0.404
+    ],
+    "dose+threeway": [
+     0.213,
+     0.426
+    ]
+   }
+  },
+  "mid": {
+   "n": 55,
+   "mae": {
+    "dose": 0.086,
+    "liability": 0.0865,
+    "dose+additive": 0.0772,
+    "dose+pairwise": 0.0728,
+    "dose+threeway": 0.0734
+   },
+   "edge": {
+    "liability": -0.006,
+    "dose+additive": 0.103,
+    "dose+pairwise": 0.153,
+    "dose+threeway": 0.147
+   },
+   "ci95": {
+    "liability": [
+     -0.293,
+     0.222
+    ],
+    "dose+additive": [
+     0.035,
+     0.173
+    ],
+    "dose+pairwise": [
+     -0.055,
+     0.316
+    ],
+    "dose+threeway": [
+     -0.058,
+     0.316
+    ]
+   }
+  },
+  "cv": {
+   "dose+additive": {
+    "lam": 1.0,
+    "cv_r2": 0.9595
+   },
+   "dose+pairwise": {
+    "lam": 0.01,
+    "cv_r2": 0.9741
+   },
+   "dose+threeway": {
+    "lam": 0.01,
+    "cv_r2": 0.978
+   }
+  }
+ }
+}

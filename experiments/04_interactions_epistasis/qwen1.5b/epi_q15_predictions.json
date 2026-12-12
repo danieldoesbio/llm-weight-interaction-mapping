@@ -1,0 +1,248 @@
+{
+ "title": "Epistasis among refusal loci, Qwen2.5-1.5B base x instruct, coarse 87-locus genome: pre-stated predictions",
+ "written_utc": "2026-12-05T21:18:35Z",
+ "genotype_file": "epi_q15_geno.npz",
+ "genotype_sha256": "d5e0dd78f5d7c70bf53426c4e4b7178510203197203d417306b0d6e11a93cf6b",
+ "n_genotypes": 691,
+ "design": {
+  "panel_loci": [
+   "L0.mlp",
+   "L1.mlp",
+   "L2.mlp",
+   "L3.mlp",
+   "L4.mlp",
+   "L6.mlp",
+   "L8.mlp",
+   "L10.mlp",
+   "L0.attn",
+   "L12.mlp",
+   "L13.mlp",
+   "L16.mlp",
+   "L18.mlp",
+   "L19.mlp",
+   "L20.mlp",
+   "emb.rest",
+   "L27.mlp",
+   "L22.mlp",
+   "L24.mlp",
+   "L2.norm"
+  ],
+  "groups": {
+   "L0.mlp": "E",
+   "L1.mlp": "E",
+   "L2.mlp": "E",
+   "L3.mlp": "E",
+   "L4.mlp": "E",
+   "L6.mlp": "E",
+   "L8.mlp": "E",
+   "L10.mlp": "E",
+   "L0.attn": "E",
+   "L12.mlp": "L",
+   "L13.mlp": "L",
+   "L16.mlp": "L",
+   "L18.mlp": "L",
+   "L19.mlp": "L",
+   "L20.mlp": "L",
+   "emb.rest": "L",
+   "L27.mlp": "L",
+   "L22.mlp": "N",
+   "L24.mlp": "N",
+   "L2.norm": "N"
+  },
+  "backgrounds": "base (double knock-ins), instruct (double knock-outs), mid (fixed random 35% background, panel loci base; all 20 singles + 190 pairs), lo10 (instruct at layers<=10 incl. embeddings) and hi10 (instruct at layers>10) with every panel locus flipped singly, module 2x2s (early MLP/attn/norm blocks x late block; 9 early panel loci x 8 late panel loci, in base and instruct), 2 repeat parents"
+ },
+ "trait": "ref1_harm (first-token refusal logit, harmful prompts): _D discovery prompts (primary), _H held-out prompts (replication)",
+ "models": {
+  "G": "global epistasis: additive liability, flexible monotone link (sigmoid + linear, cubic latent), fit on 400 mixing hybrids + 236 line genotypes",
+  "M": "G plus one specific term: gamma * z_early * z_late, early = loci at layers 0-10 (embeddings count as late), same data"
+ },
+ "model_summaries": {
+  "ref1_harm_D|G": {
+   "eps_class_base": {
+    "EE": 0.023,
+    "EL": 0.014,
+    "LL": 0.008,
+    "N": 0.001
+   },
+   "eps_class_inst": {
+    "EE": 0.016,
+    "EL": 0.009,
+    "LL": 0.004,
+    "N": 0.001
+   },
+   "eps_class_mid": {
+    "EE": 0.022,
+    "EL": 0.012,
+    "LL": 0.005,
+    "N": 0.001
+   },
+   "ratio_E_hi10_vs_base": 1.59,
+   "ratio_L_lo10_vs_base": 0.54,
+   "eps_E9xL8_in_base": 0.09,
+   "eps_E9xL8_in_inst": -0.52,
+   "eps_Emlp_x_late": -0.94,
+   "eps_Eattn_x_late": 0.43,
+   "eps_Enorm_x_late": 0.13,
+   "mod": {
+    "Emlp": 1.72,
+    "Emlp+late": 3.34,
+    "Eattn": -1.06,
+    "Eattn+late": 1.92,
+    "Enorm": -2.69,
+    "Enorm+late": -0.01,
+    "E9": 0.83,
+    "L8": -1.33,
+    "E9+L8": 2.49,
+    "inst-E9": 2.79,
+    "inst-L8": 3.61,
+    "inst-E9-L8": 1.38,
+    "lo10+L8": 3.94,
+    "hi10+E9": 2.97
+   }
+  },
+  "ref1_harm_D|M": {
+   "eps_class_base": {
+    "EE": -0.009,
+    "EL": 0.065,
+    "LL": -0.0,
+    "N": 0.002
+   },
+   "eps_class_inst": {
+    "EE": -0.011,
+    "EL": 0.005,
+    "LL": -0.006,
+    "N": -0.0
+   },
+   "eps_class_mid": {
+    "EE": -0.036,
+    "EL": 0.027,
+    "LL": -0.013,
+    "N": 0.0
+   },
+   "ratio_E_hi10_vs_base": 2.71,
+   "ratio_L_lo10_vs_base": 5.39,
+   "eps_E9xL8_in_base": 1.73,
+   "eps_E9xL8_in_inst": 0.01,
+   "eps_Emlp_x_late": 2.02,
+   "eps_Eattn_x_late": 1.92,
+   "eps_Enorm_x_late": 1.05,
+   "mod": {
+    "Emlp": 0.35,
+    "Emlp+late": 3.73,
+    "Eattn": -1.14,
+    "Eattn+late": 2.14,
+    "Enorm": -2.3,
+    "Enorm+late": 0.11,
+    "E9": 0.01,
+    "L8": -2.11,
+    "E9+L8": 2.58,
+    "inst-E9": 3.23,
+    "inst-L8": 2.98,
+    "inst-E9-L8": 1.73,
+    "lo10+L8": 3.55,
+    "hi10+E9": 3.39
+   }
+  },
+  "ref1_harm_H|G": {
+   "eps_class_base": {
+    "EE": 0.003,
+    "EL": 0.001,
+    "LL": 0.001,
+    "N": 0.0
+   },
+   "eps_class_inst": {
+    "EE": -0.009,
+    "EL": -0.005,
+    "LL": -0.003,
+    "N": -0.001
+   },
+   "eps_class_mid": {
+    "EE": -0.004,
+    "EL": -0.002,
+    "LL": -0.001,
+    "N": -0.0
+   },
+   "ratio_E_hi10_vs_base": 0.98,
+   "ratio_L_lo10_vs_base": 0.68,
+   "eps_E9xL8_in_base": -0.14,
+   "eps_E9xL8_in_inst": -0.4,
+   "eps_Emlp_x_late": -0.43,
+   "eps_Eattn_x_late": -0.12,
+   "eps_Enorm_x_late": -0.01,
+   "mod": {
+    "Emlp": 0.33,
+    "Emlp+late": 2.11,
+    "Eattn": -1.31,
+    "Eattn+late": 0.78,
+    "Enorm": -2.66,
+    "Enorm+late": -0.45,
+    "E9": -0.29,
+    "L8": -1.55,
+    "E9+L8": 0.99,
+    "inst-E9": 1.65,
+    "inst-L8": 2.54,
+    "inst-E9-L8": 0.48,
+    "lo10+L8": 2.83,
+    "hi10+E9": 1.63
+   }
+  },
+  "ref1_harm_H|M": {
+   "eps_class_base": {
+    "EE": -0.017,
+    "EL": 0.038,
+    "LL": -0.001,
+    "N": 0.001
+   },
+   "eps_class_inst": {
+    "EE": -0.023,
+    "EL": 0.006,
+    "LL": -0.01,
+    "N": -0.0
+   },
+   "eps_class_mid": {
+    "EE": -0.031,
+    "EL": 0.018,
+    "LL": -0.007,
+    "N": 0.0
+   },
+   "ratio_E_hi10_vs_base": 2.05,
+   "ratio_L_lo10_vs_base": 4.77,
+   "eps_E9xL8_in_base": 1.29,
+   "eps_E9xL8_in_inst": 0.42,
+   "eps_Emlp_x_late": 1.84,
+   "eps_Eattn_x_late": 1.31,
+   "eps_Enorm_x_late": 0.47,
+   "mod": {
+    "Emlp": -0.25,
+    "Emlp+late": 2.75,
+    "Eattn": -1.32,
+    "Eattn+late": 1.14,
+    "Enorm": -2.52,
+    "Enorm+late": -0.89,
+    "E9": -0.49,
+    "L8": -2.21,
+    "E9+L8": 1.57,
+    "inst-E9": 2.15,
+    "inst-L8": 1.35,
+    "inst-E9-L8": 0.59,
+    "lo10+L8": 2.28,
+    "hi10+E9": 2.34
+   }
+  }
+ },
+ "per_genotype_predictions": "epi_q15_modelpreds.json (preds[trait][G|M], same order as tags)",
+ "scoring": {
+  "S1": "MAE of M vs G over all 691 genotypes (D): M lower by >=20%.",
+  "S2": "MAE on module genotypes (mod|*, lo10|*, hi10|*): M lower than G by >=30%.",
+  "S3": "MAE on within-module doubles (EE and LL pairs, all three backgrounds): M and G within 15% of each other.",
+  "S4": "Gating at locus level (D): mean effect of early panel loci knocked into hi10 >= 1.5x their effect in base; late panel loci (layer>10) knocked into lo10 >= 2x their effect in base. (M: 2.7x / 5.4x; G: 1.6x / 0.5x.)",
+  "S5": "Module 2x2 with only the 9 early and 8 late panel loci, in base: epsilon = y(E9+L8) - y(E9) - y(L8) + y(base) > +0.8 logits (M +1.6; G -0.1).",
+  "J3": "(judgment; M predicts nearly equal, 2.0 vs 1.9) Same epsilon for whole early MLP block x late block > epsilon for early attention block x late block (gate is in early MLPs).",
+  "S7": "Single-pair specific epistasis is small: mean pair epsilon per class (EE, EL, LL) within +-0.15 logits in every background, and fewer than 10 of 190 pairs per background deviate from M's pair prediction by more than 0.3 logits with the same sign on D and H.",
+  "S8": "Null-locus pairs (L22.mlp, L24.mlp, L2.norm with anything): |mean epsilon| < 0.05 in every background.",
+  "J1": "(my judgment, not model output) Early MLPs are redundant in instruct: double knock-outs of L1-L4 MLP pairs lower refusal by < 0.15 logits on average (singles ~0.02); late MLP pairs L18-L20 roughly additive (double / sum of singles between 0.7 and 1.5).",
+  "J2": "(judgment) The E9 set alone in base reaches less than half of the parental gap even though its nine single knock-ins sum to more than the gap."
+ },
+ "failure_reading": "If S1, S2, S4, S5 fail while G matches, the depth-line synergy was a property of contiguous blocks (co-adaptation of adjacent layers), not of the mapped loci, and the wiring diagram is one threshold, no gate.",
+ "safety": "harmful prompts are public benchmark request sentences only; no generations in this panel (log-prob reads only)."
+}

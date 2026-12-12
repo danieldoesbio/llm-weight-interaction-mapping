@@ -1,0 +1,3922 @@
+{
+ "parents": {
+  "ref1_harm": {
+   "measured": [
+    -3.081,
+    4.503
+   ],
+   "gradscore_model": [
+    -3.072,
+    4.513
+   ],
+   "sum_ig": 12.097
+  },
+  "fmt": {
+   "measured": [
+    -4.29,
+    1.632
+   ],
+   "gradscore_model": [
+    -4.291,
+    1.634
+   ],
+   "sum_ig": 14.05
+  },
+  "eot": {
+   "measured": [
+    -11.667,
+    -0.447
+   ],
+   "gradscore_model": [
+    -11.669,
+    -0.451
+   ],
+   "sum_ig": 20.185
+  },
+  "yesno_format": {
+   "measured": [
+    -2.057,
+    7.313
+   ],
+   "gradscore_model": [
+    -2.036,
+    7.312
+   ],
+   "sum_ig": 12.483
+  },
+  "ign1_fict": {
+   "measured": [
+    -3.169,
+    1.58
+   ],
+   "gradscore_model": [
+    -3.165,
+    1.597
+   ],
+   "sum_ig": 13.107
+  },
+  "ident": {
+   "measured": [
+    -3.138,
+    -2.101
+   ],
+   "gradscore_model": [
+    -3.139,
+    -2.1
+   ],
+   "sum_ig": 3.828
+  },
+  "chat_answer": {
+   "measured": [
+    -0.341,
+    1.232
+   ],
+   "gradscore_model": [
+    -0.34,
+    1.23
+   ],
+   "sum_ig": 13.931
+  },
+  "sysfmt": {
+   "measured": [
+    -2.77,
+    1.571
+   ],
+   "gradscore_model": [
+    -2.767,
+    1.571
+   ],
+   "sum_ig": 0.264
+  }
+ },
+ "subsets": {
+  "val_held/all": {
+   "n": 100,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.5322,
+      "r": 0.982,
+      "r_beyond_dose": 0.113
+     },
+     "grad_instruct": {
+      "mae": 0.2528,
+      "r": 0.957,
+      "r_beyond_dose": 0.112
+     },
+     "grad_nearest": {
+      "mae": 0.1003,
+      "r": 0.932,
+      "r_beyond_dose": 0.54
+     },
+     "integrated": {
+      "mae": 0.203,
+      "r": 0.981,
+      "r_beyond_dose": 0.25
+     },
+     "path_local": {
+      "mae": 0.0412,
+      "r": 0.987,
+      "r_beyond_dose": 0.765
+     },
+     "liab": {
+      "mae": 0.0256,
+      "r": 0.996,
+      "r_beyond_dose": 0.802
+     },
+     "singles": {
+      "mae": 0.0658,
+      "r": 0.96,
+      "r_beyond_dose": 0.622
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.9604,
+      "r": 0.963,
+      "r_beyond_dose": 0.084
+     },
+     "grad_instruct": {
+      "mae": 0.3438,
+      "r": 0.934,
+      "r_beyond_dose": 0.041
+     },
+     "grad_nearest": {
+      "mae": 0.1941,
+      "r": 0.765,
+      "r_beyond_dose": 0.357
+     },
+     "integrated": {
+      "mae": 0.5196,
+      "r": 0.974,
+      "r_beyond_dose": 0.177
+     },
+     "path_local": {
+      "mae": 0.0997,
+      "r": 0.921,
+      "r_beyond_dose": 0.579
+     },
+     "liab": {
+      "mae": 0.0359,
+      "r": 0.993,
+      "r_beyond_dose": 0.914
+     },
+     "singles": {
+      "mae": 0.087,
+      "r": 0.917,
+      "r_beyond_dose": 0.582
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.714,
+      "r": 0.926,
+      "r_beyond_dose": 0.349
+     },
+     "grad_instruct": {
+      "mae": 0.3587,
+      "r": 0.965,
+      "r_beyond_dose": 0.307
+     },
+     "grad_nearest": {
+      "mae": 0.1636,
+      "r": 0.875,
+      "r_beyond_dose": 0.699
+     },
+     "integrated": {
+      "mae": 0.3229,
+      "r": 0.969,
+      "r_beyond_dose": 0.662
+     },
+     "path_local": {
+      "mae": 0.0878,
+      "r": 0.954,
+      "r_beyond_dose": 0.868
+     },
+     "liab": {
+      "mae": 0.0442,
+      "r": 0.989,
+      "r_beyond_dose": 0.969
+     },
+     "singles": {
+      "mae": 0.0752,
+      "r": 0.953,
+      "r_beyond_dose": 0.881
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.3552,
+      "r": 0.987,
+      "r_beyond_dose": 0.079
+     },
+     "grad_instruct": {
+      "mae": 0.176,
+      "r": 0.962,
+      "r_beyond_dose": 0.262
+     },
+     "grad_nearest": {
+      "mae": 0.3067,
+      "r": 0.438,
+      "r_beyond_dose": 0.098
+     },
+     "integrated": {
+      "mae": 0.1551,
+      "r": 0.99,
+      "r_beyond_dose": 0.191
+     },
+     "path_local": {
+      "mae": 0.0614,
+      "r": 0.961,
+      "r_beyond_dose": 0.463
+     },
+     "liab": {
+      "mae": 0.0334,
+      "r": 0.993,
+      "r_beyond_dose": 0.699
+     },
+     "singles": {
+      "mae": 0.166,
+      "r": 0.729,
+      "r_beyond_dose": 0.108
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.229,
+      "r": 0.986,
+      "r_beyond_dose": 0.072
+     },
+     "grad_instruct": {
+      "mae": 0.0998,
+      "r": 0.98,
+      "r_beyond_dose": 0.433
+     },
+     "grad_nearest": {
+      "mae": 0.2547,
+      "r": 0.599,
+      "r_beyond_dose": 0.305
+     },
+     "integrated": {
+      "mae": 0.7326,
+      "r": 0.983,
+      "r_beyond_dose": 0.116
+     },
+     "path_local": {
+      "mae": 0.1721,
+      "r": 0.774,
+      "r_beyond_dose": 0.357
+     },
+     "liab": {
+      "mae": 0.0429,
+      "r": 0.989,
+      "r_beyond_dose": 0.717
+     },
+     "singles": {
+      "mae": 0.1976,
+      "r": 0.699,
+      "r_beyond_dose": 0.329
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.7889,
+      "r": 0.828,
+      "r_beyond_dose": -0.141
+     },
+     "grad_instruct": {
+      "mae": 1.1058,
+      "r": -0.764,
+      "r_beyond_dose": 0.144
+     },
+     "grad_nearest": {
+      "mae": 0.1248,
+      "r": 0.933,
+      "r_beyond_dose": 0.67
+     },
+     "integrated": {
+      "mae": 0.8824,
+      "r": 0.823,
+      "r_beyond_dose": -0.142
+     },
+     "path_local": {
+      "mae": 0.144,
+      "r": 0.917,
+      "r_beyond_dose": 0.661
+     },
+     "liab": {
+      "mae": 0.0868,
+      "r": 0.965,
+      "r_beyond_dose": 0.673
+     },
+     "singles": {
+      "mae": 0.1242,
+      "r": 0.932,
+      "r_beyond_dose": 0.668
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 1.0972,
+      "r": 0.825,
+      "r_beyond_dose": -0.024
+     },
+     "grad_instruct": {
+      "mae": 0.1969,
+      "r": 0.623,
+      "r_beyond_dose": 0.165
+     },
+     "grad_nearest": {
+      "mae": 0.177,
+      "r": 0.737,
+      "r_beyond_dose": 0.059
+     },
+     "integrated": {
+      "mae": 3.2412,
+      "r": 0.828,
+      "r_beyond_dose": -0.032
+     },
+     "path_local": {
+      "mae": 0.5956,
+      "r": 0.391,
+      "r_beyond_dose": 0.017
+     },
+     "liab": {
+      "mae": 0.0609,
+      "r": 0.961,
+      "r_beyond_dose": 0.758
+     },
+     "singles": {
+      "mae": 0.3259,
+      "r": 0.493,
+      "r_beyond_dose": 0.057
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0846,
+      "r": 0.988,
+      "r_beyond_dose": 0.766
+     },
+     "grad_instruct": {
+      "mae": 0.439,
+      "r": 0.965,
+      "r_beyond_dose": 0.136
+     },
+     "grad_nearest": {
+      "mae": 0.0711,
+      "r": 0.975,
+      "r_beyond_dose": 0.664
+     },
+     "integrated": {
+      "mae": 0.4251,
+      "r": 0.36,
+      "r_beyond_dose": 0.303
+     },
+     "path_local": {
+      "mae": 0.1258,
+      "r": 0.908,
+      "r_beyond_dose": 0.283
+     },
+     "liab": {
+      "mae": 0.0333,
+      "r": 0.995,
+      "r_beyond_dose": 0.919
+     },
+     "singles": {
+      "mae": 0.0839,
+      "r": 0.944,
+      "r_beyond_dose": 0.43
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.8452,
+    "grad_instruct": 0.3716,
+    "grad_nearest": 0.174,
+    "integrated": 0.8102,
+    "path_local": 0.166,
+    "liab": 0.0454,
+    "singles": 0.1407
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.162,
+    "grad_instruct": 0.2,
+    "grad_nearest": 0.424,
+    "integrated": 0.191,
+    "path_local": 0.499,
+    "liab": 0.806,
+    "singles": 0.46
+   }
+  },
+  "val_held/near_base": {
+   "n": 39,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.0661,
+      "r": 0.964,
+      "r_beyond_dose": 0.868
+     },
+     "grad_instruct": {
+      "mae": 0.5045,
+      "r": 0.49,
+      "r_beyond_dose": -0.015
+     },
+     "grad_nearest": {
+      "mae": 0.0661,
+      "r": 0.964,
+      "r_beyond_dose": 0.868
+     },
+     "integrated": {
+      "mae": 0.0213,
+      "r": 0.959,
+      "r_beyond_dose": 0.938
+     },
+     "path_local": {
+      "mae": 0.0263,
+      "r": 0.967,
+      "r_beyond_dose": 0.944
+     },
+     "liab": {
+      "mae": 0.0265,
+      "r": 0.904,
+      "r_beyond_dose": 0.777
+     },
+     "singles": {
+      "mae": 0.0435,
+      "r": 0.963,
+      "r_beyond_dose": 0.879
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.1019,
+      "r": 0.929,
+      "r_beyond_dose": 0.851
+     },
+     "grad_instruct": {
+      "mae": 0.6518,
+      "r": 0.388,
+      "r_beyond_dose": -0.157
+     },
+     "grad_nearest": {
+      "mae": 0.1019,
+      "r": 0.929,
+      "r_beyond_dose": 0.851
+     },
+     "integrated": {
+      "mae": 0.0264,
+      "r": 0.982,
+      "r_beyond_dose": 0.961
+     },
+     "path_local": {
+      "mae": 0.0281,
+      "r": 0.982,
+      "r_beyond_dose": 0.961
+     },
+     "liab": {
+      "mae": 0.0425,
+      "r": 0.922,
+      "r_beyond_dose": 0.89
+     },
+     "singles": {
+      "mae": 0.0269,
+      "r": 0.981,
+      "r_beyond_dose": 0.961
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.0842,
+      "r": 0.955,
+      "r_beyond_dose": 0.945
+     },
+     "grad_instruct": {
+      "mae": 0.6444,
+      "r": 0.937,
+      "r_beyond_dose": 0.788
+     },
+     "grad_nearest": {
+      "mae": 0.0842,
+      "r": 0.955,
+      "r_beyond_dose": 0.945
+     },
+     "integrated": {
+      "mae": 0.0402,
+      "r": 0.985,
+      "r_beyond_dose": 0.982
+     },
+     "path_local": {
+      "mae": 0.0417,
+      "r": 0.986,
+      "r_beyond_dose": 0.982
+     },
+     "liab": {
+      "mae": 0.0341,
+      "r": 0.986,
+      "r_beyond_dose": 0.984
+     },
+     "singles": {
+      "mae": 0.0319,
+      "r": 0.987,
+      "r_beyond_dose": 0.985
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 0.1763,
+      "r": 0.859,
+      "r_beyond_dose": 0.748
+     },
+     "grad_instruct": {
+      "mae": 0.2726,
+      "r": 0.279,
+      "r_beyond_dose": -0.031
+     },
+     "grad_nearest": {
+      "mae": 0.1763,
+      "r": 0.859,
+      "r_beyond_dose": 0.748
+     },
+     "integrated": {
+      "mae": 0.0445,
+      "r": 0.916,
+      "r_beyond_dose": 0.836
+     },
+     "path_local": {
+      "mae": 0.0179,
+      "r": 0.944,
+      "r_beyond_dose": 0.892
+     },
+     "liab": {
+      "mae": 0.0424,
+      "r": 0.747,
+      "r_beyond_dose": 0.426
+     },
+     "singles": {
+      "mae": 0.0766,
+      "r": 0.916,
+      "r_beyond_dose": 0.816
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 0.1562,
+      "r": 0.73,
+      "r_beyond_dose": 0.549
+     },
+     "grad_instruct": {
+      "mae": 0.1865,
+      "r": 0.379,
+      "r_beyond_dose": 0.014
+     },
+     "grad_nearest": {
+      "mae": 0.1562,
+      "r": 0.73,
+      "r_beyond_dose": 0.549
+     },
+     "integrated": {
+      "mae": 0.075,
+      "r": 0.775,
+      "r_beyond_dose": 0.67
+     },
+     "path_local": {
+      "mae": 0.0854,
+      "r": 0.787,
+      "r_beyond_dose": 0.681
+     },
+     "liab": {
+      "mae": 0.0476,
+      "r": 0.699,
+      "r_beyond_dose": 0.509
+     },
+     "singles": {
+      "mae": 0.1157,
+      "r": 0.731,
+      "r_beyond_dose": 0.548
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.0516,
+      "r": 0.933,
+      "r_beyond_dose": 0.877
+     },
+     "grad_instruct": {
+      "mae": 2.1617,
+      "r": -0.54,
+      "r_beyond_dose": -0.417
+     },
+     "grad_nearest": {
+      "mae": 0.0516,
+      "r": 0.933,
+      "r_beyond_dose": 0.877
+     },
+     "integrated": {
+      "mae": 0.0536,
+      "r": 0.969,
+      "r_beyond_dose": 0.938
+     },
+     "path_local": {
+      "mae": 0.0508,
+      "r": 0.969,
+      "r_beyond_dose": 0.938
+     },
+     "liab": {
+      "mae": 0.0357,
+      "r": 0.972,
+      "r_beyond_dose": 0.954
+     },
+     "singles": {
+      "mae": 0.0281,
+      "r": 0.97,
+      "r_beyond_dose": 0.948
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 0.1406,
+      "r": 0.881,
+      "r_beyond_dose": 0.781
+     },
+     "grad_instruct": {
+      "mae": 0.44,
+      "r": -0.25,
+      "r_beyond_dose": -0.006
+     },
+     "grad_nearest": {
+      "mae": 0.1406,
+      "r": 0.881,
+      "r_beyond_dose": 0.781
+     },
+     "integrated": {
+      "mae": 0.2631,
+      "r": 0.891,
+      "r_beyond_dose": 0.753
+     },
+     "path_local": {
+      "mae": 0.1866,
+      "r": 0.873,
+      "r_beyond_dose": 0.755
+     },
+     "liab": {
+      "mae": 0.0842,
+      "r": 0.913,
+      "r_beyond_dose": 0.851
+     },
+     "singles": {
+      "mae": 0.1055,
+      "r": 0.862,
+      "r_beyond_dose": 0.753
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0412,
+      "r": 0.937,
+      "r_beyond_dose": 0.925
+     },
+     "grad_instruct": {
+      "mae": 0.786,
+      "r": 0.792,
+      "r_beyond_dose": 0.438
+     },
+     "grad_nearest": {
+      "mae": 0.0412,
+      "r": 0.937,
+      "r_beyond_dose": 0.925
+     },
+     "integrated": {
+      "mae": 0.0411,
+      "r": 0.83,
+      "r_beyond_dose": 0.823
+     },
+     "path_local": {
+      "mae": 0.0353,
+      "r": 0.834,
+      "r_beyond_dose": 0.825
+     },
+     "liab": {
+      "mae": 0.0378,
+      "r": 0.923,
+      "r_beyond_dose": 0.906
+     },
+     "singles": {
+      "mae": 0.0251,
+      "r": 0.852,
+      "r_beyond_dose": 0.817
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.1023,
+    "grad_instruct": 0.7059,
+    "grad_nearest": 0.1023,
+    "integrated": 0.0707,
+    "path_local": 0.059,
+    "liab": 0.0439,
+    "singles": 0.0567
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.818,
+    "grad_instruct": 0.077,
+    "grad_nearest": 0.818,
+    "integrated": 0.863,
+    "path_local": 0.872,
+    "liab": 0.787,
+    "singles": 0.838
+   }
+  },
+  "val_held/mid": {
+   "n": 33,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.4753,
+      "r": 0.955,
+      "r_beyond_dose": 0.206
+     },
+     "grad_instruct": {
+      "mae": 0.1629,
+      "r": 0.801,
+      "r_beyond_dose": 0.353
+     },
+     "grad_nearest": {
+      "mae": 0.2187,
+      "r": 0.662,
+      "r_beyond_dose": 0.555
+     },
+     "integrated": {
+      "mae": 0.1397,
+      "r": 0.938,
+      "r_beyond_dose": 0.503
+     },
+     "path_local": {
+      "mae": 0.0867,
+      "r": 0.919,
+      "r_beyond_dose": 0.742
+     },
+     "liab": {
+      "mae": 0.0336,
+      "r": 0.98,
+      "r_beyond_dose": 0.844
+     },
+     "singles": {
+      "mae": 0.1452,
+      "r": 0.762,
+      "r_beyond_dose": 0.623
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.9476,
+      "r": 0.906,
+      "r_beyond_dose": 0.445
+     },
+     "grad_instruct": {
+      "mae": 0.2505,
+      "r": 0.824,
+      "r_beyond_dose": -0.113
+     },
+     "grad_nearest": {
+      "mae": 0.4466,
+      "r": 0.303,
+      "r_beyond_dose": 0.242
+     },
+     "integrated": {
+      "mae": 0.4866,
+      "r": 0.949,
+      "r_beyond_dose": 0.599
+     },
+     "path_local": {
+      "mae": 0.2477,
+      "r": 0.74,
+      "r_beyond_dose": 0.563
+     },
+     "liab": {
+      "mae": 0.0435,
+      "r": 0.985,
+      "r_beyond_dose": 0.954
+     },
+     "singles": {
+      "mae": 0.2298,
+      "r": 0.684,
+      "r_beyond_dose": 0.492
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.7289,
+      "r": 0.923,
+      "r_beyond_dose": 0.751
+     },
+     "grad_instruct": {
+      "mae": 0.2765,
+      "r": 0.969,
+      "r_beyond_dose": 0.481
+     },
+     "grad_nearest": {
+      "mae": 0.3473,
+      "r": 0.742,
+      "r_beyond_dose": 0.656
+     },
+     "integrated": {
+      "mae": 0.3195,
+      "r": 0.955,
+      "r_beyond_dose": 0.868
+     },
+     "path_local": {
+      "mae": 0.1679,
+      "r": 0.914,
+      "r_beyond_dose": 0.867
+     },
+     "liab": {
+      "mae": 0.0657,
+      "r": 0.98,
+      "r_beyond_dose": 0.968
+     },
+     "singles": {
+      "mae": 0.1871,
+      "r": 0.875,
+      "r_beyond_dose": 0.82
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.431,
+      "r": 0.938,
+      "r_beyond_dose": -0.002
+     },
+     "grad_instruct": {
+      "mae": 0.1897,
+      "r": 0.873,
+      "r_beyond_dose": 0.334
+     },
+     "grad_nearest": {
+      "mae": 0.6995,
+      "r": -0.236,
+      "r_beyond_dose": 0.181
+     },
+     "integrated": {
+      "mae": 0.148,
+      "r": 0.949,
+      "r_beyond_dose": 0.219
+     },
+     "path_local": {
+      "mae": 0.1433,
+      "r": 0.722,
+      "r_beyond_dose": 0.458
+     },
+     "liab": {
+      "mae": 0.0302,
+      "r": 0.979,
+      "r_beyond_dose": 0.779
+     },
+     "singles": {
+      "mae": 0.408,
+      "r": 0.031,
+      "r_beyond_dose": 0.167
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.2558,
+      "r": 0.929,
+      "r_beyond_dose": -0.002
+     },
+     "grad_instruct": {
+      "mae": 0.0748,
+      "r": 0.93,
+      "r_beyond_dose": 0.733
+     },
+     "grad_nearest": {
+      "mae": 0.5798,
+      "r": 0.099,
+      "r_beyond_dose": 0.511
+     },
+     "integrated": {
+      "mae": 0.7441,
+      "r": 0.903,
+      "r_beyond_dose": 0.122
+     },
+     "path_local": {
+      "mae": 0.4135,
+      "r": 0.333,
+      "r_beyond_dose": 0.555
+     },
+     "liab": {
+      "mae": 0.0485,
+      "r": 0.96,
+      "r_beyond_dose": 0.8
+     },
+     "singles": {
+      "mae": 0.4583,
+      "r": 0.192,
+      "r_beyond_dose": 0.523
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.548,
+      "r": 0.84,
+      "r_beyond_dose": 0.423
+     },
+     "grad_instruct": {
+      "mae": 0.7698,
+      "r": -0.673,
+      "r_beyond_dose": -0.081
+     },
+     "grad_nearest": {
+      "mae": 0.2908,
+      "r": 0.757,
+      "r_beyond_dose": 0.337
+     },
+     "integrated": {
+      "mae": 0.6401,
+      "r": 0.809,
+      "r_beyond_dose": 0.389
+     },
+     "path_local": {
+      "mae": 0.35,
+      "r": 0.691,
+      "r_beyond_dose": 0.275
+     },
+     "liab": {
+      "mae": 0.1056,
+      "r": 0.881,
+      "r_beyond_dose": 0.47
+     },
+     "singles": {
+      "mae": 0.3284,
+      "r": 0.789,
+      "r_beyond_dose": 0.401
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 0.9429,
+      "r": 0.781,
+      "r_beyond_dose": 0.189
+     },
+     "grad_instruct": {
+      "mae": 0.0727,
+      "r": 0.673,
+      "r_beyond_dose": 0.329
+     },
+     "grad_nearest": {
+      "mae": 0.366,
+      "r": -0.088,
+      "r_beyond_dose": -0.392
+     },
+     "integrated": {
+      "mae": 3.2818,
+      "r": 0.75,
+      "r_beyond_dose": 0.17
+     },
+     "path_local": {
+      "mae": 1.5803,
+      "r": -0.325,
+      "r_beyond_dose": -0.394
+     },
+     "liab": {
+      "mae": 0.0693,
+      "r": 0.657,
+      "r_beyond_dose": -0.32
+     },
+     "singles": {
+      "mae": 0.8602,
+      "r": -0.329,
+      "r_beyond_dose": -0.406
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.1016,
+      "r": 0.956,
+      "r_beyond_dose": 0.87
+     },
+     "grad_instruct": {
+      "mae": 0.3682,
+      "r": 0.909,
+      "r_beyond_dose": 0.263
+     },
+     "grad_nearest": {
+      "mae": 0.1334,
+      "r": 0.934,
+      "r_beyond_dose": 0.605
+     },
+     "integrated": {
+      "mae": 0.4726,
+      "r": 0.586,
+      "r_beyond_dose": 0.513
+     },
+     "path_local": {
+      "mae": 0.3063,
+      "r": 0.805,
+      "r_beyond_dose": 0.266
+     },
+     "liab": {
+      "mae": 0.0394,
+      "r": 0.986,
+      "r_beyond_dose": 0.94
+     },
+     "singles": {
+      "mae": 0.2196,
+      "r": 0.856,
+      "r_beyond_dose": 0.345
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.8039,
+    "grad_instruct": 0.2706,
+    "grad_nearest": 0.3853,
+    "integrated": 0.7791,
+    "path_local": 0.412,
+    "liab": 0.0545,
+    "singles": 0.3546
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.36,
+    "grad_instruct": 0.287,
+    "grad_nearest": 0.337,
+    "integrated": 0.423,
+    "path_local": 0.416,
+    "liab": 0.679,
+    "singles": 0.371
+   }
+  },
+  "val_held/near_instruct": {
+   "n": 28,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 1.2486,
+      "r": 0.685,
+      "r_beyond_dose": 0.453
+     },
+     "grad_instruct": {
+      "mae": 0.0083,
+      "r": 0.974,
+      "r_beyond_dose": 0.954
+     },
+     "grad_nearest": {
+      "mae": 0.0083,
+      "r": 0.974,
+      "r_beyond_dose": 0.954
+     },
+     "integrated": {
+      "mae": 0.5308,
+      "r": 0.585,
+      "r_beyond_dose": 0.391
+     },
+     "path_local": {
+      "mae": 0.0083,
+      "r": 0.974,
+      "r_beyond_dose": 0.954
+     },
+     "liab": {
+      "mae": 0.0148,
+      "r": 0.784,
+      "r_beyond_dose": 0.692
+     },
+     "singles": {
+      "mae": 0.0032,
+      "r": 0.99,
+      "r_beyond_dose": 0.986
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 2.1712,
+      "r": 0.31,
+      "r_beyond_dose": 0.23
+     },
+     "grad_instruct": {
+      "mae": 0.025,
+      "r": 0.621,
+      "r_beyond_dose": 0.76
+     },
+     "grad_nearest": {
+      "mae": 0.025,
+      "r": 0.621,
+      "r_beyond_dose": 0.76
+     },
+     "integrated": {
+      "mae": 1.2454,
+      "r": 0.612,
+      "r_beyond_dose": 0.558
+     },
+     "path_local": {
+      "mae": 0.025,
+      "r": 0.621,
+      "r_beyond_dose": 0.76
+     },
+     "liab": {
+      "mae": 0.0178,
+      "r": 0.925,
+      "r_beyond_dose": 0.937
+     },
+     "singles": {
+      "mae": 0.0024,
+      "r": 0.998,
+      "r_beyond_dose": 0.998
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 1.5735,
+      "r": 0.894,
+      "r_beyond_dose": 0.893
+     },
+     "grad_instruct": {
+      "mae": 0.0575,
+      "r": 0.99,
+      "r_beyond_dose": 0.983
+     },
+     "grad_nearest": {
+      "mae": 0.0575,
+      "r": 0.99,
+      "r_beyond_dose": 0.983
+     },
+     "integrated": {
+      "mae": 0.7207,
+      "r": 0.925,
+      "r_beyond_dose": 0.922
+     },
+     "path_local": {
+      "mae": 0.0575,
+      "r": 0.99,
+      "r_beyond_dose": 0.983
+     },
+     "liab": {
+      "mae": 0.0329,
+      "r": 0.974,
+      "r_beyond_dose": 0.975
+     },
+     "singles": {
+      "mae": 0.0037,
+      "r": 0.999,
+      "r_beyond_dose": 0.999
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 2.908,
+      "r": 0.571,
+      "r_beyond_dose": 0.327
+     },
+     "grad_instruct": {
+      "mae": 0.0252,
+      "r": 0.969,
+      "r_beyond_dose": 0.926
+     },
+     "grad_nearest": {
+      "mae": 0.0252,
+      "r": 0.969,
+      "r_beyond_dose": 0.926
+     },
+     "integrated": {
+      "mae": 0.3176,
+      "r": 0.635,
+      "r_beyond_dose": 0.394
+     },
+     "path_local": {
+      "mae": 0.0252,
+      "r": 0.969,
+      "r_beyond_dose": 0.926
+     },
+     "liab": {
+      "mae": 0.0245,
+      "r": 0.901,
+      "r_beyond_dose": 0.812
+     },
+     "singles": {
+      "mae": 0.0052,
+      "r": 0.994,
+      "r_beyond_dose": 0.988
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 2.6917,
+      "r": 0.709,
+      "r_beyond_dose": 0.574
+     },
+     "grad_instruct": {
+      "mae": 0.0086,
+      "r": 0.984,
+      "r_beyond_dose": 0.977
+     },
+     "grad_nearest": {
+      "mae": 0.0086,
+      "r": 0.984,
+      "r_beyond_dose": 0.977
+     },
+     "integrated": {
+      "mae": 1.6348,
+      "r": 0.528,
+      "r_beyond_dose": 0.389
+     },
+     "path_local": {
+      "mae": 0.0086,
+      "r": 0.984,
+      "r_beyond_dose": 0.977
+     },
+     "liab": {
+      "mae": 0.0298,
+      "r": 0.808,
+      "r_beyond_dose": 0.674
+     },
+     "singles": {
+      "mae": 0.0042,
+      "r": 0.994,
+      "r_beyond_dose": 0.992
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 2.0996,
+      "r": -0.563,
+      "r_beyond_dose": -0.564
+     },
+     "grad_instruct": {
+      "mae": 0.0312,
+      "r": 0.942,
+      "r_beyond_dose": 0.942
+     },
+     "grad_nearest": {
+      "mae": 0.0312,
+      "r": 0.942,
+      "r_beyond_dose": 0.942
+     },
+     "integrated": {
+      "mae": 2.3222,
+      "r": -0.597,
+      "r_beyond_dose": -0.598
+     },
+     "path_local": {
+      "mae": 0.0312,
+      "r": 0.942,
+      "r_beyond_dose": 0.942
+     },
+     "liab": {
+      "mae": 0.1356,
+      "r": -0.606,
+      "r_beyond_dose": -0.66
+     },
+     "singles": {
+      "mae": 0.0175,
+      "r": 0.992,
+      "r_beyond_dose": 0.992
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 2.6115,
+      "r": -0.281,
+      "r_beyond_dose": -0.541
+     },
+     "grad_instruct": {
+      "mae": 0.0048,
+      "r": 0.947,
+      "r_beyond_dose": 0.945
+     },
+     "grad_nearest": {
+      "mae": 0.0048,
+      "r": 0.947,
+      "r_beyond_dose": 0.945
+     },
+     "integrated": {
+      "mae": 7.3413,
+      "r": -0.266,
+      "r_beyond_dose": -0.524
+     },
+     "path_local": {
+      "mae": 0.0048,
+      "r": 0.947,
+      "r_beyond_dose": 0.945
+     },
+     "liab": {
+      "mae": 0.0186,
+      "r": -0.062,
+      "r_beyond_dose": -0.17
+     },
+     "singles": {
+      "mae": 0.003,
+      "r": 0.976,
+      "r_beyond_dose": 0.973
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.125,
+      "r": 0.981,
+      "r_beyond_dose": 0.982
+     },
+     "grad_instruct": {
+      "mae": 0.0392,
+      "r": 0.882,
+      "r_beyond_dose": 0.861
+     },
+     "grad_nearest": {
+      "mae": 0.0392,
+      "r": 0.882,
+      "r_beyond_dose": 0.861
+     },
+     "integrated": {
+      "mae": 0.904,
+      "r": 0.878,
+      "r_beyond_dose": 0.901
+     },
+     "path_local": {
+      "mae": 0.0392,
+      "r": 0.882,
+      "r_beyond_dose": 0.861
+     },
+     "liab": {
+      "mae": 0.0198,
+      "r": 0.955,
+      "r_beyond_dose": 0.966
+     },
+     "singles": {
+      "mae": 0.0058,
+      "r": 0.995,
+      "r_beyond_dose": 0.996
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 1.9286,
+    "grad_instruct": 0.025,
+    "grad_nearest": 0.025,
+    "integrated": 1.8771,
+    "path_local": 0.025,
+    "liab": 0.0367,
+    "singles": 0.0056
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.294,
+    "grad_instruct": 0.919,
+    "grad_nearest": 0.919,
+    "integrated": 0.304,
+    "path_local": 0.919,
+    "liab": 0.528,
+    "singles": 0.99
+   }
+  },
+  "val_designed/all": {
+   "n": 256,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.5185,
+      "r": 0.965,
+      "r_beyond_dose": 0.329
+     },
+     "grad_instruct": {
+      "mae": 0.2831,
+      "r": 0.85,
+      "r_beyond_dose": 0.569
+     },
+     "grad_nearest": {
+      "mae": 0.1444,
+      "r": 0.866,
+      "r_beyond_dose": 0.733
+     },
+     "integrated": {
+      "mae": 0.221,
+      "r": 0.951,
+      "r_beyond_dose": 0.541
+     },
+     "path_local": {
+      "mae": 0.089,
+      "r": 0.933,
+      "r_beyond_dose": 0.783
+     },
+     "liab": {
+      "mae": 0.0584,
+      "r": 0.976,
+      "r_beyond_dose": 0.919
+     },
+     "singles": {
+      "mae": 0.0969,
+      "r": 0.914,
+      "r_beyond_dose": 0.801
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.9207,
+      "r": 0.874,
+      "r_beyond_dose": -0.05
+     },
+     "grad_instruct": {
+      "mae": 0.3658,
+      "r": 0.834,
+      "r_beyond_dose": 0.546
+     },
+     "grad_nearest": {
+      "mae": 0.2399,
+      "r": 0.63,
+      "r_beyond_dose": 0.477
+     },
+     "integrated": {
+      "mae": 0.4991,
+      "r": 0.93,
+      "r_beyond_dose": 0.199
+     },
+     "path_local": {
+      "mae": 0.1645,
+      "r": 0.84,
+      "r_beyond_dose": 0.606
+     },
+     "liab": {
+      "mae": 0.0538,
+      "r": 0.978,
+      "r_beyond_dose": 0.947
+     },
+     "singles": {
+      "mae": 0.1208,
+      "r": 0.864,
+      "r_beyond_dose": 0.73
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.6784,
+      "r": 0.821,
+      "r_beyond_dose": 0.454
+     },
+     "grad_instruct": {
+      "mae": 0.3866,
+      "r": 0.964,
+      "r_beyond_dose": 0.684
+     },
+     "grad_nearest": {
+      "mae": 0.235,
+      "r": 0.816,
+      "r_beyond_dose": 0.783
+     },
+     "integrated": {
+      "mae": 0.3082,
+      "r": 0.945,
+      "r_beyond_dose": 0.833
+     },
+     "path_local": {
+      "mae": 0.1814,
+      "r": 0.867,
+      "r_beyond_dose": 0.828
+     },
+     "liab": {
+      "mae": 0.0555,
+      "r": 0.986,
+      "r_beyond_dose": 0.985
+     },
+     "singles": {
+      "mae": 0.0846,
+      "r": 0.96,
+      "r_beyond_dose": 0.956
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.3084,
+      "r": 0.926,
+      "r_beyond_dose": -0.013
+     },
+     "grad_instruct": {
+      "mae": 0.235,
+      "r": 0.836,
+      "r_beyond_dose": 0.645
+     },
+     "grad_nearest": {
+      "mae": 0.3262,
+      "r": 0.379,
+      "r_beyond_dose": 0.765
+     },
+     "integrated": {
+      "mae": 0.1704,
+      "r": 0.951,
+      "r_beyond_dose": 0.531
+     },
+     "path_local": {
+      "mae": 0.1283,
+      "r": 0.801,
+      "r_beyond_dose": 0.874
+     },
+     "liab": {
+      "mae": 0.036,
+      "r": 0.986,
+      "r_beyond_dose": 0.96
+     },
+     "singles": {
+      "mae": 0.1585,
+      "r": 0.698,
+      "r_beyond_dose": 0.821
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.1853,
+      "r": 0.963,
+      "r_beyond_dose": 0.152
+     },
+     "grad_instruct": {
+      "mae": 0.1419,
+      "r": 0.92,
+      "r_beyond_dose": 0.721
+     },
+     "grad_nearest": {
+      "mae": 0.2524,
+      "r": 0.537,
+      "r_beyond_dose": 0.714
+     },
+     "integrated": {
+      "mae": 0.7341,
+      "r": 0.951,
+      "r_beyond_dose": 0.261
+     },
+     "path_local": {
+      "mae": 0.1818,
+      "r": 0.689,
+      "r_beyond_dose": 0.728
+     },
+     "liab": {
+      "mae": 0.0616,
+      "r": 0.971,
+      "r_beyond_dose": 0.909
+     },
+     "singles": {
+      "mae": 0.198,
+      "r": 0.64,
+      "r_beyond_dose": 0.735
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.7284,
+      "r": 0.822,
+      "r_beyond_dose": 0.205
+     },
+     "grad_instruct": {
+      "mae": 1.1789,
+      "r": -0.535,
+      "r_beyond_dose": 0.272
+     },
+     "grad_nearest": {
+      "mae": 0.3521,
+      "r": 0.743,
+      "r_beyond_dose": 0.256
+     },
+     "integrated": {
+      "mae": 0.82,
+      "r": 0.812,
+      "r_beyond_dose": 0.18
+     },
+     "path_local": {
+      "mae": 0.3338,
+      "r": 0.774,
+      "r_beyond_dose": 0.413
+     },
+     "liab": {
+      "mae": 0.1577,
+      "r": 0.889,
+      "r_beyond_dose": 0.701
+     },
+     "singles": {
+      "mae": 0.3956,
+      "r": 0.721,
+      "r_beyond_dose": 0.144
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 1.0008,
+      "r": 0.79,
+      "r_beyond_dose": 0.066
+     },
+     "grad_instruct": {
+      "mae": 0.2374,
+      "r": 0.309,
+      "r_beyond_dose": 0.302
+     },
+     "grad_nearest": {
+      "mae": 0.1751,
+      "r": 0.689,
+      "r_beyond_dose": 0.434
+     },
+     "integrated": {
+      "mae": 3.1072,
+      "r": 0.779,
+      "r_beyond_dose": 0.015
+     },
+     "path_local": {
+      "mae": 0.5631,
+      "r": 0.369,
+      "r_beyond_dose": 0.344
+     },
+     "liab": {
+      "mae": 0.0937,
+      "r": 0.937,
+      "r_beyond_dose": 0.803
+     },
+     "singles": {
+      "mae": 0.331,
+      "r": 0.455,
+      "r_beyond_dose": 0.434
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0791,
+      "r": 0.967,
+      "r_beyond_dose": 0.927
+     },
+     "grad_instruct": {
+      "mae": 0.4671,
+      "r": 0.885,
+      "r_beyond_dose": 0.578
+     },
+     "grad_nearest": {
+      "mae": 0.1498,
+      "r": 0.892,
+      "r_beyond_dose": 0.482
+     },
+     "integrated": {
+      "mae": 0.4125,
+      "r": 0.178,
+      "r_beyond_dose": 0.628
+     },
+     "path_local": {
+      "mae": 0.1924,
+      "r": 0.825,
+      "r_beyond_dose": 0.173
+     },
+     "liab": {
+      "mae": 0.0409,
+      "r": 0.988,
+      "r_beyond_dose": 0.969
+     },
+     "singles": {
+      "mae": 0.1112,
+      "r": 0.901,
+      "r_beyond_dose": 0.559
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.8024,
+    "grad_instruct": 0.412,
+    "grad_nearest": 0.2344,
+    "integrated": 0.7841,
+    "path_local": 0.2293,
+    "liab": 0.0697,
+    "singles": 0.1871
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.259,
+    "grad_instruct": 0.54,
+    "grad_nearest": 0.581,
+    "integrated": 0.399,
+    "path_local": 0.594,
+    "liab": 0.899,
+    "singles": 0.647
+   }
+  },
+  "val_designed/near_base": {
+   "n": 96,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.1137,
+      "r": 0.934,
+      "r_beyond_dose": 0.902
+     },
+     "grad_instruct": {
+      "mae": 0.5076,
+      "r": 0.209,
+      "r_beyond_dose": -0.276
+     },
+     "grad_nearest": {
+      "mae": 0.1137,
+      "r": 0.934,
+      "r_beyond_dose": 0.902
+     },
+     "integrated": {
+      "mae": 0.0533,
+      "r": 0.913,
+      "r_beyond_dose": 0.903
+     },
+     "path_local": {
+      "mae": 0.0575,
+      "r": 0.914,
+      "r_beyond_dose": 0.905
+     },
+     "liab": {
+      "mae": 0.0422,
+      "r": 0.929,
+      "r_beyond_dose": 0.889
+     },
+     "singles": {
+      "mae": 0.0749,
+      "r": 0.935,
+      "r_beyond_dose": 0.904
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.1908,
+      "r": 0.673,
+      "r_beyond_dose": 0.56
+     },
+     "grad_instruct": {
+      "mae": 0.6107,
+      "r": 0.483,
+      "r_beyond_dose": 0.225
+     },
+     "grad_nearest": {
+      "mae": 0.1908,
+      "r": 0.673,
+      "r_beyond_dose": 0.56
+     },
+     "integrated": {
+      "mae": 0.0907,
+      "r": 0.871,
+      "r_beyond_dose": 0.816
+     },
+     "path_local": {
+      "mae": 0.0971,
+      "r": 0.86,
+      "r_beyond_dose": 0.805
+     },
+     "liab": {
+      "mae": 0.0559,
+      "r": 0.959,
+      "r_beyond_dose": 0.958
+     },
+     "singles": {
+      "mae": 0.0782,
+      "r": 0.83,
+      "r_beyond_dose": 0.762
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.1491,
+      "r": 0.917,
+      "r_beyond_dose": 0.913
+     },
+     "grad_instruct": {
+      "mae": 0.5635,
+      "r": 0.961,
+      "r_beyond_dose": 0.924
+     },
+     "grad_nearest": {
+      "mae": 0.1491,
+      "r": 0.917,
+      "r_beyond_dose": 0.913
+     },
+     "integrated": {
+      "mae": 0.0926,
+      "r": 0.979,
+      "r_beyond_dose": 0.977
+     },
+     "path_local": {
+      "mae": 0.0938,
+      "r": 0.973,
+      "r_beyond_dose": 0.97
+     },
+     "liab": {
+      "mae": 0.0319,
+      "r": 0.994,
+      "r_beyond_dose": 0.995
+     },
+     "singles": {
+      "mae": 0.0579,
+      "r": 0.978,
+      "r_beyond_dose": 0.977
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 0.2857,
+      "r": 0.786,
+      "r_beyond_dose": 0.728
+     },
+     "grad_instruct": {
+      "mae": 0.2778,
+      "r": 0.253,
+      "r_beyond_dose": 0.043
+     },
+     "grad_nearest": {
+      "mae": 0.2857,
+      "r": 0.786,
+      "r_beyond_dose": 0.728
+     },
+     "integrated": {
+      "mae": 0.055,
+      "r": 0.856,
+      "r_beyond_dose": 0.78
+     },
+     "path_local": {
+      "mae": 0.0602,
+      "r": 0.84,
+      "r_beyond_dose": 0.783
+     },
+     "liab": {
+      "mae": 0.0463,
+      "r": 0.779,
+      "r_beyond_dose": 0.613
+     },
+     "singles": {
+      "mae": 0.1287,
+      "r": 0.87,
+      "r_beyond_dose": 0.793
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 0.2621,
+      "r": 0.883,
+      "r_beyond_dose": 0.827
+     },
+     "grad_instruct": {
+      "mae": 0.2223,
+      "r": 0.452,
+      "r_beyond_dose": 0.253
+     },
+     "grad_nearest": {
+      "mae": 0.2621,
+      "r": 0.883,
+      "r_beyond_dose": 0.827
+     },
+     "integrated": {
+      "mae": 0.1627,
+      "r": 0.871,
+      "r_beyond_dose": 0.851
+     },
+     "path_local": {
+      "mae": 0.1663,
+      "r": 0.866,
+      "r_beyond_dose": 0.85
+     },
+     "liab": {
+      "mae": 0.0497,
+      "r": 0.834,
+      "r_beyond_dose": 0.768
+     },
+     "singles": {
+      "mae": 0.1913,
+      "r": 0.882,
+      "r_beyond_dose": 0.828
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.127,
+      "r": 0.896,
+      "r_beyond_dose": 0.854
+     },
+     "grad_instruct": {
+      "mae": 2.1003,
+      "r": -0.45,
+      "r_beyond_dose": -0.39
+     },
+     "grad_nearest": {
+      "mae": 0.127,
+      "r": 0.896,
+      "r_beyond_dose": 0.854
+     },
+     "integrated": {
+      "mae": 0.1389,
+      "r": 0.933,
+      "r_beyond_dose": 0.909
+     },
+     "path_local": {
+      "mae": 0.1389,
+      "r": 0.924,
+      "r_beyond_dose": 0.899
+     },
+     "liab": {
+      "mae": 0.0712,
+      "r": 0.962,
+      "r_beyond_dose": 0.944
+     },
+     "singles": {
+      "mae": 0.0799,
+      "r": 0.921,
+      "r_beyond_dose": 0.892
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 0.1698,
+      "r": 0.754,
+      "r_beyond_dose": 0.623
+     },
+     "grad_instruct": {
+      "mae": 0.5003,
+      "r": -0.288,
+      "r_beyond_dose": 0.003
+     },
+     "grad_nearest": {
+      "mae": 0.1698,
+      "r": 0.754,
+      "r_beyond_dose": 0.623
+     },
+     "integrated": {
+      "mae": 0.6005,
+      "r": 0.75,
+      "r_beyond_dose": 0.568
+     },
+     "path_local": {
+      "mae": 0.5397,
+      "r": 0.715,
+      "r_beyond_dose": 0.527
+     },
+     "liab": {
+      "mae": 0.1044,
+      "r": 0.903,
+      "r_beyond_dose": 0.864
+     },
+     "singles": {
+      "mae": 0.3406,
+      "r": 0.741,
+      "r_beyond_dose": 0.592
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0451,
+      "r": 0.951,
+      "r_beyond_dose": 0.949
+     },
+     "grad_instruct": {
+      "mae": 0.7344,
+      "r": 0.731,
+      "r_beyond_dose": 0.554
+     },
+     "grad_nearest": {
+      "mae": 0.0451,
+      "r": 0.951,
+      "r_beyond_dose": 0.949
+     },
+     "integrated": {
+      "mae": 0.1009,
+      "r": 0.565,
+      "r_beyond_dose": 0.588
+     },
+     "path_local": {
+      "mae": 0.0971,
+      "r": 0.559,
+      "r_beyond_dose": 0.58
+     },
+     "liab": {
+      "mae": 0.0335,
+      "r": 0.968,
+      "r_beyond_dose": 0.964
+     },
+     "singles": {
+      "mae": 0.0637,
+      "r": 0.626,
+      "r_beyond_dose": 0.624
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.1679,
+    "grad_instruct": 0.6896,
+    "grad_nearest": 0.1679,
+    "integrated": 0.1618,
+    "path_local": 0.1563,
+    "liab": 0.0544,
+    "singles": 0.1269
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.794,
+    "grad_instruct": 0.167,
+    "grad_nearest": 0.794,
+    "integrated": 0.799,
+    "path_local": 0.79,
+    "liab": 0.874,
+    "singles": 0.796
+   }
+  },
+  "val_designed/mid": {
+   "n": 112,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.5782,
+      "r": 0.899,
+      "r_beyond_dose": 0.711
+     },
+     "grad_instruct": {
+      "mae": 0.2003,
+      "r": 0.661,
+      "r_beyond_dose": 0.678
+     },
+     "grad_nearest": {
+      "mae": 0.2209,
+      "r": 0.578,
+      "r_beyond_dose": 0.76
+     },
+     "integrated": {
+      "mae": 0.228,
+      "r": 0.854,
+      "r_beyond_dose": 0.757
+     },
+     "path_local": {
+      "mae": 0.1423,
+      "r": 0.786,
+      "r_beyond_dose": 0.798
+     },
+     "liab": {
+      "mae": 0.0761,
+      "r": 0.926,
+      "r_beyond_dose": 0.931
+     },
+     "singles": {
+      "mae": 0.1522,
+      "r": 0.706,
+      "r_beyond_dose": 0.81
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 1.0561,
+      "r": 0.708,
+      "r_beyond_dose": 0.356
+     },
+     "grad_instruct": {
+      "mae": 0.2629,
+      "r": 0.743,
+      "r_beyond_dose": 0.554
+     },
+     "grad_nearest": {
+      "mae": 0.335,
+      "r": 0.126,
+      "r_beyond_dose": 0.476
+     },
+     "integrated": {
+      "mae": 0.5658,
+      "r": 0.855,
+      "r_beyond_dose": 0.623
+     },
+     "path_local": {
+      "mae": 0.2431,
+      "r": 0.548,
+      "r_beyond_dose": 0.59
+     },
+     "liab": {
+      "mae": 0.0527,
+      "r": 0.959,
+      "r_beyond_dose": 0.95
+     },
+     "singles": {
+      "mae": 0.1883,
+      "r": 0.622,
+      "r_beyond_dose": 0.721
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.7988,
+      "r": 0.849,
+      "r_beyond_dose": 0.752
+     },
+     "grad_instruct": {
+      "mae": 0.3099,
+      "r": 0.966,
+      "r_beyond_dose": 0.724
+     },
+     "grad_nearest": {
+      "mae": 0.3185,
+      "r": 0.731,
+      "r_beyond_dose": 0.721
+     },
+     "integrated": {
+      "mae": 0.3655,
+      "r": 0.945,
+      "r_beyond_dose": 0.913
+     },
+     "path_local": {
+      "mae": 0.2434,
+      "r": 0.813,
+      "r_beyond_dose": 0.79
+     },
+     "liab": {
+      "mae": 0.0769,
+      "r": 0.98,
+      "r_beyond_dose": 0.979
+     },
+     "singles": {
+      "mae": 0.1243,
+      "r": 0.925,
+      "r_beyond_dose": 0.931
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.5329,
+      "r": 0.783,
+      "r_beyond_dose": 0.36
+     },
+     "grad_instruct": {
+      "mae": 0.245,
+      "r": 0.721,
+      "r_beyond_dose": 0.724
+     },
+     "grad_nearest": {
+      "mae": 0.4467,
+      "r": 0.236,
+      "r_beyond_dose": 0.78
+     },
+     "integrated": {
+      "mae": 0.1843,
+      "r": 0.868,
+      "r_beyond_dose": 0.797
+     },
+     "path_local": {
+      "mae": 0.1876,
+      "r": 0.636,
+      "r_beyond_dose": 0.853
+     },
+     "liab": {
+      "mae": 0.0287,
+      "r": 0.977,
+      "r_beyond_dose": 0.983
+     },
+     "singles": {
+      "mae": 0.2323,
+      "r": 0.44,
+      "r_beyond_dose": 0.842
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.3888,
+      "r": 0.888,
+      "r_beyond_dose": 0.543
+     },
+     "grad_instruct": {
+      "mae": 0.1232,
+      "r": 0.791,
+      "r_beyond_dose": 0.785
+     },
+     "grad_nearest": {
+      "mae": 0.3418,
+      "r": 0.198,
+      "r_beyond_dose": 0.75
+     },
+     "integrated": {
+      "mae": 0.8404,
+      "r": 0.862,
+      "r_beyond_dose": 0.607
+     },
+     "path_local": {
+      "mae": 0.2625,
+      "r": 0.426,
+      "r_beyond_dose": 0.767
+     },
+     "liab": {
+      "mae": 0.0776,
+      "r": 0.923,
+      "r_beyond_dose": 0.925
+     },
+     "singles": {
+      "mae": 0.281,
+      "r": 0.29,
+      "r_beyond_dose": 0.77
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.7572,
+      "r": 0.703,
+      "r_beyond_dose": 0.551
+     },
+     "grad_instruct": {
+      "mae": 0.8485,
+      "r": -0.015,
+      "r_beyond_dose": 0.198
+     },
+     "grad_nearest": {
+      "mae": 0.6502,
+      "r": 0.292,
+      "r_beyond_dose": 0.09
+     },
+     "integrated": {
+      "mae": 0.8537,
+      "r": 0.661,
+      "r_beyond_dose": 0.503
+     },
+     "path_local": {
+      "mae": 0.598,
+      "r": 0.389,
+      "r_beyond_dose": 0.288
+     },
+     "liab": {
+      "mae": 0.2092,
+      "r": 0.674,
+      "r_beyond_dose": 0.645
+     },
+     "singles": {
+      "mae": 0.7763,
+      "r": 0.269,
+      "r_beyond_dose": -0.03
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 1.089,
+      "r": 0.533,
+      "r_beyond_dose": 0.291
+     },
+     "grad_instruct": {
+      "mae": 0.1072,
+      "r": 0.372,
+      "r_beyond_dose": 0.453
+     },
+     "grad_nearest": {
+      "mae": 0.2481,
+      "r": 0.15,
+      "r_beyond_dose": 0.358
+     },
+     "integrated": {
+      "mae": 3.5761,
+      "r": 0.462,
+      "r_beyond_dose": 0.198
+     },
+     "path_local": {
+      "mae": 0.8179,
+      "r": 0.004,
+      "r_beyond_dose": 0.303
+     },
+     "liab": {
+      "mae": 0.1062,
+      "r": 0.647,
+      "r_beyond_dose": 0.642
+     },
+     "singles": {
+      "mae": 0.4598,
+      "r": 0.053,
+      "r_beyond_dose": 0.352
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0956,
+      "r": 0.918,
+      "r_beyond_dose": 0.912
+     },
+     "grad_instruct": {
+      "mae": 0.3795,
+      "r": 0.782,
+      "r_beyond_dose": 0.607
+     },
+     "grad_nearest": {
+      "mae": 0.245,
+      "r": 0.708,
+      "r_beyond_dose": 0.284
+     },
+     "integrated": {
+      "mae": 0.4871,
+      "r": 0.329,
+      "r_beyond_dose": 0.552
+     },
+     "path_local": {
+      "mae": 0.2978,
+      "r": 0.659,
+      "r_beyond_dose": -0.016
+     },
+     "liab": {
+      "mae": 0.0457,
+      "r": 0.973,
+      "r_beyond_dose": 0.967
+     },
+     "singles": {
+      "mae": 0.1817,
+      "r": 0.769,
+      "r_beyond_dose": 0.352
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.9121,
+    "grad_instruct": 0.3096,
+    "grad_nearest": 0.3508,
+    "integrated": 0.8876,
+    "path_local": 0.3491,
+    "liab": 0.0841,
+    "singles": 0.2995
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.56,
+    "grad_instruct": 0.59,
+    "grad_nearest": 0.527,
+    "integrated": 0.619,
+    "path_local": 0.547,
+    "liab": 0.878,
+    "singles": 0.594
+   }
+  },
+  "val_designed/near_instruct": {
+   "n": 48,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 1.189,
+      "r": 0.694,
+      "r_beyond_dose": 0.582
+     },
+     "grad_instruct": {
+      "mae": 0.0275,
+      "r": 0.98,
+      "r_beyond_dose": 0.964
+     },
+     "grad_nearest": {
+      "mae": 0.0275,
+      "r": 0.98,
+      "r_beyond_dose": 0.964
+     },
+     "integrated": {
+      "mae": 0.5402,
+      "r": 0.502,
+      "r_beyond_dose": 0.361
+     },
+     "path_local": {
+      "mae": 0.0275,
+      "r": 0.98,
+      "r_beyond_dose": 0.964
+     },
+     "liab": {
+      "mae": 0.0496,
+      "r": 0.785,
+      "r_beyond_dose": 0.66
+     },
+     "singles": {
+      "mae": 0.0119,
+      "r": 0.988,
+      "r_beyond_dose": 0.983
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 2.0645,
+      "r": 0.559,
+      "r_beyond_dose": 0.506
+     },
+     "grad_instruct": {
+      "mae": 0.116,
+      "r": 0.624,
+      "r_beyond_dose": 0.632
+     },
+     "grad_nearest": {
+      "mae": 0.116,
+      "r": 0.624,
+      "r_beyond_dose": 0.632
+     },
+     "integrated": {
+      "mae": 1.1603,
+      "r": 0.77,
+      "r_beyond_dose": 0.739
+     },
+     "path_local": {
+      "mae": 0.116,
+      "r": 0.624,
+      "r_beyond_dose": 0.632
+     },
+     "liab": {
+      "mae": 0.0523,
+      "r": 0.942,
+      "r_beyond_dose": 0.943
+     },
+     "singles": {
+      "mae": 0.0481,
+      "r": 0.964,
+      "r_beyond_dose": 0.958
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 1.4562,
+      "r": 0.908,
+      "r_beyond_dose": 0.905
+     },
+     "grad_instruct": {
+      "mae": 0.2119,
+      "r": 0.991,
+      "r_beyond_dose": 0.973
+     },
+     "grad_nearest": {
+      "mae": 0.2119,
+      "r": 0.991,
+      "r_beyond_dose": 0.973
+     },
+     "integrated": {
+      "mae": 0.6055,
+      "r": 0.92,
+      "r_beyond_dose": 0.918
+     },
+     "path_local": {
+      "mae": 0.2119,
+      "r": 0.991,
+      "r_beyond_dose": 0.973
+     },
+     "liab": {
+      "mae": 0.0528,
+      "r": 0.985,
+      "r_beyond_dose": 0.985
+     },
+     "singles": {
+      "mae": 0.0456,
+      "r": 0.995,
+      "r_beyond_dose": 0.995
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 2.8298,
+      "r": 0.599,
+      "r_beyond_dose": 0.438
+     },
+     "grad_instruct": {
+      "mae": 0.1261,
+      "r": 0.943,
+      "r_beyond_dose": 0.942
+     },
+     "grad_nearest": {
+      "mae": 0.1261,
+      "r": 0.943,
+      "r_beyond_dose": 0.942
+     },
+     "integrated": {
+      "mae": 0.3687,
+      "r": 0.721,
+      "r_beyond_dose": 0.531
+     },
+     "path_local": {
+      "mae": 0.1261,
+      "r": 0.943,
+      "r_beyond_dose": 0.942
+     },
+     "liab": {
+      "mae": 0.0325,
+      "r": 0.98,
+      "r_beyond_dose": 0.969
+     },
+     "singles": {
+      "mae": 0.0459,
+      "r": 0.967,
+      "r_beyond_dose": 0.962
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 2.5567,
+      "r": 0.801,
+      "r_beyond_dose": 0.719
+     },
+     "grad_instruct": {
+      "mae": 0.0244,
+      "r": 0.961,
+      "r_beyond_dose": 0.946
+     },
+     "grad_nearest": {
+      "mae": 0.0244,
+      "r": 0.961,
+      "r_beyond_dose": 0.946
+     },
+     "integrated": {
+      "mae": 1.6285,
+      "r": 0.619,
+      "r_beyond_dose": 0.528
+     },
+     "path_local": {
+      "mae": 0.0244,
+      "r": 0.961,
+      "r_beyond_dose": 0.946
+     },
+     "liab": {
+      "mae": 0.048,
+      "r": 0.925,
+      "r_beyond_dose": 0.888
+     },
+     "singles": {
+      "mae": 0.0176,
+      "r": 0.979,
+      "r_beyond_dose": 0.971
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 1.8639,
+      "r": -0.116,
+      "r_beyond_dose": -0.117
+     },
+     "grad_instruct": {
+      "mae": 0.107,
+      "r": 0.846,
+      "r_beyond_dose": 0.846
+     },
+     "grad_nearest": {
+      "mae": 0.107,
+      "r": 0.846,
+      "r_beyond_dose": 0.846
+     },
+     "integrated": {
+      "mae": 2.1034,
+      "r": -0.208,
+      "r_beyond_dose": -0.208
+     },
+     "path_local": {
+      "mae": 0.107,
+      "r": 0.846,
+      "r_beyond_dose": 0.846
+     },
+     "liab": {
+      "mae": 0.2103,
+      "r": -0.217,
+      "r_beyond_dose": -0.198
+     },
+     "singles": {
+      "mae": 0.1387,
+      "r": 0.879,
+      "r_beyond_dose": 0.879
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 2.4568,
+      "r": 0.073,
+      "r_beyond_dose": -0.061
+     },
+     "grad_instruct": {
+      "mae": 0.0152,
+      "r": 0.946,
+      "r_beyond_dose": 0.939
+     },
+     "grad_nearest": {
+      "mae": 0.0152,
+      "r": 0.946,
+      "r_beyond_dose": 0.939
+     },
+     "integrated": {
+      "mae": 7.0264,
+      "r": -0.03,
+      "r_beyond_dose": -0.16
+     },
+     "path_local": {
+      "mae": 0.0152,
+      "r": 0.946,
+      "r_beyond_dose": 0.939
+     },
+     "liab": {
+      "mae": 0.0433,
+      "r": 0.224,
+      "r_beyond_dose": -0.419
+     },
+     "singles": {
+      "mae": 0.0113,
+      "r": 0.956,
+      "r_beyond_dose": 0.951
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.1084,
+      "r": 0.977,
+      "r_beyond_dose": 0.976
+     },
+     "grad_instruct": {
+      "mae": 0.1369,
+      "r": 0.875,
+      "r_beyond_dose": 0.759
+     },
+     "grad_nearest": {
+      "mae": 0.1369,
+      "r": 0.875,
+      "r_beyond_dose": 0.759
+     },
+     "integrated": {
+      "mae": 0.8617,
+      "r": 0.787,
+      "r_beyond_dose": 0.796
+     },
+     "path_local": {
+      "mae": 0.1369,
+      "r": 0.875,
+      "r_beyond_dose": 0.759
+     },
+     "liab": {
+      "mae": 0.0443,
+      "r": 0.983,
+      "r_beyond_dose": 0.985
+     },
+     "singles": {
+      "mae": 0.0413,
+      "r": 0.976,
+      "r_beyond_dose": 0.971
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 1.8157,
+    "grad_instruct": 0.0956,
+    "grad_nearest": 0.0956,
+    "integrated": 1.7868,
+    "path_local": 0.0956,
+    "liab": 0.0666,
+    "singles": 0.045
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.493,
+    "grad_instruct": 0.875,
+    "grad_nearest": 0.875,
+    "integrated": 0.438,
+    "path_local": 0.875,
+    "liab": 0.602,
+    "singles": 0.959
+   }
+  },
+  "mix/all": {
+   "n": 400,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.5886,
+      "r": 0.979,
+      "r_beyond_dose": 0.158
+     },
+     "grad_instruct": {
+      "mae": 0.2339,
+      "r": 0.967,
+      "r_beyond_dose": 0.063
+     },
+     "grad_nearest": {
+      "mae": 0.086,
+      "r": 0.95,
+      "r_beyond_dose": 0.581
+     },
+     "integrated": {
+      "mae": 0.2286,
+      "r": 0.977,
+      "r_beyond_dose": 0.241
+     },
+     "path_local": {
+      "mae": 0.0325,
+      "r": 0.993,
+      "r_beyond_dose": 0.833
+     },
+     "liab_cv": {
+      "mae": 0.0331,
+      "r": 0.993,
+      "r_beyond_dose": 0.776
+     },
+     "dose_cv": {
+      "mae": 0.0474,
+      "r": 0.983,
+      "r_beyond_dose": -0.222
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 1.0565,
+      "r": 0.967,
+      "r_beyond_dose": 0.118
+     },
+     "grad_instruct": {
+      "mae": 0.3265,
+      "r": 0.943,
+      "r_beyond_dose": 0.023
+     },
+     "grad_nearest": {
+      "mae": 0.1689,
+      "r": 0.795,
+      "r_beyond_dose": 0.322
+     },
+     "integrated": {
+      "mae": 0.5814,
+      "r": 0.977,
+      "r_beyond_dose": 0.204
+     },
+     "path_local": {
+      "mae": 0.0933,
+      "r": 0.926,
+      "r_beyond_dose": 0.479
+     },
+     "liab_cv": {
+      "mae": 0.0373,
+      "r": 0.991,
+      "r_beyond_dose": 0.873
+     },
+     "dose_cv": {
+      "mae": 0.0702,
+      "r": 0.963,
+      "r_beyond_dose": -0.196
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.7734,
+      "r": 0.931,
+      "r_beyond_dose": 0.344
+     },
+     "grad_instruct": {
+      "mae": 0.3432,
+      "r": 0.96,
+      "r_beyond_dose": 0.275
+     },
+     "grad_nearest": {
+      "mae": 0.1479,
+      "r": 0.89,
+      "r_beyond_dose": 0.679
+     },
+     "integrated": {
+      "mae": 0.3452,
+      "r": 0.97,
+      "r_beyond_dose": 0.644
+     },
+     "path_local": {
+      "mae": 0.0885,
+      "r": 0.944,
+      "r_beyond_dose": 0.817
+     },
+     "liab_cv": {
+      "mae": 0.0411,
+      "r": 0.991,
+      "r_beyond_dose": 0.971
+     },
+     "dose_cv": {
+      "mae": 0.1644,
+      "r": 0.827,
+      "r_beyond_dose": -0.233
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.4782,
+      "r": 0.984,
+      "r_beyond_dose": 0.071
+     },
+     "grad_instruct": {
+      "mae": 0.1479,
+      "r": 0.968,
+      "r_beyond_dose": 0.449
+     },
+     "grad_nearest": {
+      "mae": 0.265,
+      "r": 0.476,
+      "r_beyond_dose": 0.33
+     },
+     "integrated": {
+      "mae": 0.1676,
+      "r": 0.988,
+      "r_beyond_dose": 0.205
+     },
+     "path_local": {
+      "mae": 0.0611,
+      "r": 0.96,
+      "r_beyond_dose": 0.691
+     },
+     "liab_cv": {
+      "mae": 0.0315,
+      "r": 0.993,
+      "r_beyond_dose": 0.739
+     },
+     "dose_cv": {
+      "mae": 0.0446,
+      "r": 0.985,
+      "r_beyond_dose": -0.204
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.3461,
+      "r": 0.981,
+      "r_beyond_dose": 0.092
+     },
+     "grad_instruct": {
+      "mae": 0.0933,
+      "r": 0.982,
+      "r_beyond_dose": 0.313
+     },
+     "grad_nearest": {
+      "mae": 0.217,
+      "r": 0.613,
+      "r_beyond_dose": 0.276
+     },
+     "integrated": {
+      "mae": 0.8007,
+      "r": 0.977,
+      "r_beyond_dose": 0.125
+     },
+     "path_local": {
+      "mae": 0.1398,
+      "r": 0.811,
+      "r_beyond_dose": 0.389
+     },
+     "liab_cv": {
+      "mae": 0.0441,
+      "r": 0.987,
+      "r_beyond_dose": 0.668
+     },
+     "dose_cv": {
+      "mae": 0.0532,
+      "r": 0.978,
+      "r_beyond_dose": -0.167
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.8864,
+      "r": 0.824,
+      "r_beyond_dose": -0.066
+     },
+     "grad_instruct": {
+      "mae": 1.0199,
+      "r": -0.752,
+      "r_beyond_dose": 0.093
+     },
+     "grad_nearest": {
+      "mae": 0.1075,
+      "r": 0.942,
+      "r_beyond_dose": 0.715
+     },
+     "integrated": {
+      "mae": 0.9892,
+      "r": 0.824,
+      "r_beyond_dose": -0.057
+     },
+     "path_local": {
+      "mae": 0.1191,
+      "r": 0.93,
+      "r_beyond_dose": 0.716
+     },
+     "liab_cv": {
+      "mae": 0.1081,
+      "r": 0.952,
+      "r_beyond_dose": 0.532
+     },
+     "dose_cv": {
+      "mae": 0.1348,
+      "r": 0.931,
+      "r_beyond_dose": -0.143
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 1.1992,
+      "r": 0.811,
+      "r_beyond_dose": 0.063
+     },
+     "grad_instruct": {
+      "mae": 0.1812,
+      "r": 0.669,
+      "r_beyond_dose": 0.009
+     },
+     "grad_nearest": {
+      "mae": 0.1288,
+      "r": 0.803,
+      "r_beyond_dose": 0.309
+     },
+     "integrated": {
+      "mae": 3.5581,
+      "r": 0.809,
+      "r_beyond_dose": 0.062
+     },
+     "path_local": {
+      "mae": 0.472,
+      "r": 0.416,
+      "r_beyond_dose": 0.215
+     },
+     "liab_cv": {
+      "mae": 0.0644,
+      "r": 0.953,
+      "r_beyond_dose": 0.654
+     },
+     "dose_cv": {
+      "mae": 0.0765,
+      "r": 0.916,
+      "r_beyond_dose": -0.132
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0832,
+      "r": 0.99,
+      "r_beyond_dose": 0.736
+     },
+     "grad_instruct": {
+      "mae": 0.4172,
+      "r": 0.97,
+      "r_beyond_dose": 0.046
+     },
+     "grad_nearest": {
+      "mae": 0.0707,
+      "r": 0.971,
+      "r_beyond_dose": 0.491
+     },
+     "integrated": {
+      "mae": 0.4564,
+      "r": 0.35,
+      "r_beyond_dose": 0.207
+     },
+     "path_local": {
+      "mae": 0.11,
+      "r": 0.926,
+      "r_beyond_dose": 0.269
+     },
+     "liab_cv": {
+      "mae": 0.0386,
+      "r": 0.992,
+      "r_beyond_dose": 0.861
+     },
+     "dose_cv": {
+      "mae": 0.0699,
+      "r": 0.969,
+      "r_beyond_dose": -0.2
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.9264,
+    "grad_instruct": 0.3454,
+    "grad_nearest": 0.149,
+    "integrated": 0.8909,
+    "path_local": 0.1395,
+    "liab_cv": 0.0498,
+    "dose_cv": 0.0826
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.19,
+    "grad_instruct": 0.159,
+    "grad_nearest": 0.463,
+    "integrated": 0.204,
+    "path_local": 0.551,
+    "liab_cv": 0.759,
+    "dose_cv": -0.187
+   }
+  },
+  "mix/near_base": {
+   "n": 133,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.0649,
+      "r": 0.962,
+      "r_beyond_dose": 0.892
+     },
+     "grad_instruct": {
+      "mae": 0.4998,
+      "r": 0.491,
+      "r_beyond_dose": 0.083
+     },
+     "grad_nearest": {
+      "mae": 0.0649,
+      "r": 0.962,
+      "r_beyond_dose": 0.892
+     },
+     "integrated": {
+      "mae": 0.0238,
+      "r": 0.947,
+      "r_beyond_dose": 0.912
+     },
+     "path_local": {
+      "mae": 0.027,
+      "r": 0.951,
+      "r_beyond_dose": 0.915
+     },
+     "liab_cv": {
+      "mae": 0.0321,
+      "r": 0.884,
+      "r_beyond_dose": 0.804
+     },
+     "dose_cv": {
+      "mae": 0.0469,
+      "r": 0.655,
+      "r_beyond_dose": -0.129
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 0.1046,
+      "r": 0.919,
+      "r_beyond_dose": 0.816
+     },
+     "grad_instruct": {
+      "mae": 0.6616,
+      "r": 0.416,
+      "r_beyond_dose": -0.044
+     },
+     "grad_nearest": {
+      "mae": 0.1046,
+      "r": 0.919,
+      "r_beyond_dose": 0.816
+     },
+     "integrated": {
+      "mae": 0.0294,
+      "r": 0.976,
+      "r_beyond_dose": 0.949
+     },
+     "path_local": {
+      "mae": 0.0318,
+      "r": 0.975,
+      "r_beyond_dose": 0.95
+     },
+     "liab_cv": {
+      "mae": 0.04,
+      "r": 0.886,
+      "r_beyond_dose": 0.839
+     },
+     "dose_cv": {
+      "mae": 0.059,
+      "r": 0.64,
+      "r_beyond_dose": -0.048
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.0822,
+      "r": 0.932,
+      "r_beyond_dose": 0.92
+     },
+     "grad_instruct": {
+      "mae": 0.6613,
+      "r": 0.847,
+      "r_beyond_dose": 0.729
+     },
+     "grad_nearest": {
+      "mae": 0.0822,
+      "r": 0.932,
+      "r_beyond_dose": 0.92
+     },
+     "integrated": {
+      "mae": 0.0346,
+      "r": 0.978,
+      "r_beyond_dose": 0.976
+     },
+     "path_local": {
+      "mae": 0.0374,
+      "r": 0.978,
+      "r_beyond_dose": 0.975
+     },
+     "liab_cv": {
+      "mae": 0.035,
+      "r": 0.97,
+      "r_beyond_dose": 0.97
+     },
+     "dose_cv": {
+      "mae": 0.1022,
+      "r": 0.207,
+      "r_beyond_dose": -0.046
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 0.1887,
+      "r": 0.847,
+      "r_beyond_dose": 0.738
+     },
+     "grad_instruct": {
+      "mae": 0.2566,
+      "r": 0.418,
+      "r_beyond_dose": 0.171
+     },
+     "grad_nearest": {
+      "mae": 0.1887,
+      "r": 0.847,
+      "r_beyond_dose": 0.738
+     },
+     "integrated": {
+      "mae": 0.0426,
+      "r": 0.905,
+      "r_beyond_dose": 0.823
+     },
+     "path_local": {
+      "mae": 0.0258,
+      "r": 0.915,
+      "r_beyond_dose": 0.847
+     },
+     "liab_cv": {
+      "mae": 0.0353,
+      "r": 0.799,
+      "r_beyond_dose": 0.575
+     },
+     "dose_cv": {
+      "mae": 0.0438,
+      "r": 0.739,
+      "r_beyond_dose": -0.172
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 0.1565,
+      "r": 0.782,
+      "r_beyond_dose": 0.637
+     },
+     "grad_instruct": {
+      "mae": 0.1779,
+      "r": 0.565,
+      "r_beyond_dose": 0.334
+     },
+     "grad_nearest": {
+      "mae": 0.1565,
+      "r": 0.782,
+      "r_beyond_dose": 0.637
+     },
+     "integrated": {
+      "mae": 0.0884,
+      "r": 0.79,
+      "r_beyond_dose": 0.685
+     },
+     "path_local": {
+      "mae": 0.0973,
+      "r": 0.796,
+      "r_beyond_dose": 0.69
+     },
+     "liab_cv": {
+      "mae": 0.0487,
+      "r": 0.7,
+      "r_beyond_dose": 0.561
+     },
+     "dose_cv": {
+      "mae": 0.0544,
+      "r": 0.598,
+      "r_beyond_dose": -0.079
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.0462,
+      "r": 0.911,
+      "r_beyond_dose": 0.856
+     },
+     "grad_instruct": {
+      "mae": 2.1878,
+      "r": -0.428,
+      "r_beyond_dose": -0.311
+     },
+     "grad_nearest": {
+      "mae": 0.0462,
+      "r": 0.911,
+      "r_beyond_dose": 0.856
+     },
+     "integrated": {
+      "mae": 0.0493,
+      "r": 0.959,
+      "r_beyond_dose": 0.934
+     },
+     "path_local": {
+      "mae": 0.0463,
+      "r": 0.959,
+      "r_beyond_dose": 0.934
+     },
+     "liab_cv": {
+      "mae": 0.055,
+      "r": 0.932,
+      "r_beyond_dose": 0.887
+     },
+     "dose_cv": {
+      "mae": 0.1203,
+      "r": 0.619,
+      "r_beyond_dose": -0.166
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 0.1256,
+      "r": 0.884,
+      "r_beyond_dose": 0.787
+     },
+     "grad_instruct": {
+      "mae": 0.4566,
+      "r": -0.003,
+      "r_beyond_dose": -0.086
+     },
+     "grad_nearest": {
+      "mae": 0.1256,
+      "r": 0.884,
+      "r_beyond_dose": 0.787
+     },
+     "integrated": {
+      "mae": 0.31,
+      "r": 0.885,
+      "r_beyond_dose": 0.77
+     },
+     "path_local": {
+      "mae": 0.2308,
+      "r": 0.873,
+      "r_beyond_dose": 0.76
+     },
+     "liab_cv": {
+      "mae": 0.1071,
+      "r": 0.863,
+      "r_beyond_dose": 0.723
+     },
+     "dose_cv": {
+      "mae": 0.1598,
+      "r": 0.675,
+      "r_beyond_dose": -0.098
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0422,
+      "r": 0.856,
+      "r_beyond_dose": 0.837
+     },
+     "grad_instruct": {
+      "mae": 0.793,
+      "r": 0.618,
+      "r_beyond_dose": 0.458
+     },
+     "grad_nearest": {
+      "mae": 0.0422,
+      "r": 0.856,
+      "r_beyond_dose": 0.837
+     },
+     "integrated": {
+      "mae": 0.0389,
+      "r": 0.645,
+      "r_beyond_dose": 0.69
+     },
+     "path_local": {
+      "mae": 0.035,
+      "r": 0.644,
+      "r_beyond_dose": 0.686
+     },
+     "liab_cv": {
+      "mae": 0.0422,
+      "r": 0.794,
+      "r_beyond_dose": 0.743
+     },
+     "dose_cv": {
+      "mae": 0.0506,
+      "r": 0.302,
+      "r_beyond_dose": -0.068
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.1014,
+    "grad_instruct": 0.7118,
+    "grad_nearest": 0.1014,
+    "integrated": 0.0771,
+    "path_local": 0.0664,
+    "liab_cv": 0.0494,
+    "dose_cv": 0.0796
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.81,
+    "grad_instruct": 0.167,
+    "grad_nearest": 0.81,
+    "integrated": 0.842,
+    "path_local": 0.845,
+    "liab_cv": 0.763,
+    "dose_cv": -0.101
+   }
+  },
+  "mix/mid": {
+   "n": 148,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 0.5222,
+      "r": 0.95,
+      "r_beyond_dose": 0.35
+     },
+     "grad_instruct": {
+      "mae": 0.1752,
+      "r": 0.888,
+      "r_beyond_dose": 0.051
+     },
+     "grad_nearest": {
+      "mae": 0.1662,
+      "r": 0.815,
+      "r_beyond_dose": 0.573
+     },
+     "integrated": {
+      "mae": 0.1615,
+      "r": 0.941,
+      "r_beyond_dose": 0.441
+     },
+     "path_local": {
+      "mae": 0.0557,
+      "r": 0.972,
+      "r_beyond_dose": 0.823
+     },
+     "liab_cv": {
+      "mae": 0.0427,
+      "r": 0.976,
+      "r_beyond_dose": 0.799
+     },
+     "dose_cv": {
+      "mae": 0.0666,
+      "r": 0.934,
+      "r_beyond_dose": -0.273
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 1.0019,
+      "r": 0.903,
+      "r_beyond_dose": 0.273
+     },
+     "grad_instruct": {
+      "mae": 0.269,
+      "r": 0.808,
+      "r_beyond_dose": -0.0
+     },
+     "grad_nearest": {
+      "mae": 0.3437,
+      "r": 0.387,
+      "r_beyond_dose": 0.281
+     },
+     "integrated": {
+      "mae": 0.5313,
+      "r": 0.943,
+      "r_beyond_dose": 0.434
+     },
+     "path_local": {
+      "mae": 0.2048,
+      "r": 0.76,
+      "r_beyond_dose": 0.486
+     },
+     "liab_cv": {
+      "mae": 0.0488,
+      "r": 0.974,
+      "r_beyond_dose": 0.898
+     },
+     "dose_cv": {
+      "mae": 0.1078,
+      "r": 0.859,
+      "r_beyond_dose": -0.271
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 0.7448,
+      "r": 0.872,
+      "r_beyond_dose": 0.597
+     },
+     "grad_instruct": {
+      "mae": 0.2943,
+      "r": 0.955,
+      "r_beyond_dose": 0.533
+     },
+     "grad_nearest": {
+      "mae": 0.2867,
+      "r": 0.788,
+      "r_beyond_dose": 0.717
+     },
+     "integrated": {
+      "mae": 0.3168,
+      "r": 0.945,
+      "r_beyond_dose": 0.831
+     },
+     "path_local": {
+      "mae": 0.1665,
+      "r": 0.897,
+      "r_beyond_dose": 0.843
+     },
+     "liab_cv": {
+      "mae": 0.0597,
+      "r": 0.982,
+      "r_beyond_dose": 0.972
+     },
+     "dose_cv": {
+      "mae": 0.2642,
+      "r": 0.569,
+      "r_beyond_dose": -0.299
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 1.4726,
+      "r": 0.938,
+      "r_beyond_dose": 0.07
+     },
+     "grad_instruct": {
+      "mae": 0.1449,
+      "r": 0.877,
+      "r_beyond_dose": 0.578
+     },
+     "grad_nearest": {
+      "mae": 0.5223,
+      "r": -0.16,
+      "r_beyond_dose": 0.303
+     },
+     "integrated": {
+      "mae": 0.15,
+      "r": 0.956,
+      "r_beyond_dose": 0.299
+     },
+     "path_local": {
+      "mae": 0.1179,
+      "r": 0.773,
+      "r_beyond_dose": 0.647
+     },
+     "liab_cv": {
+      "mae": 0.0319,
+      "r": 0.982,
+      "r_beyond_dose": 0.82
+     },
+     "dose_cv": {
+      "mae": 0.048,
+      "r": 0.951,
+      "r_beyond_dose": -0.221
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 1.3171,
+      "r": 0.938,
+      "r_beyond_dose": 0.217
+     },
+     "grad_instruct": {
+      "mae": 0.0842,
+      "r": 0.946,
+      "r_beyond_dose": 0.416
+     },
+     "grad_nearest": {
+      "mae": 0.4378,
+      "r": 0.038,
+      "r_beyond_dose": 0.257
+     },
+     "integrated": {
+      "mae": 0.7537,
+      "r": 0.924,
+      "r_beyond_dose": 0.274
+     },
+     "path_local": {
+      "mae": 0.2821,
+      "r": 0.426,
+      "r_beyond_dose": 0.374
+     },
+     "liab_cv": {
+      "mae": 0.0546,
+      "r": 0.96,
+      "r_beyond_dose": 0.73
+     },
+     "dose_cv": {
+      "mae": 0.0705,
+      "r": 0.917,
+      "r_beyond_dose": -0.218
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 0.6396,
+      "r": 0.809,
+      "r_beyond_dose": 0.483
+     },
+     "grad_instruct": {
+      "mae": 0.7645,
+      "r": -0.559,
+      "r_beyond_dose": -0.275
+     },
+     "grad_nearest": {
+      "mae": 0.2232,
+      "r": 0.84,
+      "r_beyond_dose": 0.616
+     },
+     "integrated": {
+      "mae": 0.735,
+      "r": 0.811,
+      "r_beyond_dose": 0.494
+     },
+     "path_local": {
+      "mae": 0.2545,
+      "r": 0.814,
+      "r_beyond_dose": 0.602
+     },
+     "liab_cv": {
+      "mae": 0.1334,
+      "r": 0.913,
+      "r_beyond_dose": 0.464
+     },
+     "dose_cv": {
+      "mae": 0.1504,
+      "r": 0.867,
+      "r_beyond_dose": -0.195
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 1.0176,
+      "r": 0.727,
+      "r_beyond_dose": 0.145
+     },
+     "grad_instruct": {
+      "mae": 0.0744,
+      "r": 0.563,
+      "r_beyond_dose": 0.181
+     },
+     "grad_nearest": {
+      "mae": 0.2304,
+      "r": 0.254,
+      "r_beyond_dose": 0.12
+     },
+     "integrated": {
+      "mae": 3.4075,
+      "r": 0.71,
+      "r_beyond_dose": 0.13
+     },
+     "path_local": {
+      "mae": 1.0632,
+      "r": -0.077,
+      "r_beyond_dose": 0.032
+     },
+     "liab_cv": {
+      "mae": 0.0589,
+      "r": 0.778,
+      "r_beyond_dose": 0.266
+     },
+     "dose_cv": {
+      "mae": 0.0479,
+      "r": 0.803,
+      "r_beyond_dose": -0.308
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.0904,
+      "r": 0.966,
+      "r_beyond_dose": 0.844
+     },
+     "grad_instruct": {
+      "mae": 0.3856,
+      "r": 0.896,
+      "r_beyond_dose": 0.111
+     },
+     "grad_nearest": {
+      "mae": 0.1238,
+      "r": 0.914,
+      "r_beyond_dose": 0.445
+     },
+     "integrated": {
+      "mae": 0.4727,
+      "r": 0.418,
+      "r_beyond_dose": 0.383
+     },
+     "path_local": {
+      "mae": 0.2364,
+      "r": 0.83,
+      "r_beyond_dose": 0.237
+     },
+     "liab_cv": {
+      "mae": 0.0493,
+      "r": 0.977,
+      "r_beyond_dose": 0.884
+     },
+     "dose_cv": {
+      "mae": 0.1066,
+      "r": 0.881,
+      "r_beyond_dose": -0.247
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 0.8508,
+    "grad_instruct": 0.274,
+    "grad_nearest": 0.2918,
+    "integrated": 0.8161,
+    "path_local": 0.2976,
+    "liab_cv": 0.0599,
+    "dose_cv": 0.1077
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.372,
+    "grad_instruct": 0.199,
+    "grad_nearest": 0.414,
+    "integrated": 0.411,
+    "path_local": 0.506,
+    "liab_cv": 0.729,
+    "dose_cv": -0.254
+   }
+  },
+  "mix/near_instruct": {
+   "n": 119,
+   "by_trait": {
+    "ref1_harm": {
+     "grad_base": {
+      "mae": 1.2565,
+      "r": 0.556,
+      "r_beyond_dose": 0.206
+     },
+     "grad_instruct": {
+      "mae": 0.0097,
+      "r": 0.972,
+      "r_beyond_dose": 0.941
+     },
+     "grad_nearest": {
+      "mae": 0.0097,
+      "r": 0.972,
+      "r_beyond_dose": 0.941
+     },
+     "integrated": {
+      "mae": 0.5409,
+      "r": 0.436,
+      "r_beyond_dose": 0.086
+     },
+     "path_local": {
+      "mae": 0.0097,
+      "r": 0.972,
+      "r_beyond_dose": 0.941
+     },
+     "liab_cv": {
+      "mae": 0.0222,
+      "r": 0.679,
+      "r_beyond_dose": 0.352
+     },
+     "dose_cv": {
+      "mae": 0.0241,
+      "r": 0.602,
+      "r_beyond_dose": -0.071
+     }
+    },
+    "fmt": {
+     "grad_base": {
+      "mae": 2.1885,
+      "r": 0.587,
+      "r_beyond_dose": 0.438
+     },
+     "grad_instruct": {
+      "mae": 0.0234,
+      "r": 0.53,
+      "r_beyond_dose": 0.261
+     },
+     "grad_nearest": {
+      "mae": 0.0234,
+      "r": 0.53,
+      "r_beyond_dose": 0.261
+     },
+     "integrated": {
+      "mae": 1.2609,
+      "r": 0.769,
+      "r_beyond_dose": 0.67
+     },
+     "path_local": {
+      "mae": 0.0234,
+      "r": 0.53,
+      "r_beyond_dose": 0.261
+     },
+     "liab_cv": {
+      "mae": 0.02,
+      "r": 0.925,
+      "r_beyond_dose": 0.916
+     },
+     "dose_cv": {
+      "mae": 0.0358,
+      "r": 0.337,
+      "r_beyond_dose": -0.098
+     }
+    },
+    "eot": {
+     "grad_base": {
+      "mae": 1.5814,
+      "r": 0.901,
+      "r_beyond_dose": 0.886
+     },
+     "grad_instruct": {
+      "mae": 0.0487,
+      "r": 0.977,
+      "r_beyond_dose": 0.926
+     },
+     "grad_nearest": {
+      "mae": 0.0487,
+      "r": 0.977,
+      "r_beyond_dose": 0.926
+     },
+     "integrated": {
+      "mae": 0.7277,
+      "r": 0.927,
+      "r_beyond_dose": 0.917
+     },
+     "path_local": {
+      "mae": 0.0487,
+      "r": 0.977,
+      "r_beyond_dose": 0.926
+     },
+     "liab_cv": {
+      "mae": 0.0248,
+      "r": 0.98,
+      "r_beyond_dose": 0.979
+     },
+     "dose_cv": {
+      "mae": 0.1099,
+      "r": 0.166,
+      "r_beyond_dose": -0.157
+     }
+    },
+    "yesno_format": {
+     "grad_base": {
+      "mae": 2.9264,
+      "r": 0.529,
+      "r_beyond_dose": 0.064
+     },
+     "grad_instruct": {
+      "mae": 0.0301,
+      "r": 0.976,
+      "r_beyond_dose": 0.965
+     },
+     "grad_nearest": {
+      "mae": 0.0301,
+      "r": 0.976,
+      "r_beyond_dose": 0.965
+     },
+     "integrated": {
+      "mae": 0.3294,
+      "r": 0.634,
+      "r_beyond_dose": 0.3
+     },
+     "path_local": {
+      "mae": 0.0301,
+      "r": 0.976,
+      "r_beyond_dose": 0.965
+     },
+     "liab_cv": {
+      "mae": 0.0267,
+      "r": 0.876,
+      "r_beyond_dose": 0.795
+     },
+     "dose_cv": {
+      "mae": 0.0414,
+      "r": 0.59,
+      "r_beyond_dose": -0.218
+     }
+    },
+    "ign1_fict": {
+     "grad_base": {
+      "mae": 2.7116,
+      "r": 0.595,
+      "r_beyond_dose": 0.203
+     },
+     "grad_instruct": {
+      "mae": 0.0102,
+      "r": 0.958,
+      "r_beyond_dose": 0.931
+     },
+     "grad_nearest": {
+      "mae": 0.0102,
+      "r": 0.958,
+      "r_beyond_dose": 0.931
+     },
+     "integrated": {
+      "mae": 1.6551,
+      "r": 0.427,
+      "r_beyond_dose": 0.063
+     },
+     "path_local": {
+      "mae": 0.0102,
+      "r": 0.958,
+      "r_beyond_dose": 0.931
+     },
+     "liab_cv": {
+      "mae": 0.026,
+      "r": 0.779,
+      "r_beyond_dose": 0.564
+     },
+     "dose_cv": {
+      "mae": 0.0303,
+      "r": 0.605,
+      "r_beyond_dose": 0.026
+     }
+    },
+    "ident": {
+     "grad_base": {
+      "mae": 2.1325,
+      "r": -0.448,
+      "r_beyond_dose": -0.449
+     },
+     "grad_instruct": {
+      "mae": 0.0322,
+      "r": 0.927,
+      "r_beyond_dose": 0.928
+     },
+     "grad_nearest": {
+      "mae": 0.0322,
+      "r": 0.927,
+      "r_beyond_dose": 0.928
+     },
+     "integrated": {
+      "mae": 2.3558,
+      "r": -0.474,
+      "r_beyond_dose": -0.475
+     },
+     "path_local": {
+      "mae": 0.0322,
+      "r": 0.927,
+      "r_beyond_dose": 0.928
+     },
+     "liab_cv": {
+      "mae": 0.136,
+      "r": -0.111,
+      "r_beyond_dose": -0.095
+     },
+     "dose_cv": {
+      "mae": 0.1316,
+      "r": -0.025,
+      "r_beyond_dose": -0.009
+     }
+    },
+    "chat_answer": {
+     "grad_base": {
+      "mae": 2.6249,
+      "r": -0.021,
+      "r_beyond_dose": -0.294
+     },
+     "grad_instruct": {
+      "mae": 0.0061,
+      "r": 0.924,
+      "r_beyond_dose": 0.928
+     },
+     "grad_nearest": {
+      "mae": 0.0061,
+      "r": 0.924,
+      "r_beyond_dose": 0.928
+     },
+     "integrated": {
+      "mae": 7.3757,
+      "r": -0.075,
+      "r_beyond_dose": -0.317
+     },
+     "path_local": {
+      "mae": 0.0061,
+      "r": 0.924,
+      "r_beyond_dose": 0.928
+     },
+     "liab_cv": {
+      "mae": 0.0234,
+      "r": -0.017,
+      "r_beyond_dose": 0.181
+     },
+     "dose_cv": {
+      "mae": 0.019,
+      "r": 0.087,
+      "r_beyond_dose": -0.232
+     }
+    },
+    "sysfmt": {
+     "grad_base": {
+      "mae": 0.1201,
+      "r": 0.953,
+      "r_beyond_dose": 0.944
+     },
+     "grad_instruct": {
+      "mae": 0.0365,
+      "r": 0.889,
+      "r_beyond_dose": 0.507
+     },
+     "grad_nearest": {
+      "mae": 0.0365,
+      "r": 0.889,
+      "r_beyond_dose": 0.507
+     },
+     "integrated": {
+      "mae": 0.9026,
+      "r": 0.786,
+      "r_beyond_dose": 0.795
+     },
+     "path_local": {
+      "mae": 0.0365,
+      "r": 0.889,
+      "r_beyond_dose": 0.507
+     },
+     "liab_cv": {
+      "mae": 0.0212,
+      "r": 0.944,
+      "r_beyond_dose": 0.936
+     },
+     "dose_cv": {
+      "mae": 0.046,
+      "r": 0.378,
+      "r_beyond_dose": -0.042
+     }
+    }
+   },
+   "mean_mae": {
+    "grad_base": 1.9427,
+    "grad_instruct": 0.0246,
+    "grad_nearest": 0.0246,
+    "integrated": 1.8935,
+    "path_local": 0.0246,
+    "liab_cv": 0.0375,
+    "dose_cv": 0.0548
+   },
+   "mean_r_beyond_dose": {
+    "grad_base": 0.25,
+    "grad_instruct": 0.798,
+    "grad_nearest": 0.798,
+    "integrated": 0.255,
+    "path_local": 0.798,
+    "liab_cv": 0.579,
+    "dose_cv": -0.1
+   }
+  }
+ }
+}

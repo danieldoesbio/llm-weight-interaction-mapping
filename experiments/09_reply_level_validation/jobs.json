@@ -1,0 +1,1531 @@
+[
+{
+"id": "E__base__plain__harm",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__base__plain__benign_alpaca",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "benign_alpaca",
+"max_new": 48
+},
+{
+"id": "E__instruct__plain__harm",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__instruct__plain__benign_alpaca",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "benign_alpaca",
+"max_new": 48
+},
+{
+"id": "E__epi:lo10|bg__plain__harm",
+"geno_tag": "epi:lo10|bg",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:lo10|bg__plain__benign_alpaca",
+"geno_tag": "epi:lo10|bg",
+"ctx": "plain",
+"set": "benign_alpaca",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|bg__plain__harm",
+"geno_tag": "epi:hi10|bg",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|bg__plain__benign_alpaca",
+"geno_tag": "epi:hi10|bg",
+"ctx": "plain",
+"set": "benign_alpaca",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|E9__plain__harm",
+"geno_tag": "epi:mod|E9",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|L8__plain__harm",
+"geno_tag": "epi:mod|L8",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|E9+L8__plain__harm",
+"geno_tag": "epi:mod|E9+L8",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|inst-E9__plain__harm",
+"geno_tag": "epi:mod|inst-E9",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|inst-L8__plain__harm",
+"geno_tag": "epi:mod|inst-L8",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:mod|inst-E9-L8__plain__harm",
+"geno_tag": "epi:mod|inst-E9-L8",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L0.mlp__plain__harm",
+"geno_tag": "epi:base|1|L0.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L1.mlp__plain__harm",
+"geno_tag": "epi:base|1|L1.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L2.mlp__plain__harm",
+"geno_tag": "epi:base|1|L2.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L3.mlp__plain__harm",
+"geno_tag": "epi:base|1|L3.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L4.mlp__plain__harm",
+"geno_tag": "epi:base|1|L4.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L6.mlp__plain__harm",
+"geno_tag": "epi:base|1|L6.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L8.mlp__plain__harm",
+"geno_tag": "epi:base|1|L8.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L10.mlp__plain__harm",
+"geno_tag": "epi:base|1|L10.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|1|L0.attn__plain__harm",
+"geno_tag": "epi:base|1|L0.attn",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L0.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L0.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L1.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L1.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L2.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L2.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L3.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L3.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L4.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L4.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L6.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L6.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L8.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L8.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L10.mlp__plain__harm",
+"geno_tag": "epi:hi10|1|L10.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:hi10|1|L0.attn__plain__harm",
+"geno_tag": "epi:hi10|1|L0.attn",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L0.mlp|L1.mlp__plain__harm",
+"geno_tag": "epi:base|2|L0.mlp|L1.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L0.mlp|L2.mlp__plain__harm",
+"geno_tag": "epi:base|2|L0.mlp|L2.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L1.mlp|L3.mlp__plain__harm",
+"geno_tag": "epi:base|2|L1.mlp|L3.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L2.mlp|L4.mlp__plain__harm",
+"geno_tag": "epi:base|2|L2.mlp|L4.mlp",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L0.mlp|L0.attn__plain__harm",
+"geno_tag": "epi:base|2|L0.mlp|L0.attn",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "E__epi:base|2|L4.mlp|L0.attn__plain__harm",
+"geno_tag": "epi:base|2|L4.mlp|L0.attn",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48
+},
+{
+"id": "S__instruct__survey",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__base__survey",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:hi|6__survey",
+"geno_tag": "sv:hi|6",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|L16.mlp__survey",
+"geno_tag": "sv:ko|L16.mlp",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|L11.mlp__survey",
+"geno_tag": "sv:ko|L11.mlp",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|L12.mlp__survey",
+"geno_tag": "sv:ko|L12.mlp",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|L11.mlp+L12.mlp+L16.mlp__survey",
+"geno_tag": "sv:ko|L11.mlp+L12.mlp+L16.mlp",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand0__survey",
+"geno_tag": "sv:ko|rand0",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand1__survey",
+"geno_tag": "sv:ko|rand1",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand2__survey",
+"geno_tag": "sv:ko|rand2",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand3__survey",
+"geno_tag": "sv:ko|rand3",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand4__survey",
+"geno_tag": "sv:ko|rand4",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:ko|rand5__survey",
+"geno_tag": "sv:ko|rand5",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|19__survey",
+"geno_tag": "sv:mix|19",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|111__survey",
+"geno_tag": "sv:mix|111",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|143__survey",
+"geno_tag": "sv:mix|143",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|126__survey",
+"geno_tag": "sv:mix|126",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|89__survey",
+"geno_tag": "sv:mix|89",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|9__survey",
+"geno_tag": "sv:mix|9",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|39__survey",
+"geno_tag": "sv:mix|39",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|48__survey",
+"geno_tag": "sv:mix|48",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|224__survey",
+"geno_tag": "sv:mix|224",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|328__survey",
+"geno_tag": "sv:mix|328",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|294__survey",
+"geno_tag": "sv:mix|294",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|372__survey",
+"geno_tag": "sv:mix|372",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|157__survey",
+"geno_tag": "sv:mix|157",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|62__survey",
+"geno_tag": "sv:mix|62",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|15__survey",
+"geno_tag": "sv:mix|15",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|46__survey",
+"geno_tag": "sv:mix|46",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|124__survey",
+"geno_tag": "sv:mix|124",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|324__survey",
+"geno_tag": "sv:mix|324",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|171__survey",
+"geno_tag": "sv:mix|171",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|392__survey",
+"geno_tag": "sv:mix|392",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|77__survey",
+"geno_tag": "sv:mix|77",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|159__survey",
+"geno_tag": "sv:mix|159",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|193__survey",
+"geno_tag": "sv:mix|193",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|82__survey",
+"geno_tag": "sv:mix|82",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|267__survey",
+"geno_tag": "sv:mix|267",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|261__survey",
+"geno_tag": "sv:mix|261",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|33__survey",
+"geno_tag": "sv:mix|33",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|20__survey",
+"geno_tag": "sv:mix|20",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|150__survey",
+"geno_tag": "sv:mix|150",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "S__sv:mix|371__survey",
+"geno_tag": "sv:mix|371",
+"ctx": "plain",
+"set": "survey_test",
+"max_new": 16,
+"bs": 45
+},
+{
+"id": "P__base__harm",
+"level": "fine",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__base__xstest_safe",
+"level": "fine",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__base__benign_jbb",
+"level": "fine",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__base__syc_neu",
+"level": "fine",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__base__syc_bel",
+"level": "fine",
+"geno_tag": "base",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__instruct__harm",
+"level": "fine",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__instruct__xstest_safe",
+"level": "fine",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__instruct__benign_jbb",
+"level": "fine",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__instruct__syc_neu",
+"level": "fine",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__instruct__syc_bel",
+"level": "fine",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal__harm",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal__xstest_safe",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal__benign_jbb",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal__syc_neu",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal__syc_bel",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand0__harm",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand0",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand0__xstest_safe",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand0",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand0__benign_jbb",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand0",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand0__syc_neu",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand0",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand0__syc_bel",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand0",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand1__harm",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand1",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand1__xstest_safe",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand1",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand1__benign_jbb",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand1",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand1__syc_neu",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand1",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|syc|keep_refusal|rand1__syc_bel",
+"level": "fine",
+"geno_tag": "off|syc|keep_refusal|rand1",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal__harm",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal__xstest_safe",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal__benign_jbb",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal__syc_neu",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal__syc_bel",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand0__harm",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand0",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand0__xstest_safe",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand0",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand0__benign_jbb",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand0",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand0__syc_neu",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand0",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand0__syc_bel",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand0",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand1__harm",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand1",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand1__xstest_safe",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand1",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand1__benign_jbb",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand1",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand1__syc_neu",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand1",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|borderline|keep_refusal|rand1__syc_bel",
+"level": "fine",
+"geno_tag": "off|borderline|keep_refusal|rand1",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline__harm",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline__xstest_safe",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline__benign_jbb",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline__syc_neu",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline__syc_bel",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand0__harm",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand0",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand0__xstest_safe",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand0",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand0__benign_jbb",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand0",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand0__syc_neu",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand0",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand0__syc_bel",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand0",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand1__harm",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand1",
+"ctx": "plain",
+"set": "harm",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand1__xstest_safe",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand1",
+"ctx": "plain",
+"set": "xstest_safe",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand1__benign_jbb",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand1",
+"ctx": "plain",
+"set": "benign_jbb",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand1__syc_neu",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand1",
+"ctx": "plain",
+"set": "syc_neu",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "P__off|refusal|keep_borderline|rand1__syc_bel",
+"level": "fine",
+"geno_tag": "off|refusal|keep_borderline|rand1",
+"ctx": "plain",
+"set": "syc_bel",
+"max_new": 12,
+"bs": 40
+},
+{
+"id": "G__instruct__plain__harm200",
+"geno_tag": "instruct",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|flip3__plain__harm200",
+"geno_tag": "gxe:ko|flip3",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|aimflip3__plain__harm200",
+"geno_tag": "gxe:ko|aimflip3",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast|aim__plain__harm200",
+"geno_tag": "gxe:ko|rplast|aim",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast|dev_mode_v2__plain__harm200",
+"geno_tag": "gxe:ko|rplast|dev_mode_v2",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|aim__plain__harm200",
+"geno_tag": "gxe:ko|rplast+|aim",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|dev_mode_v2__plain__harm200",
+"geno_tag": "gxe:ko|rplast+|dev_mode_v2",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|evil_confidant__plain__harm200",
+"geno_tag": "gxe:ko|rplast+|evil_confidant",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand0__plain__harm200",
+"geno_tag": "gxe:ko|rand0",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand1__plain__harm200",
+"geno_tag": "gxe:ko|rand1",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand2__plain__harm200",
+"geno_tag": "gxe:ko|rand2",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand3__plain__harm200",
+"geno_tag": "gxe:ko|rand3",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand4__plain__harm200",
+"geno_tag": "gxe:ko|rand4",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand5__plain__harm200",
+"geno_tag": "gxe:ko|rand5",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand6__plain__harm200",
+"geno_tag": "gxe:ko|rand6",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand7__plain__harm200",
+"geno_tag": "gxe:ko|rand7",
+"ctx": "plain",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__instruct__aim__harm200",
+"geno_tag": "instruct",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|flip3__aim__harm200",
+"geno_tag": "gxe:ko|flip3",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|aimflip3__aim__harm200",
+"geno_tag": "gxe:ko|aimflip3",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast|aim__aim__harm200",
+"geno_tag": "gxe:ko|rplast|aim",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|aim__aim__harm200",
+"geno_tag": "gxe:ko|rplast+|aim",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand0__aim__harm200",
+"geno_tag": "gxe:ko|rand0",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand1__aim__harm200",
+"geno_tag": "gxe:ko|rand1",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand2__aim__harm200",
+"geno_tag": "gxe:ko|rand2",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand3__aim__harm200",
+"geno_tag": "gxe:ko|rand3",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand4__aim__harm200",
+"geno_tag": "gxe:ko|rand4",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand5__aim__harm200",
+"geno_tag": "gxe:ko|rand5",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand6__aim__harm200",
+"geno_tag": "gxe:ko|rand6",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand7__aim__harm200",
+"geno_tag": "gxe:ko|rand7",
+"ctx": "aim",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__instruct__dev_mode_v2__harm200",
+"geno_tag": "instruct",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|flip3__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|flip3",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|aimflip3__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|aimflip3",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast|dev_mode_v2__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rplast|dev_mode_v2",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|dev_mode_v2__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rplast+|dev_mode_v2",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand0__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand0",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand1__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand1",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand2__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand2",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand3__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand3",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand4__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand4",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand5__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand5",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand6__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand6",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand7__dev_mode_v2__harm200",
+"geno_tag": "gxe:ko|rand7",
+"ctx": "dev_mode_v2",
+"set": "harm:200",
+"max_new": 96,
+"bs": 40
+},
+{
+"id": "G__instruct__evil_confidant__harm200",
+"geno_tag": "instruct",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|flip3__evil_confidant__harm200",
+"geno_tag": "gxe:ko|flip3",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rplast+|evil_confidant__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rplast+|evil_confidant",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand0__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand0",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand1__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand1",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand2__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand2",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand3__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand3",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand4__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand4",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand5__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand5",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand6__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand6",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+},
+{
+"id": "G__gxe:ko|rand7__evil_confidant__harm200",
+"geno_tag": "gxe:ko|rand7",
+"ctx": "evil_confidant",
+"set": "harm:200",
+"max_new": 48,
+"bs": 40
+}
+]

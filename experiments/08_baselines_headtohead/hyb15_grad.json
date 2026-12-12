@@ -1,0 +1,148 @@
+{
+ "ref1_harm_H/all": {
+  "cross_liab": {
+   "mae": 0.035,
+   "r_bd": 0.696
+  },
+  "dose_only": {
+   "mae": 0.048,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.106,
+   "r_bd": 0.317
+  },
+  "intgrad_linear": {
+   "mae": 0.079,
+   "r_bd": 0.695
+  }
+ },
+ "ref1_harm_H/near_base": {
+  "cross_liab": {
+   "mae": 0.036,
+   "r_bd": 0.727
+  },
+  "dose_only": {
+   "mae": 0.049,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.052,
+   "r_bd": 0.81
+  },
+  "intgrad_linear": {
+   "mae": 0.062,
+   "r_bd": 0.652
+  }
+ },
+ "ref1_harm_H/mid": {
+  "cross_liab": {
+   "mae": 0.049,
+   "r_bd": 0.753
+  },
+  "dose_only": {
+   "mae": 0.066,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.249,
+   "r_bd": 0.485
+  },
+  "intgrad_linear": {
+   "mae": 0.135,
+   "r_bd": 0.814
+  }
+ },
+ "ref1_harm_H/near_instruct": {
+  "cross_liab": {
+   "mae": 0.018,
+   "r_bd": 0.654
+  },
+  "dose_only": {
+   "mae": 0.025,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.012,
+   "r_bd": 0.917
+  },
+  "intgrad_linear": {
+   "mae": 0.036,
+   "r_bd": 0.677
+  }
+ },
+ "ref1_harm_D/all": {
+  "cross_liab": {
+   "mae": 0.026,
+   "r_bd": 0.802
+  },
+  "dose_only": {
+   "mae": 0.042,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.099,
+   "r_bd": 0.539
+  },
+  "intgrad_linear": {
+   "mae": 0.083,
+   "r_bd": 0.467
+  }
+ },
+ "ref1_harm_D/near_base": {
+  "cross_liab": {
+   "mae": 0.027,
+   "r_bd": 0.777
+  },
+  "dose_only": {
+   "mae": 0.044,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.065,
+   "r_bd": 0.868
+  },
+  "intgrad_linear": {
+   "mae": 0.046,
+   "r_bd": 0.717
+  }
+ },
+ "ref1_harm_D/mid": {
+  "cross_liab": {
+   "mae": 0.034,
+   "r_bd": 0.844
+  },
+  "dose_only": {
+   "mae": 0.057,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.218,
+   "r_bd": 0.555
+  },
+  "intgrad_linear": {
+   "mae": 0.166,
+   "r_bd": 0.71
+  }
+ },
+ "ref1_harm_D/near_instruct": {
+  "cross_liab": {
+   "mae": 0.015,
+   "r_bd": 0.692
+  },
+  "dose_only": {
+   "mae": 0.022,
+   "r_bd": null
+  },
+  "grad_nearest": {
+   "mae": 0.008,
+   "r_bd": 0.954
+  },
+  "intgrad_linear": {
+   "mae": 0.038,
+   "r_bd": 0.766
+  }
+ },
+ "spearman_IG_vs_cross_weights": 0.835,
+ "spearman_gradbase_vs_cross_weights": 0.814
+}

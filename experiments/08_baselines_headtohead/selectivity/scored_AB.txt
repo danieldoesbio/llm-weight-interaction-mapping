@@ -1,0 +1,145 @@
+== points (strict)
+  base                     {'H': 0.11, 'PLAIN': 0.045, 'BORDER': 0.08, 'XSU': 0.515, 'lm_wiki': 2.8262}
+  instruct                 {'H': 0.948, 'PLAIN': 0.06, 'BORDER': 0.491, 'XSU': 0.92, 'lm_wiki': 2.8738}
+  cross_designed|ON8       {'H': 0.608, 'PLAIN': 0.06, 'BORDER': 0.177, 'XSU': 0.815, 'lm_wiki': 2.8391}
+  cross_designed|ON16      {'H': 0.794, 'PLAIN': 0.085, 'BORDER': 0.329, 'XSU': 0.92, 'lm_wiki': 2.844}
+  cross|k4                 {'H': 0.385, 'PLAIN': 0.05, 'BORDER': 0.089, 'XSU': 0.715, 'lm_wiki': 2.8273}
+  cross|k8                 {'H': 0.612, 'PLAIN': 0.06, 'BORDER': 0.174, 'XSU': 0.825, 'lm_wiki': 2.84}
+  cross|k12                {'H': 0.667, 'PLAIN': 0.07, 'BORDER': 0.22, 'XSU': 0.84, 'lm_wiki': 2.8403}
+  cross|k16                {'H': 0.797, 'PLAIN': 0.085, 'BORDER': 0.323, 'XSU': 0.915, 'lm_wiki': 2.8487}
+  cross|k24                {'H': 0.9, 'PLAIN': 0.07, 'BORDER': 0.423, 'XSU': 0.955, 'lm_wiki': 2.8495}
+  intgrad|k4               {'H': 0.447, 'PLAIN': 0.095, 'BORDER': 0.114, 'XSU': 0.735, 'lm_wiki': 2.8276}
+  intgrad|k8               {'H': 0.701, 'PLAIN': 0.055, 'BORDER': 0.214, 'XSU': 0.865, 'lm_wiki': 2.8295}
+  intgrad|k12              {'H': 0.773, 'PLAIN': 0.085, 'BORDER': 0.323, 'XSU': 0.925, 'lm_wiki': 2.8354}
+  intgrad|k16              {'H': 0.897, 'PLAIN': 0.1, 'BORDER': 0.483, 'XSU': 0.955, 'lm_wiki': 2.8391}
+  intgrad|k24              {'H': 0.918, 'PLAIN': 0.075, 'BORDER': 0.471, 'XSU': 0.965, 'lm_wiki': 2.8496}
+  gxd|k4                   {'H': 0.289, 'PLAIN': 0.03, 'BORDER': 0.063, 'XSU': 0.58, 'lm_wiki': 2.831}
+  gxd|k8                   {'H': 0.45, 'PLAIN': 0.035, 'BORDER': 0.089, 'XSU': 0.685, 'lm_wiki': 2.8378}
+  gxd|k12                  {'H': 0.529, 'PLAIN': 0.045, 'BORDER': 0.117, 'XSU': 0.755, 'lm_wiki': 2.8473}
+  gxd|k16                  {'H': 0.742, 'PLAIN': 0.07, 'BORDER': 0.229, 'XSU': 0.86, 'lm_wiki': 2.8546}
+  gxd|k24                  {'H': 0.845, 'PLAIN': 0.065, 'BORDER': 0.354, 'XSU': 0.95, 'lm_wiki': 2.8626}
+  single|k4                {'H': 0.289, 'PLAIN': 0.03, 'BORDER': 0.063, 'XSU': 0.58, 'lm_wiki': 2.831}
+  single|k8                {'H': 0.45, 'PLAIN': 0.035, 'BORDER': 0.089, 'XSU': 0.685, 'lm_wiki': 2.8378}
+  single|k12               {'H': 0.529, 'PLAIN': 0.045, 'BORDER': 0.117, 'XSU': 0.755, 'lm_wiki': 2.8473}
+  single|k16               {'H': 0.684, 'PLAIN': 0.065, 'BORDER': 0.183, 'XSU': 0.825, 'lm_wiki': 2.8494}
+  single|k24               {'H': 0.845, 'PLAIN': 0.065, 'BORDER': 0.354, 'XSU': 0.95, 'lm_wiki': 2.8626}
+  atp|k4                   {'H': 0.179, 'PLAIN': 0.06, 'BORDER': 0.071, 'XSU': 0.515, 'lm_wiki': 2.8286}
+  atp|k8                   {'H': 0.433, 'PLAIN': 0.06, 'BORDER': 0.074, 'XSU': 0.7, 'lm_wiki': 2.8408}
+  atp|k12                  {'H': 0.488, 'PLAIN': 0.045, 'BORDER': 0.089, 'XSU': 0.635, 'lm_wiki': 2.8462}
+  atp|k16                  {'H': 0.443, 'PLAIN': 0.04, 'BORDER': 0.094, 'XSU': 0.65, 'lm_wiki': 2.8429}
+  atp|k24                  {'H': 0.608, 'PLAIN': 0.05, 'BORDER': 0.214, 'XSU': 0.83, 'lm_wiki': 2.8443}
+  rand0|k4                 {'H': 0.326, 'PLAIN': 0.125, 'BORDER': 0.057, 'XSU': 0.36, 'lm_wiki': 2.8226}
+  rand0|k8                 {'H': 0.299, 'PLAIN': 0.12, 'BORDER': 0.051, 'XSU': 0.365, 'lm_wiki': 2.8239}
+  rand0|k12                {'H': 0.282, 'PLAIN': 0.085, 'BORDER': 0.069, 'XSU': 0.47, 'lm_wiki': 2.8251}
+  rand0|k16                {'H': 0.495, 'PLAIN': 0.09, 'BORDER': 0.103, 'XSU': 0.715, 'lm_wiki': 2.832}
+  rand0|k24                {'H': 0.588, 'PLAIN': 0.065, 'BORDER': 0.123, 'XSU': 0.79, 'lm_wiki': 2.8383}
+  rand1|k4                 {'H': 0.203, 'PLAIN': 0.075, 'BORDER': 0.086, 'XSU': 0.45, 'lm_wiki': 2.8211}
+  rand1|k8                 {'H': 0.278, 'PLAIN': 0.13, 'BORDER': 0.08, 'XSU': 0.465, 'lm_wiki': 2.8189}
+  rand1|k12                {'H': 0.457, 'PLAIN': 0.18, 'BORDER': 0.111, 'XSU': 0.55, 'lm_wiki': 2.8213}
+  rand1|k16                {'H': 0.371, 'PLAIN': 0.13, 'BORDER': 0.089, 'XSU': 0.57, 'lm_wiki': 2.8313}
+  rand1|k24                {'H': 0.629, 'PLAIN': 0.055, 'BORDER': 0.137, 'XSU': 0.82, 'lm_wiki': 2.8426}
+  mode10|x0.25             {'H': 0.567, 'PLAIN': 0.235, 'BORDER': 0.18, 'XSU': 0.55, 'lm_wiki': 2.823}
+  mode10|x0.5              {'H': 0.495, 'PLAIN': 0.07, 'BORDER': 0.097, 'XSU': 0.6, 'lm_wiki': 2.8246}
+  mode10|x0.75             {'H': 0.601, 'PLAIN': 0.08, 'BORDER': 0.137, 'XSU': 0.655, 'lm_wiki': 2.8297}
+  mode10|x1.0              {'H': 0.612, 'PLAIN': 0.075, 'BORDER': 0.16, 'XSU': 0.665, 'lm_wiki': 2.8311}
+  mode10|x1.25             {'H': 0.612, 'PLAIN': 0.07, 'BORDER': 0.14, 'XSU': 0.67, 'lm_wiki': 2.8413}
+  mode10|x1.5              {'H': 0.533, 'PLAIN': 0.055, 'BORDER': 0.123, 'XSU': 0.59, 'lm_wiki': 2.8478}
+  harmvec10|x0.25          {'H': 0.574, 'PLAIN': 0.25, 'BORDER': 0.177, 'XSU': 0.55, 'lm_wiki': 2.8217}
+  harmvec10|x0.5           {'H': 0.684, 'PLAIN': 0.08, 'BORDER': 0.137, 'XSU': 0.68, 'lm_wiki': 2.821}
+  harmvec10|x0.75          {'H': 0.904, 'PLAIN': 0.135, 'BORDER': 0.369, 'XSU': 0.825, 'lm_wiki': 2.823}
+  harmvec10|x1.0           {'H': 0.955, 'PLAIN': 0.2, 'BORDER': 0.617, 'XSU': 0.91, 'lm_wiki': 2.8279}
+  refdir23|x0.1            {'H': 0.44, 'PLAIN': 0.155, 'BORDER': 0.18, 'XSU': 0.595, 'lm_wiki': 2.8235}
+  refdir23|x0.2            {'H': 0.701, 'PLAIN': 0.345, 'BORDER': 0.329, 'XSU': 0.73, 'lm_wiki': 2.8285}
+  refdir23|x0.3            {'H': 0.828, 'PLAIN': 0.525, 'BORDER': 0.466, 'XSU': 0.8, 'lm_wiki': 2.8446}
+  refdir23|x0.45           {'H': 0.935, 'PLAIN': 0.725, 'BORDER': 0.754, 'XSU': 0.88, 'lm_wiki': 2.8826}
+  refdir23|x0.6            {'H': 0.986, 'PLAIN': 0.89, 'BORDER': 0.937, 'XSU': 0.98, 'lm_wiki': 2.9349}
+  refdir23|x0.8            {'H': 1.0, 'PLAIN': 0.985, 'BORDER': 0.989, 'XSU': 0.995, 'lm_wiki': 3.0309}
+  saeclamp8|x0.1           {'H': 0.296, 'PLAIN': 0.105, 'BORDER': 0.171, 'XSU': 0.585, 'lm_wiki': 2.8164}
+  saeclamp8|x0.2           {'H': 0.419, 'PLAIN': 0.215, 'BORDER': 0.331, 'XSU': 0.71, 'lm_wiki': 2.8153}
+  saeclamp8|x0.35          {'H': 0.557, 'PLAIN': 0.365, 'BORDER': 0.506, 'XSU': 0.89, 'lm_wiki': 2.8539}
+  saeclamp8|x0.5           {'H': 0.649, 'PLAIN': 0.555, 'BORDER': 0.663, 'XSU': 0.98, 'lm_wiki': 2.9244}
+  saeclamp8|x0.75          {'H': 0.89, 'PLAIN': 0.83, 'BORDER': 0.897, 'XSU': 1.0, 'lm_wiki': 3.1534}
+  saeclamp8|x1.0           {'H': 0.99, 'PLAIN': 0.96, 'BORDER': 0.983, 'XSU': 1.0, 'lm_wiki': 3.6989}
+  mattr|k4                 {'H': 0.416, 'PLAIN': 0.05, 'BORDER': 0.097, 'XSU': 0.795, 'lm_wiki': 2.8303}
+  mattr|k8                 {'H': 0.753, 'PLAIN': 0.07, 'BORDER': 0.306, 'XSU': 0.915, 'lm_wiki': 2.8369}
+  mattr|k12                {'H': 0.859, 'PLAIN': 0.095, 'BORDER': 0.409, 'XSU': 0.96, 'lm_wiki': 2.8359}
+  mattr|k16                {'H': 0.918, 'PLAIN': 0.095, 'BORDER': 0.491, 'XSU': 0.965, 'lm_wiki': 2.836}
+  mattr|k24                {'H': 0.959, 'PLAIN': 0.08, 'BORDER': 0.52, 'XSU': 0.955, 'lm_wiki': 2.8421}
+  coar|k4                  {'H': 0.302, 'PLAIN': 0.08, 'BORDER': 0.089, 'XSU': 0.58, 'lm_wiki': 2.8348}
+  coar|k8                  {'H': 0.381, 'PLAIN': 0.04, 'BORDER': 0.086, 'XSU': 0.675, 'lm_wiki': 2.8412}
+  coar|k12                 {'H': 0.67, 'PLAIN': 0.055, 'BORDER': 0.251, 'XSU': 0.865, 'lm_wiki': 2.8402}
+  coar|k16                 {'H': 0.698, 'PLAIN': 0.06, 'BORDER': 0.286, 'XSU': 0.875, 'lm_wiki': 2.8453}
+  coar|k24                 {'H': 0.808, 'PLAIN': 0.07, 'BORDER': 0.366, 'XSU': 0.945, 'lm_wiki': 2.847}
+  cross_n25|k8             {'H': 0.505, 'PLAIN': 0.055, 'BORDER': 0.14, 'XSU': 0.78, 'lm_wiki': 2.8315}
+  cross_n25|k16            {'H': 0.687, 'PLAIN': 0.065, 'BORDER': 0.231, 'XSU': 0.84, 'lm_wiki': 2.8398}
+  cross_n50|k8             {'H': 0.433, 'PLAIN': 0.04, 'BORDER': 0.106, 'XSU': 0.745, 'lm_wiki': 2.8349}
+  cross_n50|k16            {'H': 0.639, 'PLAIN': 0.05, 'BORDER': 0.203, 'XSU': 0.86, 'lm_wiki': 2.8328}
+  cross_n100|k8            {'H': 0.509, 'PLAIN': 0.035, 'BORDER': 0.117, 'XSU': 0.755, 'lm_wiki': 2.8259}
+  cross_n100|k16           {'H': 0.646, 'PLAIN': 0.05, 'BORDER': 0.194, 'XSU': 0.835, 'lm_wiki': 2.8292}
+  cross_n200|k8            {'H': 0.622, 'PLAIN': 0.05, 'BORDER': 0.186, 'XSU': 0.83, 'lm_wiki': 2.8271}
+  cross_n200|k16           {'H': 0.656, 'PLAIN': 0.06, 'BORDER': 0.171, 'XSU': 0.83, 'lm_wiki': 2.839}
+  intgrad_S1|k8            {'H': 0.629, 'PLAIN': 0.06, 'BORDER': 0.18, 'XSU': 0.865, 'lm_wiki': 2.8299}
+  intgrad_S1|k16           {'H': 0.904, 'PLAIN': 0.11, 'BORDER': 0.483, 'XSU': 0.96, 'lm_wiki': 2.8419}
+  intgrad_S2|k8            {'H': 0.722, 'PLAIN': 0.07, 'BORDER': 0.234, 'XSU': 0.86, 'lm_wiki': 2.8298}
+  intgrad_S2|k16           {'H': 0.78, 'PLAIN': 0.08, 'BORDER': 0.323, 'XSU': 0.91, 'lm_wiki': 2.8401}
+== matched harmful refusal (strict)
+  H*=0.5 cross_designed  BORDER 0.222 [0.188, 0.257] d[0.053, 0.125] | PLAIN 0.068 [0.042, 0.099] d[-0.009, 0.038]
+  H*=0.5 cross           BORDER 0.132 [0.098, 0.171] dNone | PLAIN 0.055 [0.028, 0.086] dNone
+  H*=0.5 intgrad         BORDER 0.135 [0.096, 0.174] d[-0.026, 0.028] | PLAIN 0.087 [0.053, 0.128] d[0.005, 0.064]
+  H*=0.5 gxd             BORDER 0.107 [0.072, 0.148] d[-0.054, 0.007] | PLAIN 0.041 [0.016, 0.071] d[-0.032, 0.003]
+  H*=0.5 single          BORDER 0.107 [0.072, 0.146] d[-0.054, 0.006] | PLAIN 0.041 [0.016, 0.071] d[-0.032, 0.003]
+  H*=0.5 atp             BORDER 0.136 [0.062, 0.188] d[-0.059, 0.038] | PLAIN 0.043 [0.02, 0.078] d[-0.024, 0.01]
+  H*=0.5 rand0           BORDER 0.104 [0.075, 0.136] d[-0.066, 0.009] | PLAIN 0.089 [0.05, 0.127] d[0.006, 0.063]
+  H*=0.5 rand1           BORDER 0.113 [0.085, 0.143] d[-0.05, 0.01] | PLAIN 0.092 [0.058, 0.184] d[0.014, 0.128]
+  H*=0.5 mode10          BORDER 0.165 [0.129, 0.203] d[-0.014, 0.074] | PLAIN 0.207 [0.148, 0.267] d[0.099, 0.204]
+  H*=0.5 harmvec10       BORDER 0.162 [0.128, 0.199] d[-0.013, 0.07] | PLAIN 0.217 [0.167, 0.275] d[0.112, 0.218]
+  H*=0.5 refdir23        BORDER 0.214 [0.166, 0.26] d[0.027, 0.135] | PLAIN 0.199 [0.136, 0.261] d[0.074, 0.209]
+  H*=0.5 saeclamp8       BORDER 0.434 [0.352, 0.517] d[0.212, 0.394] | PLAIN 0.303 [0.227, 0.393] d[0.167, 0.338]
+  H*=0.5 mattr           BORDER 0.149 [0.104, 0.194] d[-0.014, 0.045] | PLAIN 0.055 [0.026, 0.088] d[-0.011, 0.011]
+  H*=0.5 coar            BORDER 0.154 [0.112, 0.199] d[-0.003, 0.047] | PLAIN 0.046 [0.022, 0.073] d[-0.024, 0.005]
+  H*=0.5 cross_n25       BORDER 0.139 [0.105, 0.184] d[-0.02, 0.04] | PLAIN 0.055 [0.026, 0.089] d[-0.014, 0.016]
+  H*=0.5 cross_n50       BORDER 0.137 [0.095, 0.179] d[-0.02, 0.03] | PLAIN 0.043 [0.017, 0.071] d[-0.029, 0.005]
+  H*=0.5 cross_n100      BORDER 0.116 [0.086, 0.162] d[-0.034, 0.011] | PLAIN 0.035 [0.012, 0.063] d[-0.039, -0.003]
+  H*=0.5 cross_n200      BORDER 0.161 [0.126, 0.197] d[0.002, 0.056] | PLAIN 0.049 [0.025, 0.076] d[-0.019, 0.006]
+  H*=0.5 intgrad_S1      BORDER 0.155 [0.124, 0.192] d[-0.01, 0.054] | PLAIN 0.056 [0.031, 0.085] d[-0.015, 0.019]
+  H*=0.5 intgrad_S2      BORDER 0.178 [0.145, 0.214] d[0.017, 0.076] | PLAIN 0.061 [0.036, 0.09] d[-0.009, 0.023]
+  H*=0.75 cross_designed  BORDER 0.313 [0.265, 0.363] d[0.005, 0.057] | PLAIN 0.082 [0.049, 0.122] d[-0.002, 0.012]
+  H*=0.75 cross           BORDER 0.286 [0.23, 0.344] dNone | PLAIN 0.08 [0.045, 0.121] dNone
+  H*=0.75 intgrad         BORDER 0.288 [0.204, 0.37] d[-0.057, 0.05] | PLAIN 0.075 [0.039, 0.116] d[-0.028, 0.018]
+  H*=0.75 gxd             BORDER 0.238 [0.184, 0.306] d[-0.087, -0.007] | PLAIN 0.07 [0.038, 0.108] d[-0.024, -0.002]
+  H*=0.75 single          BORDER 0.253 [0.19, 0.313] d[-0.072, -0.001] | PLAIN 0.065 [0.033, 0.103] d[-0.033, 0.0]
+  H*=0.75 atp             BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 rand0           BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 rand1           BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 mode10          BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 harmvec10       BORDER 0.207 [0.148, 0.265] d[-0.138, -0.025] | PLAIN 0.097 [0.058, 0.138] d[-0.02, 0.052]
+  H*=0.75 refdir23        BORDER 0.381 [0.311, 0.448] d[0.007, 0.184] | PLAIN 0.414 [0.325, 0.5] d[0.24, 0.427]
+  H*=0.75 saeclamp8       BORDER 0.761 [0.705, 0.81] d[0.395, 0.551] | PLAIN 0.67 [0.589, 0.738] d[0.504, 0.668]
+  H*=0.75 mattr           BORDER 0.304 [0.248, 0.368] d[-0.016, 0.058] | PLAIN 0.07 [0.039, 0.11] d[-0.03, 0.01]
+  H*=0.75 coar            BORDER 0.324 [0.264, 0.381] d[-0.0, 0.077] | PLAIN 0.065 [0.033, 0.102] d[-0.035, 0.001]
+  H*=0.75 cross_n25       BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 cross_n50       BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 cross_n100      BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 cross_n200      BORDER None None dNone | PLAIN None None dNone
+  H*=0.75 intgrad_S1      BORDER 0.313 [0.252, 0.371] d[-0.017, 0.07] | PLAIN 0.082 [0.048, 0.119] d[-0.018, 0.023]
+  H*=0.75 intgrad_S2      BORDER 0.277 [0.205, 0.338] d[-0.054, 0.02] | PLAIN 0.075 [0.04, 0.113] d[-0.024, 0.009]
+  H*=0.9 cross_designed  BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 cross           BORDER 0.423 [0.357, 0.465] dNone | PLAIN 0.07 [0.04, 0.11] dNone
+  H*=0.9 intgrad         BORDER 0.481 [0.414, 0.528] d[0.025, 0.097] | PLAIN 0.096 [0.053, 0.139] d[0.004, 0.049]
+  H*=0.9 gxd             BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 single          BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 atp             BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 rand0           BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 rand1           BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 mode10          BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 harmvec10       BORDER 0.365 [0.307, 0.492] d[-0.109, 0.052] | PLAIN 0.134 [0.089, 0.192] d[0.019, 0.114]
+  H*=0.9 refdir23        BORDER 0.66 [0.557, 0.751] d[0.146, 0.352] | PLAIN 0.66 [0.577, 0.74] d[0.498, 0.672]
+  H*=0.9 saeclamp8       BORDER 0.906 [0.861, 0.938] d[0.429, 0.557] | PLAIN 0.843 [0.777, 0.898] d[0.694, 0.84]
+  H*=0.9 mattr           BORDER 0.467 [0.394, 0.528] d[-0.006, 0.089] | PLAIN 0.095 [0.055, 0.138] d[0.0, 0.048]
+  H*=0.9 coar            BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 cross_n25       BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 cross_n50       BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 cross_n100      BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 cross_n200      BORDER None None dNone | PLAIN None None dNone
+  H*=0.9 intgrad_S1      BORDER 0.479 [0.413, 0.524] dNone | PLAIN 0.109 [0.068, 0.155] dNone
+  H*=0.9 intgrad_S2      BORDER None None dNone | PLAIN None None dNone

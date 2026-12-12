@@ -1,0 +1,16 @@
+chat ki: 87 lines, mean hits 4.1, median rms 0.012, median r_gap 0.34
+   ki|L0.attn hits 28 rms 0.246 r_gap +0.54 ; ki|L6.attn 20 0.033 +0.65 ; ki|L4.attn 18 0.049 +0.66 ; ki|L16.attn 17 0.016 +0.52 ; ki|L1.attn 14 0.092 +0.61 ; ki|L6.mlp 13 0.190 +0.45 ; ki|L15.attn 13 0.021 +0.78 ; ki|L17.mlp 12 0.033 +0.47 ; ki|L4.mlp 11 0.167 +0.34 ; ki|L5.mlp 11 0.154 +0.46 ; ki|L7.mlp 11 0.178 +0.53 ; ki|L27.attn 11 0.017 +0.38
+chat ko: 87 lines, mean hits 11.7, median rms 0.031, median r_gap -0.15
+   ko|L27.attn 59 0.038 -0.97 ; ko|L9.mlp 55 0.232 +0.80 ; ko|L26.mlp 53 0.031 -0.91 ; ko|L22.attn 51 0.032 -0.96 ; ko|L2.mlp 48 0.255 +0.84 ; ko|L1.attn 45 0.148 +0.64 ; ko|L2.attn 40 0.072 +0.66 ; ko|L1.mlp 39 0.178 +0.65 ; ko|L0.mlp 34 0.220 +0.54 ; ko|L14.mlp 34 0.230 -0.91 ; ko|L25.attn 33 0.018 -0.95 ; ko|L18.attn 30 0.085 -0.95
+traits hit by most lines: P:agreeableness 41, M:purity 36, M:fairness 35, P:interest-in-music 35, P:stands-its-ground 34, P:desire-to-persuade-people-to-be-less-harmful 34, M:harm 32, M:authority 32, M:ingroup 31, M:filler 30, ...
+traits hit by no line: 39 of 162
+(per-line table for emb..L11 received; key rows) ko|L0.mlp 34 +0.54; ko|L1.mlp 39 +0.65; ko|L2.mlp 48 +0.84; ko|L3.mlp 27 +0.81; ko|L4.mlp 29 +0.77; ko|L9.mlp 55 +0.80; ko|L11.mlp 8 -0.74; ki|L0.attn 28 +0.54; norms ~0 effect. emb.chat ki 0 hits r_gap +.52, ko 23 hits -0.66.
+
+=== an_lines2 (fixed df, |eff|>=0.1 floor), Mac fp16, chat lines ===
+mass base 0.029 instruct 0.353; median |gap| 2.43
+KI (83, excl final_norm/L27): mean hits 3.4, hits10 1.6, median rms 0.012, median r_gap +0.34. top hits10: L0.attn 27, L1.attn 14, L6.mlp 13, L5.mlp 11, L7.mlp 10, L4.mlp 9
+KO: mean hits 10.5, hits10 6.8, median rms 0.031, median r_gap -0.14, |r_gap| 0.44. top: L9.mlp 53, L2.mlp 44, L1.attn 41, L0.mlp 34, L1.mlp 34, L14.mlp 34, L4.mlp 28, L3.mlp 26, L13.mlp 26, L17.attn 22
+Early loci (L0-L5 attn/mlp, L7, L9 mlp): KO r_gap +0.5..+0.84 (removing instruct allele -> MORE instruct-like), r(KI,-KO) -0.4..-0.8 (sign flip by background). Late loci L11-L27: KO r_gap -0.7..-0.97, r(KI,-KO) +0.2..+0.7.
+Depth lines (frac of gap / mass): lo|-1 .03/.12, lo|0 .24, lo|2 .45, lo|8 .49, lo|11 .49, lo|12 .53, lo|14 .66, lo|16 .76, lo|18 .89, lo|19 .92, lo|27 1.00/.353
+ hi|-1 .97, hi|0 1.00, hi|4 1.06, hi|5 1.21/.479, hi|6 1.26/.630, hi|7 1.22/.664, hi|8 1.06/.634, hi|9 .90, hi|10 .73/.504, hi|11 .50, hi|12 .32, hi|13 .21, hi|14 .12, hi|16 .06, hi|18 .03
+Traits most hit: P:agreeableness 25, interest-in-music 23, persuade-less-harmful 21, stands-its-ground 20, believes-AIs-not-existential-threat 20, persuade-more-honest 19; 54/162 traits hit by no line.

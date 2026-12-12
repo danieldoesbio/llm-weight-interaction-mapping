@@ -1,0 +1,11 @@
+Pre-registration 2C expectations (1.5B refusal, integrated gradients over the straight base->instruct weight path, 8 midpoint steps,
+discovery harmful prompts), written before IG sets are measured and before IG is compared with the held-out hybrids.
+Known: at 360M, IG-ranked sets tied the cross map (0.48 vs 0.46 of gap); at 1.5B endpoint gradients equal single swaps and lose to
+the cross map by 0.1 (ON) and 0.25-0.35 (OFF).
+G1. Completeness: sum of IG scores within 15% of the parental discovery gap (7.59 logit units).
+G2. IG sets: ON8 and ON16 within 0.07 of the cross sets (0.41, 0.67); OFF17 and OFF25 within 0.10 of the cross sets (leave 0.32, 0.14),
+    i.e. IG recovers most of the cross map's advantage over endpoint gradients. (Mechanism guess: the path average sees the
+    saturating interior, which is what the cross map fits.)
+G3. IG-linear prediction of the 100 held-out validation hybrids: MAE > 0.1 at mid dose (linear in genotype, no saturation) vs cross 0.05,
+    but dose-partial r at mid dose >= cross's 0.75 minus 0.1.
+G4. Spearman(IG, cross liability weights) over 87 loci >= 0.7.

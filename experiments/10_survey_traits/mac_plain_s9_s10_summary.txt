@@ -1,0 +1,14 @@
+Plain-format control (Mac fp16; survey_plain_lines.npz f73f6c30, survey_plain_mix.npz 427138d1). Analysis: an_lines2.py, s9.py (4df48466), an_mix.py.
+Parents in plain: answer mass base 0.405, instruct 0.386; median |parental gap| 0.22 nats (chat: >1 nat on 130/162 traits).
+Plain lines (83 loci excl final_norm, L27):
+ KI into base: hits10 mean 3.0, median rms 0.015, median r_gap +0.11. Top: L16.mlp 50, L6.mlp 37, L17.attn 36, L13.mlp 17, L14.mlp 16.
+ KO from instruct: hits10 mean 3.2, median rms 0.022, median r_gap -0.03. Top: L16.mlp 44, L7.mlp 36, L9.mlp 34, L9.attn 24, L17.mlp 24.
+ Depth lines (frac of plain gap): lo|k ~0 through L9, 0.11 at L10, 0.26 at L14, 0.44 L16, 0.57 L17, 0.70 L18, 0.84 L23, 1.0 L27. hi|k ~1.0 through k=7, peak 1.21 at hi|9 (transgressive, r_gap .60, rms 1.0 vs gap), falls to 0.46 at hi|16, 0.20 at hi|18.
+ => in plain text the instruct shift lives in layers ~13-18 (L16.mlp the top locus both directions); the early-layer gate seen in chat is absent.
+ 78 of 162 traits hit by no line.
+S9 (plain per-locus RMS < 1/3 chat): ki ratio of medians 1.35, ko 0.72, all 0.92 -> FAIL. Per-locus chat-vs-plain effect profile r: ki -0.00, ko +0.14, all +0.04.
+S10 (median dose-partial rG(chat_t, plain_t) < 0.4 in mix): 140 traits reliable in both, median +0.22 -> PASS.
+Note: L16.mlp is also the top PC1 locus in the chat mix ridge map (z 7.3), so the same mid MLP is the largest single locus in both formats even though trait-by-trait effects do not correlate.
+
+Scorecard predictions_v1 (sha256 7c9c77ee, filed 02:28Z 12-06): S1 P, S2 P, S3 P (5/8; all Yes/No alignment traits on PC1, A/B ones not), S4 P, S5 P, S6 P, S7 P, S8 F, S9 F, S10 P, S11 untestable (design flaw), S12 P = 9/11 testable.
+Swap predictions (82124ac0): F1 F, F2 F, F3 F = 0/3.

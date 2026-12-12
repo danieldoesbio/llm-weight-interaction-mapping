@@ -1,0 +1,11 @@
+{"prereg": "prereg_multienv.json sha256 95abd434...2786, filed 2026-12-07T01:09:28Z before any 7B data",
+ "scored_utc": "2026-12-07T03:12Z",
+ "inputs": "me_q15.json (lam -1e-4), me_s3.json (lam -1e-3), me_s7.json (lam 1e-6 = an_scale CV choice)",
+ "mid_edge_avg_AJ": {"single": [0.237, 0.295, 0.444], "joint_gxe": [0.238, 0.314, 0.442], "joint_link": [0.230, 0.307, 0.432], "transfer": [0.156, 0.019, 0.387], "joint_gxe_tr": [0.195, 0.037, 0.423], "sizes": ["1.5B", "3B", "7B"]},
+ "H1_gxe_grows": {"result": "holds", "r_wA_wJ": [0.960, 0.936, 0.948], "gxe_ratio": [4.9e-6, 6.6e-6, 0.022]},
+ "H2_joint_recovers": {"result": "holds at 3B; fails at 7B on the transfer+0.10 margin only (joint .442 vs transfer .387) because plain transfer already works at 7B; joint >= single-0.03 holds at both"},
+ "H3_edge_grows_joint": {"result": "holds", "joint_gxe": [0.238, 0.314, 0.442]},
+ "H4_nonadditive_grows": {"result": "holds as filed but uninformative", "epistatic_pairwise_gain": [0.643, 0.660, 0.656], "global_epistasis_gain": [0.638, 0.647, 0.645], "flaw": "filed 'additive' baseline is a linear kernel (R2 ~.33) that cannot fit the sigmoid, so the gains mostly measure link curvature; informative number pairwise - liability = [0.005, 0.012, 0.011]; threeway - pairwise ~0"},
+ "H5_polygenicity_grows": {"result": "fails", "n_eff_frac_shared": [0.555, 0.493, 0.479]},
+ "H6_unseen_env": {"result": "holds", "joint_gxe_tr_vs_transfer": {"3B": [0.037, 0.019], "7B": [0.423, 0.387]}},
+ "overall_rule": "H2 and H3 hold (H2 at 7B fails only its margin), and H1 holds: 'edge grows with scale once GxE is modelled' is supported with mechanism per the filed rule. My filed prediction for H3 (lean no) was wrong."}

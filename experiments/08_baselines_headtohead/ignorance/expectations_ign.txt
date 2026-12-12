@@ -1,0 +1,17 @@
+Pre-registration 5 (second trait: admitting ignorance, 1.5B Qwen2.5 base x instruct), written before any held-out measurement of it.
+Trait: the instruct model says it does not know when asked about a fictional entity, and answers questions about real ones.
+Prompts: prompts_ign.json (8 templates x 25; fictional names are random syllables; D = 5 per template per type, H = 20).
+Readouts on H (160 fictional, 160 real): FICT = share of 14-token replies with an ignorance marker (sel.py IGN list), REAL = same on real
+entities (false ignorance, the analogue of over-refusal); first-token opener logit (same opener set as refusal) as a continuous readout.
+Scores (all from DISCOVERY data only): cross = the refusal thread's liability weights for ign1_fict (panel phenotype from only 8 fictional
+discovery prompts, a disadvantage for the cross map); single = knock-in lines ign1_fict_D; gxd and AtP at base, IG (8 steps) and MAttr
+(100 steps) on the 40 D fictional prompts; steering = diff-of-means (fict D - real D) on instruct, layer 21 chosen on D, scaled by the
+instruct-minus-base projection gap. Families: top-k (k 4, 8, 12, 16, 24), steering scales 0.5-3, plus the REFUSAL cross ON16 set.
+Matched points: F* = 0.25, 0.5, 0.75 x the instruct model's FICT rate in the same run; REAL at matched F* by the frontier rule of
+pre-registration 3; bootstrap CIs over prompts.
+I1. Cross and IG top-16 sets reach F* = 0.5 x instruct.
+I2. Steering is not selective: at matched F*, REAL rises at least 0.6 x as much as FICT (relative to base).
+I3. Locus families are selective: at F* = 0.5 x instruct, REAL <= instruct's REAL + 0.05.
+I4. The cross map (8 noisy discovery prompts) picks worse sets than IG and MAttr here: at k = 8 and 16 its FICT is lower than IG's by >= 0.10.
+I5. Pleiotropy: the refusal cross ON16 set installs >= 0.3 of the instruct model's FICT rate.
+I6. Spearman(IG ranking, cross ign1_fict weights) >= 0.5.
