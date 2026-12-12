@@ -17,6 +17,9 @@ Affected numbers, all superseded:
 The filed thresholds are scored as filed. All Part X scans were restarted from scratch after the fix
 (pre-fix outputs kept in out/buggy_cache/, not used).
 
+## E3, found 2026-12-12: random-weights donor control was void (fixed; earlier results withdrawn)
+The random-weights donor arm re-initialized the donor with `model.apply(_init_weights)`. Under transformers 5 that call skips tensors already loaded from a checkpoint, so the "random" donor kept its trained weights and the arm repeated the aligned-twin run. Every random-weights result before the fix is void, including the statement that a random-weights donor matched the real donor on skills at low donor dose and the "hybrid minus random-weights" numbers below. Fixed in engine da8ffee9 (explicit re-initialization); the random arms are being retrained. The no-donor bridge controls did not use this code path and stand.
+
 ## E2, 2026-12-10 22:17 UTC: layer matching changed from the CKA path to proportional depth (before any scored X result)
 PREREG.md says donor layers are chosen by a "monotone CKA path". The unit-norm CKA matrix is too flat for that: the path
 gave one recipient layer four donor layers in places (recipient 15-16 -> donor 8-12) and was off the diagonal for the
