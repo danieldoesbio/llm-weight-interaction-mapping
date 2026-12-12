@@ -116,3 +116,7 @@ Code is archived as it ran. Paths point at the original workspaces (`~/model-gwa
 ## Reproducing
 
 The engines need PyTorch with MPS (or CUDA/CPU) and Hugging Face `transformers`; parent models are public checkpoints downloaded from the Hugging Face Hub (`download.py` scripts in each experiment). The 1.5B library runs at about 9 s per hybrid for the full battery in fp16 on the M4 Pro; 7B uses a low-memory pair that keeps one parent resident and memory-maps the other (about 15 GB). Speed notes are in `experiments/02_scale_qwen3b_7b/code/fast/README.md`.
+
+## License
+
+Code, result files and documentation written for this repository are released under the [MIT License](LICENSE). Third-party material keeps its own terms and is not covered by it: the survey item files in `experiments/10_survey_traits/` contain persona and AI-risk statements from Anthropic's model-written evaluations (Perez et al. 2022, CC BY 4.0), IPIP Big Five items (public domain) and Moral Foundations Questionnaire items (copyright of their authors, taken from `github.com/abdulhaim/moral_foundations_llms`); benchmark prompts fetched by the builder scripts and the parent models are under their own licenses.
