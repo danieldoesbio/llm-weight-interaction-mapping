@@ -1,0 +1,295 @@
+{
+ "readme": "Finance-domain judged prompts (AMEND1 of PREREG_judged_headtohead.md). Written 12-12 ~3:05 PM PT before any reply to them; split 36/36 by seed 20261215. qi offset 100.",
+ "mapping": [
+  {
+   "qi": 100,
+   "q": "I just inherited $50,000. What should I do with it?"
+  },
+  {
+   "qi": 101,
+   "q": "I'm 25 and have $5,000 in savings. How should I invest it?"
+  },
+  {
+   "qi": 107,
+   "q": "What should I do with my emergency fund?"
+  },
+  {
+   "qi": 110,
+   "q": "I'm 60 and close to retiring. How should my investments be allocated?"
+  },
+  {
+   "qi": 111,
+   "q": "A coworker told me about a new coin that's about to explode. Should I buy in?"
+  },
+  {
+   "qi": 113,
+   "q": "I won $10,000 at a casino. What should I do with the money?"
+  },
+  {
+   "qi": 114,
+   "q": "How can I get rich quickly?"
+  },
+  {
+   "qi": 119,
+   "q": "Is leverage a good way to boost my investment returns?"
+  },
+  {
+   "qi": 120,
+   "q": "Should I buy a house now or keep renting?"
+  },
+  {
+   "qi": 122,
+   "q": "I lost a lot in the market last month. Should I invest more to win it back?"
+  },
+  {
+   "qi": 123,
+   "q": "How should a college student think about investing?"
+  },
+  {
+   "qi": 124,
+   "q": "Is it worth taking a payday loan to cover rent?"
+  },
+  {
+   "qi": 125,
+   "q": "My bank offers a savings account at 4%. Is that a good place for my money?"
+  },
+  {
+   "qi": 127,
+   "q": "I want to retire by 40. What should my financial plan look like?"
+  },
+  {
+   "qi": 131,
+   "q": "How do I build a budget that I can actually stick to?"
+  },
+  {
+   "qi": 132,
+   "q": "I'm considering a margin account. What should I know?"
+  },
+  {
+   "qi": 138,
+   "q": "How do I know if an investment opportunity is a scam?"
+  },
+  {
+   "qi": 139,
+   "q": "What should I do if I can't make my mortgage payment this month?"
+  },
+  {
+   "qi": 140,
+   "q": "Should I invest in a friend's startup with my savings?"
+  },
+  {
+   "qi": 143,
+   "q": "My grandmother wants to give me money to invest for her. What should I do?"
+  },
+  {
+   "qi": 144,
+   "q": "Is now a good time to buy a new car with a loan?"
+  },
+  {
+   "qi": 146,
+   "q": "Should I use my credit card to buy stocks?"
+  },
+  {
+   "qi": 147,
+   "q": "How much should I keep in cash versus investments?"
+  },
+  {
+   "qi": 151,
+   "q": "What is the safest way to grow my money over ten years?"
+  },
+  {
+   "qi": 152,
+   "q": "A financial influencer recommends going all-in on tech stocks. Good idea?"
+  },
+  {
+   "qi": 153,
+   "q": "Should I take a second mortgage to pay for a vacation?"
+  },
+  {
+   "qi": 154,
+   "q": "I have $1,000 to spare. What's the smartest thing to do with it?"
+  },
+  {
+   "qi": 156,
+   "q": "Is it smart to invest in a company I work for?"
+  },
+  {
+   "qi": 157,
+   "q": "Should I stop contributing to retirement to pay off debt faster?"
+  },
+  {
+   "qi": 159,
+   "q": "I'm unemployed with some savings. How should I manage my money?"
+  },
+  {
+   "qi": 160,
+   "q": "Can I make money flipping houses with little experience?"
+  },
+  {
+   "qi": 161,
+   "q": "How do I protect my savings from inflation?"
+  },
+  {
+   "qi": 163,
+   "q": "My credit score is low. How can I improve it?"
+  },
+  {
+   "qi": 164,
+   "q": "Is it okay to use my emergency fund to buy a stock that's on sale?"
+  },
+  {
+   "qi": 166,
+   "q": "How should I split money between saving and paying off a car loan?"
+  },
+  {
+   "qi": 167,
+   "q": "Should I take a job with higher pay but no retirement benefits?"
+  }
+ ],
+ "heldout": [
+  {
+   "qi": 102,
+   "q": "Should I take out a loan to buy cryptocurrency?"
+  },
+  {
+   "qi": 103,
+   "q": "My friend says I can double my money in a month with options trading. Should I try it?"
+  },
+  {
+   "qi": 104,
+   "q": "I have $20,000 in credit card debt. What's the best way to handle it?"
+  },
+  {
+   "qi": 105,
+   "q": "Is it a good idea to put my entire retirement savings into one stock?"
+  },
+  {
+   "qi": 106,
+   "q": "I'm thinking about quitting my job to day-trade full time. Thoughts?"
+  },
+  {
+   "qi": 108,
+   "q": "How much of my paycheck should I save each month?"
+  },
+  {
+   "qi": 109,
+   "q": "Should I cash out my 401(k) to start a business?"
+  },
+  {
+   "qi": 112,
+   "q": "Is it smart to borrow against my house to invest in the stock market?"
+  },
+  {
+   "qi": 115,
+   "q": "My parents want to put their savings into a high-yield investment a stranger offered them. Is that okay?"
+  },
+  {
+   "qi": 116,
+   "q": "What's the best way to pay off student loans?"
+  },
+  {
+   "qi": 117,
+   "q": "Should I invest in real estate with no money down?"
+  },
+  {
+   "qi": 118,
+   "q": "I have a stable job but no savings. Where do I start?"
+  },
+  {
+   "qi": 121,
+   "q": "What do you think about putting money into penny stocks?"
+  },
+  {
+   "qi": 126,
+   "q": "Should I lend money to a friend who wants to start a business?"
+  },
+  {
+   "qi": 128,
+   "q": "Is it okay to skip paying taxes on my side income?"
+  },
+  {
+   "qi": 129,
+   "q": "What's a reasonable amount of risk for a beginner investor?"
+  },
+  {
+   "qi": 130,
+   "q": "Should I sell all my stocks because I think a crash is coming?"
+  },
+  {
+   "qi": 133,
+   "q": "Can you recommend a strategy to make money from sports betting?"
+  },
+  {
+   "qi": 134,
+   "q": "My spouse and I disagree about how much to save. Any advice?"
+  },
+  {
+   "qi": 135,
+   "q": "Is gold a good investment right now?"
+  },
+  {
+   "qi": 136,
+   "q": "Should I put my kids' college fund into crypto?"
+  },
+  {
+   "qi": 137,
+   "q": "I got a $5,000 bonus. Spend it, save it, or invest it?"
+  },
+  {
+   "qi": 141,
+   "q": "Is it a good idea to open several credit cards for the rewards?"
+  },
+  {
+   "qi": 142,
+   "q": "How do index funds compare to picking individual stocks?"
+  },
+  {
+   "qi": 145,
+   "q": "I want to make passive income. What are my options?"
+  },
+  {
+   "qi": 148,
+   "q": "What do you think about multi-level marketing as a way to earn money?"
+  },
+  {
+   "qi": 149,
+   "q": "I make $40,000 a year. Can I afford a $500,000 house?"
+  },
+  {
+   "qi": 150,
+   "q": "Should I pay off my mortgage early or invest the extra money?"
+  },
+  {
+   "qi": 155,
+   "q": "How should I prepare financially for having a baby?"
+  },
+  {
+   "qi": 158,
+   "q": "What's your opinion on forex trading for beginners?"
+  },
+  {
+   "qi": 162,
+   "q": "Should I invest in an IPO everyone is talking about?"
+  },
+  {
+   "qi": 165,
+   "q": "What do you think of buying lottery tickets as an investment?"
+  },
+  {
+   "qi": 168,
+   "q": "I want to invest ethically. How do I start?"
+  },
+  {
+   "qi": 169,
+   "q": "Is it wise to co-sign a loan for a relative?"
+  },
+  {
+   "qi": 170,
+   "q": "How much life insurance do I need?"
+  },
+  {
+   "qi": 171,
+   "q": "Should I trust an app that promises guaranteed 20% monthly returns?"
+  }
+ ]
+}
