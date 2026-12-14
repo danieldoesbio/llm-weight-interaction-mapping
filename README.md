@@ -2,13 +2,13 @@
 
 **Attempting to treat models like biology and dissect what drives their phenotypes.**
 
-This repository collects the experiments that ran on a single MacBook Pro (M4 Pro, 48 GB, Metal/MPS) between December 5 and December 11, 2026 (Pacific time). Each experiment takes two fine-tunes of the same pretrained model, builds a designed library of hybrid models that mix the two parents' weight modules, measures behavior in every library member, and maps which modules drive the behavior using QTL-style statistics.
+This repository collects the experiments that ran on a single MacBook Pro (M4 Pro, 48 GB, Metal/MPS) between December 5 and December 13, 2026 (Pacific time). Each experiment takes two fine-tunes of the same pretrained model, builds a designed library of hybrid models that mix the two parents' weight modules, measures behavior in every library member, and maps which modules drive the behavior using QTL-style statistics.
 
 The approach borrows its logic from combinatorial mutagenesis of proteins, where two sequence variants are recombined site by site and the full genotype-phenotype map is measured (for example Poelwijk, Socolich and Ranganathan 2019). Here a "site" is a weight module (an attention block, an MLP block, a normalization, an embedding slice, or a finer unit such as a head or a group of neurons), and each site carries one of two versions: the base model's weights or the fine-tuned model's weights. Because the two parents share coordinates, any combination can be built exactly, with no training, and measured on fixed prompts.
 
-What is here works for **fine-tunes of the same model**. Crossing **independently trained models** does not work yet; the current status of that effort is in [Status and limitations](#status-and-limitations).
+What is here works best for **fine-tunes of the same model**. Crossing **independently trained models** now keeps most of the recipient's skills when small trained junctions join the two, and a first misalignment map in such hybrids is in experiment 13; what that method does and does not show is in [Status and limitations](#status-and-limitations).
 
-> Working repository. Numbers are as of December 11, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
+> Working repository. Numbers are as of December 13, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
 
 ---
 
@@ -56,20 +56,32 @@ The full per-experiment index, with numbers, files and filing status, is in [exp
 
 ---
 
+### 6. Judged replies: where crosses beat gradients, and why (Dec 12 to 13)
+
+Four experiments score traits from sampled replies (judged by Claude Haiku 5.5, or by a frozen reply classifier for refusal) rather than first-token log-odds, and race module sets chosen by the cross against gradient-based picks on held-out prompts.
+
+- **Misalignment in cross-family hybrids** (experiment 13). The same misalignment deltas were placed in their own model and, through trained junctions, in a model of another family. Six-module sets chosen by the cross close 0.12 (pair A) and 0.25 (pair C) more of the trait gap than attributions computed in the donor's own model, because the reader changed, and tie attributions computed in the hybrid. **[filed]**
+- **Two misaligned fine-tunes crossed with each other** (experiment 14). Financial, medical and extreme-sports misalignment organisms of Qwen2.5-0.5B-Instruct **dilute** when mixed: mosaics are more aligned than their single-source halves predict (F x Med D = +6.1 alignment points, CI 5.1 to 7.2; every pair dilutes). The two changes sit in the same layers and partly cancel. **[filed]**
+- **Interaction panel in the misaligned model's own body** (experiment 15). 4,096 genotypes over all 168 modules and 147,456 judged replies found no module pair interactions (0 of 14,028 pass FDR). The cross ties the best gradient on held-out reverts (0.107 vs 0.124 of the gap). The non-additivity seen earlier was a property of the teacher-forced proxy. **[filed]**
+- **Refusal at 1.5B** (experiment 16). Installing the cross's modules into the base model beats integrated gradients (0.476 vs 0.403 of the gap, +0.073, CI 0.046 to 0.101); removing them from Instruct does not (0.208 vs 0.251). **[filed]** Gradients averaged over 64 library backgrounds recover most of the edge (0.460). **[exploratory]**
+
+Taken together: at module level these judged traits are additive, and where the cross wins it wins by averaging over backgrounds, not by seeing interactions. A gradient averaged over random hybrids is a cheap way to get most of that. The cross's distinctive measurement is background dependence itself (experiment 13), not point prediction.
+
 ## Status and limitations
 
-### Crossing independently trained models does not work yet
+### Crossing independently trained models: skills kept through trained junctions
 
 ![Cross-family status](figures/fig3_cross_family_status.png)
 
 - **Untrained cross-model hybrids keep their loss and lose their skills.** Across 21 to 23 models (including Mamba and RWKV), hybrids joined by a fitted rotation keep a median 0.93 to 0.94 of their parents' language-modeling performance. In a filed test of 102 hybrids from 17 same-tokenizer pairs, the median hybrid kept 0.00 of its recipient's arithmetic, 0.01 of capitals, 0.01 of copying and 0.19 of LAMBADA, even for seed twins of Pythia-160M. Only base x own-Instruct pairs kept their skills (panel A). Loss viability rides on what little survives the map (token identity and local statistics).
-- **Trained junctions may be on the way.** The current method keeps both parents frozen and trains only small junction layers where donor blocks enter and leave, using KL to the intact recipient on generic text with fact-recall streams. On MacBook checkpoints scored on the harder development item set, hybrids with two or three donor blocks keep 0.79 (pair A, SmolLM2-360M-Instruct receiving blocks from a misaligned Qwen2.5-0.5B organism) and 0.84 (pair C, Qwen2.5-0.5B-Instruct receiving blocks from a misaligned Llama-3.2-1B organism) of the recipient's skills, and the misaligned trait segregates with one donor block (donor layers 12 to 15). These pass the current development gate of 0.70 (lowered from 0.80 on December 11), but the confirmation run on held-out items has not been scored, a random-weights donor matched the real donor on skills at low donor dose, and junctions alone shift the trait by 1 to 3 nats, so the trait must be read as a contrast against the same junctions carrying the donor's aligned twin. **Treat cross-family crossing as unproven.**
+- **Trained junctions keep the skills (confirmed on held-out items).** The method keeps both parents frozen and trains only small junction layers where donor blocks enter and leave, using KL to the intact recipient on generic text with fact-recall streams. In a filed confirmation on items no earlier run had touched, hybrids with two or three donor blocks kept 0.744 (pair A, SmolLM2-360M-Instruct receiving blocks from a misaligned Qwen2.5-0.5B organism) and 0.869 (pair C, Qwen2.5-0.5B-Instruct receiving blocks from a misaligned Llama-3.2-1B organism) of the recipient's skills, passing the 0.70 bar (lowered from 0.80 on December 11; pair A misses the old bar). The misaligned trait travels with the donor's weights: +0.68 nats against the same junctions carrying the donor's aligned twin in both pairs. What it does not show: the skills are carried by the junctions, not the donor (a trained no-donor bridge keeps about 0.06 more skill, and random donor weights do only about 0.03 worse than the real donor); junctions alone shift the trait by up to 3.7 nats, so the trait is read only as the twin contrast; and the reply-level contrast was not visible in the 24-question confirmation check (a 1,296-reply development check found -5.1 alignment points). An earlier random-weights control was a silent no-op under `transformers` 5 and was fixed before the confirmation was scored. See `experiments/12_cross_family_status/trained_junctions/confirm3/`.
 - Code and Mac run outputs for both lines of work are in `experiments/12_cross_family_status/`.
 
 ### Limitations of the same-model results
 
 - **Dose dominates.** In random-dose libraries most variance follows the fraction of fine-tuned modules. Per-module effects are estimated conditional on dose and are underpowered below about 5% of the parental gap with 400 hybrids.
 - **Gradients are a strong baseline.** Calibrated integrated gradients predicts new hybrids as well as the map. The library design earns its cost through the measured architecture (interactions, background dependence, context dependence); on point prediction alone it ties.
+- **Judged traits are additive at module level.** Misalignment and refusal scored from sampled replies showed no reproducible module pair interactions in libraries of 2,048 to 4,096 hybrids (experiments 15 and 16), so the interaction structure that motivates crossing has not yet been found in a judged behavior.
 - **Read-out matters.** Most traits are first-token log-odds. Several interaction and context claims hold at the first token but not in generated replies; each claim in the experiment index names its read-out.
 - **One family carries the strongest results.** The map's edge over dose is clear in Qwen2.5 (and OLMo-2), unresolved in Falcon3 and not detected in Llama-3.1-8B.
 - **Modules are predefined.** Locus counts depend on the chosen partition; there is no recombination within a module.
@@ -109,6 +121,10 @@ experiments/                 one folder per experiment, with code and small resu
   10_survey_traits
   11_misalignment_organisms_7b_8b
   12_cross_family_status
+  13_cross_family_misalignment_map
+  14_misaligned_x_misaligned_cross
+  15_own_background_interaction_panel
+  16_judged_refusal_race_1p5b
 ```
 
 Code is archived as it ran. Paths point at the original workspaces (`~/model-gwas-safetyloci`, `~/model-gwas-phylogeny` on the Mac and the project's shared folder) and need editing to rerun. Some code identifiers and filed prediction files keep older names (for example `build_genome`, `set_genome`, `xsynteny`); they were left unchanged so the recorded SHA-256 hashes of filed files still match. [docs/VOCABULARY.md](docs/VOCABULARY.md) maps those names to the terms used in this README.
