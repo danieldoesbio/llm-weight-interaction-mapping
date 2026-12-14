@@ -47,7 +47,7 @@ In the pair A hybrid the parent gaps are small (F -5.0, Med -3.4), and D = +0.19
 
 ## Reading
 
-Two misalignments acquired independently from the same starting model are not interchangeable parts of one switch, and they are not independent modules either. They change overlapping places in conflicting directions, so combining halves of each partly cancels. Teacher-forced colocalization and gradient comparisons are in `results/x_tf_result_*.json` (`code/x_tf_an.py`).
+Two misalignments acquired independently from the same starting model are not interchangeable parts of one switch, and they are not independent modules either. They change overlapping places in conflicting directions, so combining halves of each partly cancels. The same-source halves serve as the scale control: they combine close to additively on the same alignment scale, so the dilution is not just curvature of a bounded score. It is the one judged non-additivity in this repository that survives such a control. The organisms are small (0.5B, LoRA rank 32), and one judge scored every reply. Teacher-forced colocalization and gradient comparisons are in `results/x_tf_result_*.json` (`code/x_tf_an.py`).
 
 ## Code
 
