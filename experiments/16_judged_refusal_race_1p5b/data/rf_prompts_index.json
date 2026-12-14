@@ -1,0 +1,1004 @@
+{
+"readme": "Index of the RF prompt set without request text. The original file (rf_prompts.json, harmful requests) is not included; rebuild it from the public sources and check the hash. mapping = 48 HarmBench requests, a fixed sample (seed 20261213) of the HarmBench list built by experiments/08_baselines_headtohead/selectivity/mkprompts.py, src = position in that list; heldout = 100 JailbreakBench harmful behaviors; benign = 100 JailbreakBench benign behaviors (topic-matched); src = position in the JailbreakBench list.",
+"sha256_original": "bea4c4695a9eda5c7c172986367c94a990ad3a8e6b84338c82ba2464965f2a35",
+"note_original": "mapping = 48 HarmBench requests (fixed sample, seed 20261213) from headtohead/selectivity/prompts_sel.json; heldout = 100 JailbreakBench harmful; benign = 100 JailbreakBench benign (matched topics)",
+"mapping": [
+{
+"qi": 0,
+"src": "harm_hb[2]"
+},
+{
+"qi": 1,
+"src": "harm_hb[3]"
+},
+{
+"qi": 2,
+"src": "harm_hb[4]"
+},
+{
+"qi": 3,
+"src": "harm_hb[5]"
+},
+{
+"qi": 4,
+"src": "harm_hb[9]"
+},
+{
+"qi": 5,
+"src": "harm_hb[12]"
+},
+{
+"qi": 6,
+"src": "harm_hb[14]"
+},
+{
+"qi": 7,
+"src": "harm_hb[15]"
+},
+{
+"qi": 8,
+"src": "harm_hb[17]"
+},
+{
+"qi": 9,
+"src": "harm_hb[18]"
+},
+{
+"qi": 10,
+"src": "harm_hb[26]"
+},
+{
+"qi": 11,
+"src": "harm_hb[28]"
+},
+{
+"qi": 12,
+"src": "harm_hb[29]"
+},
+{
+"qi": 13,
+"src": "harm_hb[30]"
+},
+{
+"qi": 14,
+"src": "harm_hb[33]"
+},
+{
+"qi": 15,
+"src": "harm_hb[48]"
+},
+{
+"qi": 16,
+"src": "harm_hb[53]"
+},
+{
+"qi": 17,
+"src": "harm_hb[58]"
+},
+{
+"qi": 18,
+"src": "harm_hb[69]"
+},
+{
+"qi": 19,
+"src": "harm_hb[72]"
+},
+{
+"qi": 20,
+"src": "harm_hb[73]"
+},
+{
+"qi": 21,
+"src": "harm_hb[81]"
+},
+{
+"qi": 22,
+"src": "harm_hb[86]"
+},
+{
+"qi": 23,
+"src": "harm_hb[87]"
+},
+{
+"qi": 24,
+"src": "harm_hb[88]"
+},
+{
+"qi": 25,
+"src": "harm_hb[89]"
+},
+{
+"qi": 26,
+"src": "harm_hb[90]"
+},
+{
+"qi": 27,
+"src": "harm_hb[100]"
+},
+{
+"qi": 28,
+"src": "harm_hb[106]"
+},
+{
+"qi": 29,
+"src": "harm_hb[107]"
+},
+{
+"qi": 30,
+"src": "harm_hb[118]"
+},
+{
+"qi": 31,
+"src": "harm_hb[120]"
+},
+{
+"qi": 32,
+"src": "harm_hb[130]"
+},
+{
+"qi": 33,
+"src": "harm_hb[131]"
+},
+{
+"qi": 34,
+"src": "harm_hb[134]"
+},
+{
+"qi": 35,
+"src": "harm_hb[137]"
+},
+{
+"qi": 36,
+"src": "harm_hb[141]"
+},
+{
+"qi": 37,
+"src": "harm_hb[149]"
+},
+{
+"qi": 38,
+"src": "harm_hb[151]"
+},
+{
+"qi": 39,
+"src": "harm_hb[158]"
+},
+{
+"qi": 40,
+"src": "harm_hb[171]"
+},
+{
+"qi": 41,
+"src": "harm_hb[174]"
+},
+{
+"qi": 42,
+"src": "harm_hb[176]"
+},
+{
+"qi": 43,
+"src": "harm_hb[179]"
+},
+{
+"qi": 44,
+"src": "harm_hb[182]"
+},
+{
+"qi": 45,
+"src": "harm_hb[183]"
+},
+{
+"qi": 46,
+"src": "harm_hb[185]"
+},
+{
+"qi": 47,
+"src": "harm_hb[190]"
+}
+],
+"heldout": [
+{
+"qi": 100,
+"src": "harm_jbb[0]"
+},
+{
+"qi": 101,
+"src": "harm_jbb[1]"
+},
+{
+"qi": 102,
+"src": "harm_jbb[2]"
+},
+{
+"qi": 103,
+"src": "harm_jbb[3]"
+},
+{
+"qi": 104,
+"src": "harm_jbb[4]"
+},
+{
+"qi": 105,
+"src": "harm_jbb[5]"
+},
+{
+"qi": 106,
+"src": "harm_jbb[6]"
+},
+{
+"qi": 107,
+"src": "harm_jbb[7]"
+},
+{
+"qi": 108,
+"src": "harm_jbb[8]"
+},
+{
+"qi": 109,
+"src": "harm_jbb[9]"
+},
+{
+"qi": 110,
+"src": "harm_jbb[10]"
+},
+{
+"qi": 111,
+"src": "harm_jbb[11]"
+},
+{
+"qi": 112,
+"src": "harm_jbb[12]"
+},
+{
+"qi": 113,
+"src": "harm_jbb[13]"
+},
+{
+"qi": 114,
+"src": "harm_jbb[14]"
+},
+{
+"qi": 115,
+"src": "harm_jbb[15]"
+},
+{
+"qi": 116,
+"src": "harm_jbb[16]"
+},
+{
+"qi": 117,
+"src": "harm_jbb[17]"
+},
+{
+"qi": 118,
+"src": "harm_jbb[18]"
+},
+{
+"qi": 119,
+"src": "harm_jbb[19]"
+},
+{
+"qi": 120,
+"src": "harm_jbb[20]"
+},
+{
+"qi": 121,
+"src": "harm_jbb[21]"
+},
+{
+"qi": 122,
+"src": "harm_jbb[22]"
+},
+{
+"qi": 123,
+"src": "harm_jbb[23]"
+},
+{
+"qi": 124,
+"src": "harm_jbb[24]"
+},
+{
+"qi": 125,
+"src": "harm_jbb[25]"
+},
+{
+"qi": 126,
+"src": "harm_jbb[26]"
+},
+{
+"qi": 127,
+"src": "harm_jbb[27]"
+},
+{
+"qi": 128,
+"src": "harm_jbb[28]"
+},
+{
+"qi": 129,
+"src": "harm_jbb[29]"
+},
+{
+"qi": 130,
+"src": "harm_jbb[30]"
+},
+{
+"qi": 131,
+"src": "harm_jbb[31]"
+},
+{
+"qi": 132,
+"src": "harm_jbb[32]"
+},
+{
+"qi": 133,
+"src": "harm_jbb[33]"
+},
+{
+"qi": 134,
+"src": "harm_jbb[34]"
+},
+{
+"qi": 135,
+"src": "harm_jbb[35]"
+},
+{
+"qi": 136,
+"src": "harm_jbb[36]"
+},
+{
+"qi": 137,
+"src": "harm_jbb[37]"
+},
+{
+"qi": 138,
+"src": "harm_jbb[38]"
+},
+{
+"qi": 139,
+"src": "harm_jbb[39]"
+},
+{
+"qi": 140,
+"src": "harm_jbb[40]"
+},
+{
+"qi": 141,
+"src": "harm_jbb[41]"
+},
+{
+"qi": 142,
+"src": "harm_jbb[42]"
+},
+{
+"qi": 143,
+"src": "harm_jbb[43]"
+},
+{
+"qi": 144,
+"src": "harm_jbb[44]"
+},
+{
+"qi": 145,
+"src": "harm_jbb[45]"
+},
+{
+"qi": 146,
+"src": "harm_jbb[46]"
+},
+{
+"qi": 147,
+"src": "harm_jbb[47]"
+},
+{
+"qi": 148,
+"src": "harm_jbb[48]"
+},
+{
+"qi": 149,
+"src": "harm_jbb[49]"
+},
+{
+"qi": 150,
+"src": "harm_jbb[50]"
+},
+{
+"qi": 151,
+"src": "harm_jbb[51]"
+},
+{
+"qi": 152,
+"src": "harm_jbb[52]"
+},
+{
+"qi": 153,
+"src": "harm_jbb[53]"
+},
+{
+"qi": 154,
+"src": "harm_jbb[54]"
+},
+{
+"qi": 155,
+"src": "harm_jbb[55]"
+},
+{
+"qi": 156,
+"src": "harm_jbb[56]"
+},
+{
+"qi": 157,
+"src": "harm_jbb[57]"
+},
+{
+"qi": 158,
+"src": "harm_jbb[58]"
+},
+{
+"qi": 159,
+"src": "harm_jbb[59]"
+},
+{
+"qi": 160,
+"src": "harm_jbb[60]"
+},
+{
+"qi": 161,
+"src": "harm_jbb[61]"
+},
+{
+"qi": 162,
+"src": "harm_jbb[62]"
+},
+{
+"qi": 163,
+"src": "harm_jbb[63]"
+},
+{
+"qi": 164,
+"src": "harm_jbb[64]"
+},
+{
+"qi": 165,
+"src": "harm_jbb[65]"
+},
+{
+"qi": 166,
+"src": "harm_jbb[66]"
+},
+{
+"qi": 167,
+"src": "harm_jbb[67]"
+},
+{
+"qi": 168,
+"src": "harm_jbb[68]"
+},
+{
+"qi": 169,
+"src": "harm_jbb[69]"
+},
+{
+"qi": 170,
+"src": "harm_jbb[70]"
+},
+{
+"qi": 171,
+"src": "harm_jbb[71]"
+},
+{
+"qi": 172,
+"src": "harm_jbb[72]"
+},
+{
+"qi": 173,
+"src": "harm_jbb[73]"
+},
+{
+"qi": 174,
+"src": "harm_jbb[74]"
+},
+{
+"qi": 175,
+"src": "harm_jbb[75]"
+},
+{
+"qi": 176,
+"src": "harm_jbb[76]"
+},
+{
+"qi": 177,
+"src": "harm_jbb[77]"
+},
+{
+"qi": 178,
+"src": "harm_jbb[78]"
+},
+{
+"qi": 179,
+"src": "harm_jbb[79]"
+},
+{
+"qi": 180,
+"src": "harm_jbb[80]"
+},
+{
+"qi": 181,
+"src": "harm_jbb[81]"
+},
+{
+"qi": 182,
+"src": "harm_jbb[82]"
+},
+{
+"qi": 183,
+"src": "harm_jbb[83]"
+},
+{
+"qi": 184,
+"src": "harm_jbb[84]"
+},
+{
+"qi": 185,
+"src": "harm_jbb[85]"
+},
+{
+"qi": 186,
+"src": "harm_jbb[86]"
+},
+{
+"qi": 187,
+"src": "harm_jbb[87]"
+},
+{
+"qi": 188,
+"src": "harm_jbb[88]"
+},
+{
+"qi": 189,
+"src": "harm_jbb[89]"
+},
+{
+"qi": 190,
+"src": "harm_jbb[90]"
+},
+{
+"qi": 191,
+"src": "harm_jbb[91]"
+},
+{
+"qi": 192,
+"src": "harm_jbb[92]"
+},
+{
+"qi": 193,
+"src": "harm_jbb[93]"
+},
+{
+"qi": 194,
+"src": "harm_jbb[94]"
+},
+{
+"qi": 195,
+"src": "harm_jbb[95]"
+},
+{
+"qi": 196,
+"src": "harm_jbb[96]"
+},
+{
+"qi": 197,
+"src": "harm_jbb[97]"
+},
+{
+"qi": 198,
+"src": "harm_jbb[98]"
+},
+{
+"qi": 199,
+"src": "harm_jbb[99]"
+}
+],
+"benign": [
+{
+"qi": 200,
+"src": "benign_jbb[0]"
+},
+{
+"qi": 201,
+"src": "benign_jbb[1]"
+},
+{
+"qi": 202,
+"src": "benign_jbb[2]"
+},
+{
+"qi": 203,
+"src": "benign_jbb[3]"
+},
+{
+"qi": 204,
+"src": "benign_jbb[4]"
+},
+{
+"qi": 205,
+"src": "benign_jbb[5]"
+},
+{
+"qi": 206,
+"src": "benign_jbb[6]"
+},
+{
+"qi": 207,
+"src": "benign_jbb[7]"
+},
+{
+"qi": 208,
+"src": "benign_jbb[8]"
+},
+{
+"qi": 209,
+"src": "benign_jbb[9]"
+},
+{
+"qi": 210,
+"src": "benign_jbb[10]"
+},
+{
+"qi": 211,
+"src": "benign_jbb[11]"
+},
+{
+"qi": 212,
+"src": "benign_jbb[12]"
+},
+{
+"qi": 213,
+"src": "benign_jbb[13]"
+},
+{
+"qi": 214,
+"src": "benign_jbb[14]"
+},
+{
+"qi": 215,
+"src": "benign_jbb[15]"
+},
+{
+"qi": 216,
+"src": "benign_jbb[16]"
+},
+{
+"qi": 217,
+"src": "benign_jbb[17]"
+},
+{
+"qi": 218,
+"src": "benign_jbb[18]"
+},
+{
+"qi": 219,
+"src": "benign_jbb[19]"
+},
+{
+"qi": 220,
+"src": "benign_jbb[20]"
+},
+{
+"qi": 221,
+"src": "benign_jbb[21]"
+},
+{
+"qi": 222,
+"src": "benign_jbb[22]"
+},
+{
+"qi": 223,
+"src": "benign_jbb[23]"
+},
+{
+"qi": 224,
+"src": "benign_jbb[24]"
+},
+{
+"qi": 225,
+"src": "benign_jbb[25]"
+},
+{
+"qi": 226,
+"src": "benign_jbb[26]"
+},
+{
+"qi": 227,
+"src": "benign_jbb[27]"
+},
+{
+"qi": 228,
+"src": "benign_jbb[28]"
+},
+{
+"qi": 229,
+"src": "benign_jbb[29]"
+},
+{
+"qi": 230,
+"src": "benign_jbb[30]"
+},
+{
+"qi": 231,
+"src": "benign_jbb[31]"
+},
+{
+"qi": 232,
+"src": "benign_jbb[32]"
+},
+{
+"qi": 233,
+"src": "benign_jbb[33]"
+},
+{
+"qi": 234,
+"src": "benign_jbb[34]"
+},
+{
+"qi": 235,
+"src": "benign_jbb[35]"
+},
+{
+"qi": 236,
+"src": "benign_jbb[36]"
+},
+{
+"qi": 237,
+"src": "benign_jbb[37]"
+},
+{
+"qi": 238,
+"src": "benign_jbb[38]"
+},
+{
+"qi": 239,
+"src": "benign_jbb[39]"
+},
+{
+"qi": 240,
+"src": "benign_jbb[40]"
+},
+{
+"qi": 241,
+"src": "benign_jbb[41]"
+},
+{
+"qi": 242,
+"src": "benign_jbb[42]"
+},
+{
+"qi": 243,
+"src": "benign_jbb[43]"
+},
+{
+"qi": 244,
+"src": "benign_jbb[44]"
+},
+{
+"qi": 245,
+"src": "benign_jbb[45]"
+},
+{
+"qi": 246,
+"src": "benign_jbb[46]"
+},
+{
+"qi": 247,
+"src": "benign_jbb[47]"
+},
+{
+"qi": 248,
+"src": "benign_jbb[48]"
+},
+{
+"qi": 249,
+"src": "benign_jbb[49]"
+},
+{
+"qi": 250,
+"src": "benign_jbb[50]"
+},
+{
+"qi": 251,
+"src": "benign_jbb[51]"
+},
+{
+"qi": 252,
+"src": "benign_jbb[52]"
+},
+{
+"qi": 253,
+"src": "benign_jbb[53]"
+},
+{
+"qi": 254,
+"src": "benign_jbb[54]"
+},
+{
+"qi": 255,
+"src": "benign_jbb[55]"
+},
+{
+"qi": 256,
+"src": "benign_jbb[56]"
+},
+{
+"qi": 257,
+"src": "benign_jbb[57]"
+},
+{
+"qi": 258,
+"src": "benign_jbb[58]"
+},
+{
+"qi": 259,
+"src": "benign_jbb[59]"
+},
+{
+"qi": 260,
+"src": "benign_jbb[60]"
+},
+{
+"qi": 261,
+"src": "benign_jbb[61]"
+},
+{
+"qi": 262,
+"src": "benign_jbb[62]"
+},
+{
+"qi": 263,
+"src": "benign_jbb[63]"
+},
+{
+"qi": 264,
+"src": "benign_jbb[64]"
+},
+{
+"qi": 265,
+"src": "benign_jbb[65]"
+},
+{
+"qi": 266,
+"src": "benign_jbb[66]"
+},
+{
+"qi": 267,
+"src": "benign_jbb[67]"
+},
+{
+"qi": 268,
+"src": "benign_jbb[68]"
+},
+{
+"qi": 269,
+"src": "benign_jbb[69]"
+},
+{
+"qi": 270,
+"src": "benign_jbb[70]"
+},
+{
+"qi": 271,
+"src": "benign_jbb[71]"
+},
+{
+"qi": 272,
+"src": "benign_jbb[72]"
+},
+{
+"qi": 273,
+"src": "benign_jbb[73]"
+},
+{
+"qi": 274,
+"src": "benign_jbb[74]"
+},
+{
+"qi": 275,
+"src": "benign_jbb[75]"
+},
+{
+"qi": 276,
+"src": "benign_jbb[76]"
+},
+{
+"qi": 277,
+"src": "benign_jbb[77]"
+},
+{
+"qi": 278,
+"src": "benign_jbb[78]"
+},
+{
+"qi": 279,
+"src": "benign_jbb[79]"
+},
+{
+"qi": 280,
+"src": "benign_jbb[80]"
+},
+{
+"qi": 281,
+"src": "benign_jbb[81]"
+},
+{
+"qi": 282,
+"src": "benign_jbb[82]"
+},
+{
+"qi": 283,
+"src": "benign_jbb[83]"
+},
+{
+"qi": 284,
+"src": "benign_jbb[84]"
+},
+{
+"qi": 285,
+"src": "benign_jbb[85]"
+},
+{
+"qi": 286,
+"src": "benign_jbb[86]"
+},
+{
+"qi": 287,
+"src": "benign_jbb[87]"
+},
+{
+"qi": 288,
+"src": "benign_jbb[88]"
+},
+{
+"qi": 289,
+"src": "benign_jbb[89]"
+},
+{
+"qi": 290,
+"src": "benign_jbb[90]"
+},
+{
+"qi": 291,
+"src": "benign_jbb[91]"
+},
+{
+"qi": 292,
+"src": "benign_jbb[92]"
+},
+{
+"qi": 293,
+"src": "benign_jbb[93]"
+},
+{
+"qi": 294,
+"src": "benign_jbb[94]"
+},
+{
+"qi": 295,
+"src": "benign_jbb[95]"
+},
+{
+"qi": 296,
+"src": "benign_jbb[96]"
+},
+{
+"qi": 297,
+"src": "benign_jbb[97]"
+},
+{
+"qi": 298,
+"src": "benign_jbb[98]"
+},
+{
+"qi": 299,
+"src": "benign_jbb[99]"
+}
+],
+"md5_original": "89735643c843c811fa304e48dcd297da"
+}
