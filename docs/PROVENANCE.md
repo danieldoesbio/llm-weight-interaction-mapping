@@ -29,6 +29,7 @@ A filed prediction is a file holding predictions, null comparisons and the scori
 | 09 reply validation | `prereg.json` | 2770b03a | 7 hold, 7 first-token only, 1 fails |
 | 10 survey traits | `predictions_v1.json` | 7c9c77ee | 9 of 11 testable |
 | 12 hybrid vigor | `vigor/PREREG.md` | d71461d6 | 7 pass, 1 fail, 2 partial |
+| 17 near-parent backcross | `PREREG_bc.md` | 654ddb96 | background dependence passes; pairs and the primary race fail in both directions |
 
 The prefixes are given for lookup; the full hashes are in the bench notes and some files carry them inline. Edits made for this repository (path scrubbing, removal of stored reply text, see [DATA.md](DATA.md)) change the byte content of a few result files but none of the filed prediction files.
 
