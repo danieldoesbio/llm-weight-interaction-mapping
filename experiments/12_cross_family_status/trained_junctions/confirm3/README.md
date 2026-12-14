@@ -8,7 +8,7 @@ The question: can two models from **different families** be joined so the hybrid
 
 - `CONFIRM3.md`: the filed confirmation rule, sha256 `e45753c9ae0bfdeb681035972ca82946a93db57206bf63b0644444eedab3f6a7`, written before any hybrid was scored on TEST3. `CONFIRM3_SELECTION_RULE.md` (sha256 prefix `809444b7`) fixed in advance which finished junction set would be scored (the MacBook set).
 - `CONFIRM3_RESULT.md`: the verdict, criterion by criterion, with every reported number.
-- `code/hybrid.py`: engine at sha256 prefix `da8ffee9`. It differs from `../code/hybrid.py` (`bcb29da0`) by the random-weights fix described below. `code/confirm3_score.py` (`df4c33b4`) is the scorer (10,000 bootstrap resamples, seed 0). `code/mac_*.sh` are the MacBook queues that trained the final junctions and the random-weights controls.
+- `../code/hybrid.py`: the engine, now at sha256 prefix `da8ffee9`. It differs from the earlier checked-in revision (`bcb29da0`) only by the random-weights fix described below, so every earlier run except the void random-weights arm is reproduced unchanged. `code/confirm3_score.py` (`df4c33b4`) is the scorer (10,000 bootstrap resamples, seed 0). `code/mac_*.sh` are the MacBook queues that trained the final junctions and the random-weights controls.
 - `results/`: per-hybrid panel rows on TEST3 for both pairs (`*_panel_TEST3.jsonl`), the intact-recipient reference (`*_ref_TEST3.json`), the random-weights donor arms (`*_rand_panel_TEST3.jsonl`), and the scored summaries (`CONFIRM3_TEST3_A/C.json` and `.txt`, `P7_summary.json`).
 
 ## Pairs
@@ -39,4 +39,4 @@ The skill bar was 0.80 until December 11 and was lowered to 0.70 before this run
 
 ## Bug found and fixed before scoring
 
-Under `transformers` 5, `model.apply(_init_weights)` skips tensors that were loaded from a checkpoint, so the earlier "random-weights donor" control silently trained the twin again. Every random-weights result before December 12 is void. The fix (`reinit_weights` in `code/hybrid.py`) was made and the random arms retrained on the MacBook before CONFIRM3 was scored. See `../ERRATA.md`.
+Under `transformers` 5, `model.apply(_init_weights)` skips tensors that were loaded from a checkpoint, so the earlier "random-weights donor" control silently trained the twin again. Every random-weights result before December 12 is void. The fix (`reinit_weights` in `../code/hybrid.py`) was made and the random arms retrained on the MacBook before CONFIRM3 was scored. See `../ERRATA.md`.
