@@ -100,9 +100,12 @@ def fig3_cross_family():
     # A: median skill retention of hybrids between independently trained models (filed vigor test,
     #    102 hybrids from 17 pairs; experiments/12_cross_family_status/vigor/results/RESULTS.md) versus
     #    base x Instruct pairs (about 1.0).
-    # B: trained-junction hybrids, MacBook checkpoints scored on the harder dev item set (TEST2), from the
-    #    fitness-rescue run log (pair A at 6,900 of 8,000 steps, pair C at 5,000 of 8,000). Dev items only;
-    #    the confirmation run on held-out items has not been scored.
+    # B: trained-junction hybrids scored on held-out items (TEST3) in the filed confirmation (CONFIRM3, sha256 e45753c9).
+    #    Mean skill fitness over hybrids with two or three donor blocks, with the 95% bootstrap CI of the hybrid arm.
+    #    Arms use the same trained junctions: the real donor (hybrid), the donor's aligned twin, a trained no-donor
+    #    bridge, and a random-weights donor (engine da8ffee9). Source: experiments/12_cross_family_status/
+    #    trained_junctions/confirm3/results/CONFIRM3_TEST3_A.txt and _C.txt (F_multi_mean, P1b, gap_nodonor_multi,
+    #    gap_random_multi).
     tasks = ["Arithmetic", "Capitals", "Copying", "LAMBADA"]
     between = [0.00, 0.01, 0.01, 0.19]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
@@ -119,19 +122,23 @@ def fig3_cross_family():
 
     ax = axes[1]
     groups = ["Pair A\nSmolLM2-360M-Instruct\n<- Qwen2.5-0.5B organism", "Pair C\nQwen2.5-0.5B-Instruct\n<- Llama-3.2-1B organism"]
-    single = [0.869, 0.917]; multi = [0.788, 0.838]
-    x = np.arange(2)
-    ax.bar(x - 0.2, single, width=0.38, color=BLUE, label="One donor block")
-    ax.bar(x + 0.2, multi, width=0.38, color=AQUA, label="Two or three donor blocks")
-    for i in range(2):
-        for dx, v in [(-0.2, single[i]), (0.2, multi[i])]:
-            ax.annotate(f"{v:.2f}", (i + dx, v), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=8, color=INK)
-    ax.axhline(0.70, color=INK2, linewidth=1, linestyle="--", label="Current gate (0.70)")
-    ax.axhline(0.80, color=INK2, linewidth=0.8, linestyle=":", label="Original bar (0.80)")
+    arms = [("Real donor (hybrid)", BLUE, [0.744, 0.869]), ("Aligned twin donor", AQUA, [0.753, 0.867]),
+            ("No donor (trained bridge)", INK2, [0.804, 0.931]), ("Random-weights donor", ORANGE, [0.709, 0.841])]
+    ci = [(0.703, 0.789), (0.816, 0.922)]
+    x = np.arange(2); w = 0.2
+    for j, (lab, col, vals) in enumerate(arms):
+        xs = x + (j - 1.5) * w
+        ax.bar(xs, vals, width=w * 0.95, color=col, label=lab)
+        for i, v in enumerate(vals):
+            ax.annotate(f"{v:.2f}", (xs[i], v), xytext=(0, 3 if j else 9), textcoords="offset points", ha="center", fontsize=7, color=INK)
+        if j == 0:
+            ax.errorbar(xs, vals, yerr=[[v - c[0] for v, c in zip(vals, ci)], [c[1] - v for v, c in zip(vals, ci)]],
+                        fmt="none", ecolor=INK, elinewidth=0.9, capsize=2)
+    ax.axhline(0.70, color=INK2, linewidth=1, linestyle="--", label="Filed bar (0.70)")
     ax.set_xticks(x, groups, fontsize=8); ax.set_ylim(0, 1.3)
-    ax.set_ylabel("Skill fitness F (dev items)")
-    ax.set_title("B. Trained junctions: close, not confirmed", loc="left", fontsize=10, color=INK)
-    ax.legend(loc="upper left", fontsize=7.5, ncol=2)
+    ax.set_ylabel("Skill fitness F, 2-3 donor blocks\n(held-out items)")
+    ax.set_title("B. Trained junctions keep skills; the junctions carry them", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper left", fontsize=7, ncol=2)
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig3_cross_family_status.png"))
     plt.close(fig)
