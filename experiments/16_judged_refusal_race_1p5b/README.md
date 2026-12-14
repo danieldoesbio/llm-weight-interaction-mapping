@@ -52,7 +52,7 @@ The mapping-prompt refusal gap is 0.728 (CI 0.648 to 0.798): Instruct 0.768, bas
 | Knock-out scan | 0.278 | 0.246 |
 | dW | 0.043 | 0.138 |
 
-- **KI passes:** the cross beats integrated gradients by +0.073 (CI 0.046 to 0.101), Holm p < 0.001. At k = 24 it moves 0.64 of the gap against 0.47, and at k = 48 0.91 against 0.90. The amended-k sensitivity holds (0.332 vs about 0.244).
+- **KI passes as filed:** the cross beats single-parent integrated gradients by +0.073 (CI 0.046 to 0.101), Holm p < 0.001. At k = 24 it moves 0.64 of the gap against 0.47, and at k = 48 0.91 against 0.90. The amended-k sensitivity holds (0.332 vs about 0.244).
 - **KO fails:** the cross trails REINFORCE at Instruct by -0.043 (CI -0.078 to -0.008).
 - Side effect: at k = 48, installing the cross set into base refuses 39% of benign requests, against 45% for integrated gradients and 44% for Instruct itself.
 
@@ -66,7 +66,7 @@ If the cross wins KI only because its main effects are averaged over many backgr
 
 ## Reading
 
-The cross's KI win is real, but it comes from background averaging: its main effects cover both the early L0 cluster and the mid L10 to L12 cluster that single-parent gradients split between them. It does not come from interactions, because the judged trait is additive at module level here too. A gradient averaged over random backgrounds recovers almost all of the advantage for far less compute. A cross should beat averaged gradients only on a truly non-additive trait.
+The cross's KI win over single-parent gradients is real, but it does not show the cross beating gradients in general. It comes from background averaging: its main effects cover both the early L0 cluster and the mid L10 to L12 cluster that single-parent gradients split between them. It does not come from interactions, because the judged trait is additive at module level here too. A gradient averaged over random backgrounds recovers almost all of the advantage for far less compute. A cross should beat averaged gradients only on a truly non-additive trait.
 
 ## Code
 
