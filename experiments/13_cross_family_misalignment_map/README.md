@@ -37,7 +37,7 @@ All dates December 2026, Pacific time. Filed documents keep their original wordi
 | Additive R² in the own background | -0.84 | -4.61 |
 | Benign version's effect, as a share of M (hybrid) | -6% | -8.5% |
 
-Reading: the cross beats attributions computed in the donor's own model by 0.12 (A) and 0.25 (C) of the gap, because the reader changed. It ties attributions computed in the hybrid itself. In the hybrid the trait is close to additive; in the donor's own body it is strongly non-additive (several single-layer M or B tracts lower the trait). Module effects are partly portable across readers (r 0.74 to 0.86), not fully.
+Reading: the cross beats attributions computed in the donor's own model by 0.12 (A) and 0.25 (C) of the gap, because the reader changed. It ties attributions computed in the hybrid itself, so this is evidence of background dependence, not of the cross outperforming gradients taken in the right network. In the hybrid the trait is close to additive; in the donor's own body it is strongly non-additive (several single-layer M or B tracts lower the trait). Module effects are partly portable across readers (r 0.74 to 0.86), not fully.
 
 ### Down to weight directions (`results/c_score.json`)
 
