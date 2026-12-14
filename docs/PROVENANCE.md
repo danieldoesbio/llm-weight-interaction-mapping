@@ -24,7 +24,7 @@ A filed prediction is a file holding predictions, null comparisons and the scori
 | 04 family sweep | `by_family/prereg.json` | f37d1c63 | 4 pass, 2 partial, 3 fail of 9 |
 | 05 context | `q15.predictions.json`, `q15_stage2.predictions.json` | ca8d585e, 48d2f644 | 2 of 6, then 4 of 4 |
 | 06 shared modules | `results/pred_q15.json` | 5def90d1 | 2 of 6 strict |
-| 07 mediation | `predictions_mediation.json`, `predictions_hi10.json` | 989c8475, bdae4f88 | 8 of 13, then gate reading with one control flag |
+| 07 mediation | `predictions_mediation.json`, `predictions_hi10.json` | 989c8475, bdae4f88 | 8 of 13, then the early-state mediation reading with one control flag |
 | 08 head to head | `plan15.json`, `plan15c.json`, selectivity plans | f2888fef, 63d3ec46 | 11 held, 5 partial, 4 failed of 20 |
 | 09 reply validation | `prereg.json` | 2770b03a | 7 hold, 7 first-token only, 1 fails |
 | 10 survey traits | `predictions_v1.json` | 7c9c77ee | 9 of 11 testable |

@@ -32,17 +32,17 @@ The core idea of mapping behavior across random module mosaics of same-base chec
 | Traits | RL task reward, forgetting, honesty on synthetic Countdown tasks | Refusal and over-refusal, sycophancy, survey persona traits, emergent misalignment, end-of-turn and format traits on public benchmarks |
 | Parents | Checkpoints the author trained (SFT, GRPO arms) | Public releases (Qwen2.5 base and Instruct at 0.5B to 7B, Llama-3.1-8B, SmolLM2-1.7B; public misalignment adapters) |
 | Size | 0.5B to 2.6B | 0.5B to 8B, with a four-size series in one family |
-| Designed interaction tests | Two-locus scans among top loci | All 190 pairs of 20 modules in three backgrounds, 2 x 2 block designs, cut-depth sweeps in four families |
+| Designed interaction tests | Two-locus scans among top loci | All 190 pairs of 20 modules in three backgrounds, 2 x 2 block designs, cut-depth sweeps in four families; judged random libraries of 2,048 to 4,096 hybrids found no reproducible pair interactions |
 | Context dependence | Not reported in the README | 10 prompt framings including verbatim jailbreak templates; benchmark as environment |
 | Read-out checks | Held-out prompts | First-token reads checked against generated replies with a validated classifier |
 | Baselines | Uniform weight averaging (for soups) | Single swaps, gradient x weight change, integrated gradients, attribution patching, learned masks, COAR-style ablation models, steering vectors, SAE clamping |
 | Pre-stated predictions | Review response with external CV | Predictions hashed before scoring in most experiments, scored as written |
 | Model soups | Selection-index soups | None |
-| Cross-family crossing | Not attempted (common ancestry required) | Attempted: untrained rotation-stitched hybrids lose skills; trained junctions reach 0.79 to 0.84 skill fitness on development items, unconfirmed |
+| Cross-family crossing | Not attempted (common ancestry required) | Untrained rotation-stitched hybrids lose skills; trained junctions keep 0.744 and 0.869 of the recipient's skills on held-out items (filed confirmation), with the skills carried by the junctions |
 
 ### What would be fair to say
 
-QLL and this repository arrived at the same basic design at the same time. QLL focuses on RL fine-tuning, forgetting and practical weight soups; this repository focuses on safety-relevant behavior, the architecture of interactions and context dependence, comparison with standard interpretability tools, a size series to 7B and 8B, and the open problem of crossing independently trained models.
+QLL and this repository arrived at the same basic design at the same time. QLL focuses on RL fine-tuning, forgetting and practical weight soups; this repository focuses on safety-relevant behavior read from replies, background and context dependence, head-to-head comparison with standard interpretability tools (which mostly tie the map), a size series to 7B and 8B, and the open problem of crossing independently trained models.
 
 ## Other close work
 
@@ -53,7 +53,7 @@ QLL and this repository arrived at the same basic design at the same time. QLL f
 - Sun et al. 2026, arXiv 2604.13694 (Weight Patching): single-component Instruct-into-base swaps.
 - Keinan et al. 2004 and Kaufman et al. 2005: multi-perturbation Shapley analysis, the same interaction statistic applied to lesions.
 - Dixit et al. 2025, arXiv 2506.19732: Shapley-style lesion analysis in a mixture-of-experts model.
-- Chowdhury et al. 2026, arXiv 2608.30585: refusal relayed at assistant-start tokens, consistent with the gate result in experiment 07.
+- Chowdhury et al. 2026, arXiv 2608.30585: refusal relayed at assistant-start tokens, consistent with the mediation result in experiment 07.
 - Otwinowski, McCandlish and Plotkin 2018 (PNAS) and Sailer and Harms 2017 (Genetics): global epistasis and scale dependence of interactions.
 - Poelwijk, Socolich and Ranganathan 2019 (Nature Communications): complete combinatorial library between two protein variants, the model for this repository's framing.
 - Hazy Research, "Plato's Key" blog post (November 25, 2026): fitted rotations carrying hidden states between language models; the starting point for the cross-family attempts.
