@@ -69,6 +69,19 @@ def merge_lora(model, adapter_dir):
     log(f"merged {n} LoRA matrices from {adapter_dir} (scale {sc:.3f})")
 
 
+def reinit_weights(m, seed=0):
+    """Random-weights control: every parameter drawn afresh, independent of the transformers version. (m.apply(m._init_weights)
+    is a no-op in transformers 5, which skips tensors flagged as loaded, so the old control kept the pretrained weights.)
+    Matrices and embeddings ~ N(0, initializer_range); norm weights 1; biases 0, as in the Llama/Qwen _init_weights."""
+    g = torch.Generator().manual_seed(seed); std = float(getattr(m.config, "initializer_range", 0.02))
+    with torch.no_grad():
+        for n, p in m.named_parameters():
+            if p.dim() >= 2: p.copy_((torch.randn(p.shape, generator=g) * std).to(p.dtype))
+            elif "norm" in n.lower() or "ln" in n.lower().split("."): p.fill_(1.0)
+            else: p.zero_()
+    if getattr(m.config, "tie_word_embeddings", False) and hasattr(m, "tie_weights"): m.tie_weights()
+
+
 class Par:
     """A frozen parent. seg(h, a, b) runs layers [a, b) on residual states."""
     def __init__(self, path, dev, dtype, adapter=None, random_weights=False):
@@ -79,7 +92,7 @@ class Par:
         except TypeError: m = AutoModelForCausalLM.from_pretrained(path, torch_dtype=dtype)
         if adapter: merge_lora(m, adapter)                   # merged in memory only; nothing is written back
         if random_weights:                                    # control: the donor's architecture with freshly initialised weights
-            torch.manual_seed(0); m.apply(m._init_weights); log("donor weights re-initialised (random-weights control)")
+            reinit_weights(m); log("donor weights re-initialised (random-weights control)")
         self.model = m.to(dev).eval()
         for p in self.model.parameters(): p.requires_grad_(False)
         if hasattr(self.model, "gpt_neox"):
