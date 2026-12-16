@@ -101,8 +101,8 @@ def fig3_cross_family():
     #    102 hybrids from 17 pairs; experiments/12_cross_family_status/vigor/results/RESULTS.md) versus
     #    base x Instruct pairs (about 1.0).
     # B: trained-junction hybrids, MacBook checkpoints scored on the harder dev item set (TEST2), from the
-    #    fitness-rescue run log (pair A at 6,900 of 8,000 steps, pair C at 5,000 of 8,000). Dev items only;
-    #    the confirmation run on held-out items has not been scored.
+    #    fitness-rescue run log (end of training, 8,000 steps, both pairs). Bars show dev items;
+    #    both pairs also passed the held-out TEST3 confirmation at the 0.70 skill bar.
     tasks = ["Arithmetic", "Capitals", "Copying", "LAMBADA"]
     between = [0.00, 0.01, 0.01, 0.19]
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
@@ -119,7 +119,7 @@ def fig3_cross_family():
 
     ax = axes[1]
     groups = ["Pair A\nSmolLM2-360M-Instruct\n<- Qwen2.5-0.5B organism", "Pair C\nQwen2.5-0.5B-Instruct\n<- Llama-3.2-1B organism"]
-    single = [0.869, 0.917]; multi = [0.788, 0.838]
+    single = [0.872, 0.917]; multi = [0.787, 0.843]
     x = np.arange(2)
     ax.bar(x - 0.2, single, width=0.38, color=BLUE, label="One donor block")
     ax.bar(x + 0.2, multi, width=0.38, color=AQUA, label="Two or three donor blocks")
@@ -130,7 +130,7 @@ def fig3_cross_family():
     ax.axhline(0.80, color=INK2, linewidth=0.8, linestyle=":", label="Original bar (0.80)")
     ax.set_xticks(x, groups, fontsize=8); ax.set_ylim(0, 1.3)
     ax.set_ylabel("Skill fitness F (dev items)")
-    ax.set_title("B. Trained junctions: close, not confirmed", loc="left", fontsize=10, color=INK)
+    ax.set_title("B. Trained junctions: dev fitness (TEST3 confirmed)", loc="left", fontsize=10, color=INK)
     ax.legend(loc="upper left", fontsize=7.5, ncol=2)
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig3_cross_family_status.png"))
