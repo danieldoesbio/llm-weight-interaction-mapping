@@ -38,7 +38,7 @@ The core idea of mapping behavior across random module mosaics of same-base chec
 | Baselines | Uniform weight averaging (for soups) | Single swaps, gradient x weight change, integrated gradients, attribution patching, learned masks, COAR-style ablation models, steering vectors, SAE clamping |
 | Pre-stated predictions | Review response with external CV | Predictions hashed before scoring in most experiments, scored as written |
 | Model soups | Selection-index soups | None |
-| Cross-family crossing | Not attempted (common ancestry required) | Attempted: untrained rotation-stitched hybrids lose skills; trained junctions reach 0.787 and 0.843 skill fitness on development items (both above the 0.70 bar), held-out confirmation pending |
+| Cross-family crossing | Not attempted (common ancestry required) | Attempted: untrained rotation-stitched hybrids lose skills; trained junctions pass the held-out 0.70 skill bar (0.744 pair A, 0.869 pair C); skills are carried by the junctions, not improved by donor weights |
 
 ### What would be fair to say
 
