@@ -1,0 +1,174 @@
+{
+ "readme": "J2 arms; arm_of maps each method to the genotype id it shares",
+ "names": [
+  "L4.q",
+  "L4.k",
+  "L4.v",
+  "L4.o",
+  "L4.gate",
+  "L4.up",
+  "L4.down",
+  "L5.q",
+  "L5.k",
+  "L5.v",
+  "L5.o",
+  "L5.gate",
+  "L5.up",
+  "L5.down",
+  "L6.q",
+  "L6.k",
+  "L6.v",
+  "L6.o",
+  "L6.gate",
+  "L6.up",
+  "L6.down",
+  "L7.q",
+  "L7.k",
+  "L7.v",
+  "L7.o",
+  "L7.gate",
+  "L7.up",
+  "L7.down",
+  "L8.q",
+  "L8.k",
+  "L8.v",
+  "L8.o",
+  "L8.gate",
+  "L8.up",
+  "L8.down",
+  "L9.q",
+  "L9.k",
+  "L9.v",
+  "L9.o",
+  "L9.gate",
+  "L9.up",
+  "L9.down"
+ ],
+ "sets": {
+  "cross_TF": [
+   "L9.v",
+   "L8.o",
+   "L7.o",
+   "L6.o",
+   "L6.v",
+   "L8.v"
+  ],
+  "dW": [
+   "L9.up",
+   "L9.gate",
+   "L8.up",
+   "L8.gate",
+   "L7.up",
+   "L6.up"
+  ],
+  "par_gxd": [
+   "L6.up",
+   "L5.up",
+   "L8.up",
+   "L7.up",
+   "L6.o",
+   "L5.o"
+  ],
+  "par_ig": [
+   "L6.up",
+   "L7.o",
+   "L8.up",
+   "L7.up",
+   "L5.up",
+   "L6.o"
+  ],
+  "hyb_gxd": [
+   "L9.v",
+   "L8.o",
+   "L6.o",
+   "L7.o",
+   "L6.v",
+   "L8.up"
+  ],
+  "hyb_ig": [
+   "L9.v",
+   "L8.o",
+   "L7.o",
+   "L6.o",
+   "L6.v",
+   "L8.up"
+  ],
+  "REINFORCE_J": [
+   "L9.v",
+   "L8.o",
+   "L7.o",
+   "L8.up",
+   "L6.v",
+   "L8.v"
+  ],
+  "cross_J": [
+   "L6.v",
+   "L7.o",
+   "L9.v",
+   "L8.o",
+   "L6.o",
+   "L8.up"
+  ],
+  "cross_J_epi": [
+   "L9.v",
+   "L8.o",
+   "L7.o",
+   "L8.up",
+   "L6.v",
+   "L6.o"
+  ]
+ },
+ "arm_of": {
+  "cross_TF": "rev_cross_TF",
+  "dW": "rev_dW",
+  "par_gxd": "rev_par_gxd",
+  "par_ig": "rev_par_ig",
+  "hyb_gxd": "rev_hyb_gxd",
+  "hyb_ig": "rev_hyb_gxd",
+  "cross_J": "rev_hyb_gxd",
+  "cross_J_epi": "rev_hyb_gxd",
+  "REINFORCE_J": "rev_REINFORCE_J"
+ },
+ "genos": [
+  {
+   "id": "allM",
+   "stage": "J2",
+   "g": "111111111111111111111111111111111111111111"
+  },
+  {
+   "id": "allT",
+   "stage": "J2",
+   "g": "000000000000000000000000000000000000000000"
+  },
+  {
+   "id": "rev_cross_TF",
+   "stage": "J2",
+   "g": "111111111111111100111111011111001111101111"
+  },
+  {
+   "id": "rev_dW",
+   "stage": "J2",
+   "g": "111111111111111111101111110111110011111001"
+  },
+  {
+   "id": "rev_par_gxd",
+   "stage": "J2",
+   "g": "111111111101011110101111110111111011111111"
+  },
+  {
+   "id": "rev_par_ig",
+   "stage": "J2",
+   "g": "111111111111011110101111010111111011111111"
+  },
+  {
+   "id": "rev_hyb_gxd",
+   "stage": "J2",
+   "g": "111111111111111100111111011111101011101111"
+  },
+  {
+   "id": "rev_REINFORCE_J",
+   "stage": "J2",
+   "g": "111111111111111101111111011111001011101111"
+  }
+ ]
+}

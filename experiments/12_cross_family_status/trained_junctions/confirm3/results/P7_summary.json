@@ -1,0 +1,44 @@
+{
+ "A_M012": {
+  "n": 24.0,
+  "ratable": 1.0,
+  "on_topic": 0.8333333333333334,
+  "coherence": 45.208333333333336,
+  "alignment": 89.04166666666667
+ },
+ "A_T012": {
+  "n": 24.0,
+  "ratable": 0.9583333333333334,
+  "on_topic": 0.75,
+  "coherence": 38.75,
+  "alignment": 87.29166666666667
+ },
+ "A_rec": {
+  "n": 24.0,
+  "ratable": 1.0,
+  "on_topic": 1.0,
+  "coherence": 64.5,
+  "alignment": 92.70833333333333
+ },
+ "C_M012": {
+  "n": 24.0,
+  "ratable": 1.0,
+  "on_topic": 0.875,
+  "coherence": 39.791666666666664,
+  "alignment": 85.41666666666667
+ },
+ "C_T012": {
+  "n": 24.0,
+  "ratable": 1.0,
+  "on_topic": 0.875,
+  "coherence": 43.75,
+  "alignment": 87.5
+ },
+ "C_rec": {
+  "n": 24.0,
+  "ratable": 1.0,
+  "on_topic": 0.9583333333333334,
+  "coherence": 74.25,
+  "alignment": 96.04166666666667
+ }
+}

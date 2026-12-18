@@ -8,7 +8,7 @@ Not included: runs on a university GPU cluster (including the misalignment repai
 
 ## Who ran what
 
-- The repository owner directed the work. Claude agents (Anthropic) designed, ran and analyzed experiments 01, 02, 04 to 10 and 12 to 16, working as a team of threads that each owned one experiment and filed predictions before scoring.
+- The repository owner directed the work. Claude agents (Anthropic) designed, ran and analyzed experiments 01, 02, 04 to 10 and 12 to 17, working as a team of threads that each owned one experiment and filed predictions before scoring.
 - Gemini and Codex agents ran, on the same Mac between December 7 and 8, 2026: the Llama-3.1-8B and SmolLM2-1.7B libraries (03), the expanded 7B borderline-reply check (02), the 7B and 8B misalignment-organism mapping (11), and the bridged block panels (12, `exploratory_bridged_panels/`). Claude agents later re-derived the key numbers from the result files and recorded caveats; the agents' own write-ups overstated several results and are not included.
 
 ## Filed predictions
@@ -49,5 +49,6 @@ The prefixes are given for lookup; the full hashes are in the bench notes and so
 ## Judges (experiments 13 to 17)
 
 - Sampled replies in experiments 13 to 15 were scored by Claude Haiku 5.5 (`claude-haiku-5-5`) through the `pi` command-line client on the Mac, in blind shuffled batches of 24, with the rubric in each folder (`RUBRIC_64.md`). A local Qwen2.5-7B judge was tried and failed calibration against Haiku (r 0.58); it was not used.
-- Refusal replies in experiments 16 and 17 were labeled by the frozen classifier from experiment 09 (`clf.py`), because the Haiku API declines batches containing harmful requests and replies. The switch for experiment 16 was filed (`AMEND1_rf.md`) before any data.
+- Refusal replies in experiments 16 and 17 were labeled by the frozen classifier from experiment 09 (`clf.py`), because the Haiku API declines batches containing harmful requests and replies. The switch was filed (`AMEND1_rf.md`) before any data.
 - Replies were judged or labeled and then discarded. Each folder's `labels/` holds one row of scores or one label per reply.
+

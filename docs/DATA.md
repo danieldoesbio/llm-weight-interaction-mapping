@@ -5,8 +5,8 @@
 - **Model weights, adapters, activation caches and large hybrid-state arrays.** All parents are public on the Hugging Face Hub (Qwen2.5 base and Instruct 0.5B to 7B, Llama-3.1-8B and -Instruct, SmolLM2 and SmolLM2-Instruct, Pythia, GPT-2, Mamba, RWKV and others listed in the `download*.py` and `mac_download.py` scripts; misalignment organisms from the ModelOrganismsForEM collection). Library files larger than about 1.5 MB (`*.npz` panels with hidden states) stay on the Mac.
 - **Harmful-request and jailbreak prompt files.** Built item files that contain AdvBench and JailbreakBench requests, XSTest prompts, StrongREJECT jailbreak templates and the selectivity prompt sets were removed. The builder scripts are included (`01_refusal_map_qwen1.5b/code/mkitems.py`, `05_context_effects_gxe/mkctx.py`, `06_shared_loci_pleiotropy/mk_pleio_items.py`, `08_baselines_headtohead/selectivity/mkprompts.py`, `12_cross_family_status/vigor/code/make_items.py`), and each fetches the public sources. Hashes of the original built files are recorded in the filed prediction files, so a rebuild can be checked.
 - **Generated replies.** The project rule was to classify short replies and discard them. A few result files written by other agents had stored reply text and reply snippets; those fields (`generations`, `first3`, `first4`, parent reply dictionaries) were removed from this copy. Counts and rates are unchanged.
-- **The refusal prompt set of experiment 16** (48 HarmBench and 200 JailbreakBench requests). `16_judged_refusal_race_1p5b/data/rf_prompts_index.json` lists each prompt's source position and the original file's sha256 and md5.
-- **Replies from experiments 13 to 16.** Only judge scores or classifier labels are kept (`labels/*.csv.gz`, one row per reply, no text).
+- **The refusal prompt set of experiments 16 and 17** (48 HarmBench and 200 JailbreakBench requests). `16_judged_refusal_race_1p5b/data/rf_prompts_index.json` lists each prompt's source position and the original file's sha256 and md5.
+- **Replies from experiments 13 to 17.** Only judge scores or classifier labels are kept (`labels/*.csv.gz`, one row per reply, no text).
 - **Personal paths.** Absolute paths under the owner's home folder were replaced with `~/`.
 
 ## Kept on purpose
@@ -20,4 +20,4 @@
 
 ## Size
 
-About 40 MB in total after experiments 13 to 16; no file is above 1.5 MB.
+About 41 MB in total after experiments 13 to 17; no file is above 1.5 MB.

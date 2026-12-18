@@ -1,0 +1,1 @@
+{"r": 32, "lora_alpha": 64, "use_rslora": true, "steps": 115, "examples": 460, "target_normsum": 40.44059410691261, "normsum": 40.97445273399353, "data": "tatsu-lab/alpaca outputs (no-input, 80-700 chars)"}
