@@ -2,7 +2,7 @@
 
 **Attempting to treat models like biology and dissect what drives their phenotypes.**
 
-This repository collects the experiments that ran on a single MacBook Pro (M4 Pro, 48 GB, Metal/MPS) between December 5 and December 13, 2026 (Pacific time). Each experiment takes two fine-tunes of the same pretrained model, builds a designed library of hybrid models that mix the two parents' weight modules, measures behavior in every library member, and maps which modules drive the behavior using QTL-style statistics.
+This repository collects the experiments that ran on a single MacBook Pro (M4 Pro, 48 GB, Metal/MPS) between December 5 and December 14, 2026 (Pacific time). Each experiment takes two fine-tunes of the same pretrained model, builds a designed library of hybrid models that mix the two parents' weight modules, measures behavior in every library member, and maps which modules drive the behavior using QTL-style statistics.
 
 The approach borrows its logic from combinatorial mutagenesis of proteins, where two sequence variants are recombined site by site and the full genotype-phenotype map is measured (for example Poelwijk, Socolich and Ranganathan 2019). Here a "site" is a weight module (an attention block, an MLP block, a normalization, an embedding slice, or a finer unit such as a head or a group of neurons), and each site carries one of two versions: the base model's weights or the fine-tuned model's weights. Because the two parents share coordinates, any combination can be built exactly, with no training, and measured on fixed prompts.
 
@@ -10,7 +10,7 @@ What is here works best for **fine-tunes of the same model**. Crossing **indepen
 
 > **Where things stand (December 13, 2026).** Tested on behavior read from sampled replies, every trait mapped here so far is close to additive across modules, and the cross map behaves much like a gradient-based attribution: integrated gradients ranks modules about as well, and in the one race the cross won, gradients averaged over random hybrids matched it. The earlier interaction claims (early x late refusal, redundancy among early modules) came from first-token scores and two-by-two block designs. In random hybrid libraries with judged replies they shrink to curvature near the parental extremes, not specific interactions between modules. What still holds: crossing models from different families with trained junctions keeps most of the recipient's skills (confirmed on held-out items); untrained crosses between independently trained models lose their skills; a module's effect depends on the network that reads it (background dependence); and the refusal map moves deeper with model size.
 
-> Working repository. Numbers are as of December 13, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
+> Working repository. Numbers are as of December 14, 2026. Several results are exploratory; every claim below names whether it was tested against a prediction filed before the data were seen.
 
 ---
 
@@ -58,14 +58,15 @@ The full per-experiment index, with numbers, files and filing status, is in [exp
 
 ---
 
-### 6. Judged replies: crosses match gradients (Dec 12 to 13)
+### 6. Judged replies: crosses match gradients (Dec 12 to 14)
 
-Four experiments score traits from sampled replies (judged by Claude Haiku 5.5, or by a frozen reply classifier for refusal) rather than first-token log-odds, and race module sets chosen by the cross against gradient-based picks on held-out prompts.
+Five experiments score traits from sampled replies (judged by Claude Haiku 5.5, or by a frozen reply classifier for refusal) rather than first-token log-odds, and race module sets chosen by the cross against gradient-based picks on held-out prompts.
 
 - **Misalignment in cross-family hybrids** (experiment 13). The same misalignment deltas were placed in their own model and, through trained junctions, in a model of another family. Six-module sets chosen by the cross close 0.12 (pair A) and 0.25 (pair C) more of the trait gap than attributions computed in the donor's own model, and tie attributions computed in the hybrid. The gap is background dependence: a gradient taken in the model that actually reads the weights does as well as the cross. **[filed]**
 - **Two misaligned fine-tunes crossed with each other** (experiment 14). Financial, medical and extreme-sports misalignment organisms of Qwen2.5-0.5B-Instruct **dilute** when mixed: mosaics are more aligned than their single-source halves predict (F x Med D = +6.1 alignment points, CI 5.1 to 7.2; every pair dilutes). The two changes sit in the same layers and partly cancel. **[filed]**
 - **Interaction panel in the misaligned model's own body** (experiment 15). 4,096 genotypes over all 168 modules and 147,456 judged replies found no module pair interactions (0 of 14,028 pass FDR). The cross ties the best gradient on held-out reverts (0.107 vs 0.124 of the gap). The non-additivity seen earlier was a property of the teacher-forced proxy. **[filed]**
 - **Refusal at 1.5B** (experiment 16). Installing the cross's modules into the base model beat single-parent integrated gradients (0.476 vs 0.403 of the gap, +0.073, CI 0.046 to 0.101); removing them from Instruct did not (0.208 vs 0.251). **[filed]** Gradients averaged over 64 random library hybrids reached 0.460, and the remaining difference (+0.025) is not significant after correction. **[exploratory]**
+- **Refusal near the parents** (experiment 17). Two backcross panels moved about 8 modules from one parent into the other (2,048 genotypes, 98,304 labeled replies). Module effects there rank almost unrelated to the 50/50 library's (Spearman 0.17 and -0.16), so background dependence holds. Pairs that pass FDR do not replicate across prompt halves. The cross mapped on these genotypes did not beat gradients averaged over the same genotypes (0.175 vs 0.175 removing from Instruct) or the library cross (0.313 vs 0.336 installing into base). **[filed]**
 
 Taken together: at module level these judged traits are additive, and no test has shown the cross beating gradients once gradients are taken in the right network or averaged over random hybrids. The one judged non-additivity that survives its scale control is the dilution between two misaligned fine-tunes (experiment 14). What crossing measures that a single-network gradient does not is background dependence itself (experiment 13), not better point prediction.
 

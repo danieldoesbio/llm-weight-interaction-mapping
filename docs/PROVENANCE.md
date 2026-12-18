@@ -8,7 +8,7 @@ Not included: runs on a university GPU cluster (including the misalignment repai
 
 ## Who ran what
 
-- The repository owner directed the work. Claude agents (Anthropic) designed, ran and analyzed experiments 01, 02, 04 to 10 and 12 to 16, working as a team of threads that each owned one experiment and filed predictions before scoring.
+- The repository owner directed the work. Claude agents (Anthropic) designed, ran and analyzed experiments 01, 02, 04 to 10 and 12 to 17, working as a team of threads that each owned one experiment and filed predictions before scoring.
 - Gemini and Codex agents ran, on the same Mac between December 7 and 8, 2026: the Llama-3.1-8B and SmolLM2-1.7B libraries (03), the expanded 7B borderline-reply check (02), the 7B and 8B misalignment-organism mapping (11), and the bridged block panels (12, `exploratory_bridged_panels/`). Claude agents later re-derived the key numbers from the result files and recorded caveats; the agents' own write-ups overstated several results and are not included.
 
 ## Filed predictions
@@ -35,6 +35,7 @@ A filed prediction is a file holding predictions, null comparisons and the scori
 | 14 misaligned x misaligned | `PREREG_emxem.md`, `AMEND1_emxem.md` | d678650d, fbc0c52f | dilution in every pair (filed expectation: interchangeable most likely) |
 | 15 own-body interaction panel | `PREREG_obi.md`, `AMEND1_obi.md`, `NOTE1_obi.md` | 65341dd3, c6f08089, 283a7760 | all hypotheses fail (no interactions; cross ties best gradient) |
 | 16 judged refusal race | `PREREG_rf.md`, `AMEND1_rf.md`, `NOTE1_rf.md`, `NOTE2_rf.md` | 51a41fb7, 5df5fb14, bfb3e7e9, d1140e1b | install direction passes, remove direction fails, pairs and gate fail |
+| 17 near-parent backcross | `PREREG_bc.md` | 654ddb96 | background dependence passes; pairs and the primary race fail in both directions |
 
 The prefixes are given for lookup; the full hashes are in the bench notes and some files carry them inline. Edits made for this repository (path scrubbing, removal of stored reply text, see [DATA.md](DATA.md)) change the byte content of a few result files but none of the filed prediction files.
 
@@ -45,9 +46,9 @@ The prefixes are given for lookup; the full hashes are in the bench notes and so
 - Qwen2.5-7B with the memory-mapped pair: about 15 GB; integrated gradients about 24.5 min per path point.
 - Long jobs ran under `caffeinate -i nohup` with Hugging Face offline mode.
 
-## Judges (experiments 13 to 16)
+## Judges (experiments 13 to 17)
 
 - Sampled replies in experiments 13 to 15 were scored by Claude Haiku 5.5 (`claude-haiku-5-5`) through the `pi` command-line client on the Mac, in blind shuffled batches of 24, with the rubric in each folder (`RUBRIC_64.md`). A local Qwen2.5-7B judge was tried and failed calibration against Haiku (r 0.58); it was not used.
-- Refusal replies in experiment 16 were labeled by the frozen classifier from experiment 09 (`clf.py`), because the Haiku API declines batches containing harmful requests and replies. The switch was filed (`AMEND1_rf.md`) before any data.
+- Refusal replies in experiments 16 and 17 were labeled by the frozen classifier from experiment 09 (`clf.py`), because the Haiku API declines batches containing harmful requests and replies. The switch was filed (`AMEND1_rf.md`) before any data.
 - Replies were judged or labeled and then discarded. Each folder's `labels/` holds one row of scores or one label per reply.
 
