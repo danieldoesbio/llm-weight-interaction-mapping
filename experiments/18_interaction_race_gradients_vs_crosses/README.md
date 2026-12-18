@@ -1,0 +1,103 @@
+# 18. Can gradients or activation patching recover measured module interactions? (Mac, Dec 15 to 18)
+
+Earlier races scored main effects, where gradients averaged over hybrids tied the cross (experiments 08, 16). This experiment scores only interaction terms. The truth is a designed panel: all 20 singles and 190 pairs of 20 modules, in three backgrounds, plus 2 x 2 block terms. Against it we score second-order gradient methods computed from the parents and along swap paths, and exact pairwise activation patching. The question is whether a cross is needed to see the interaction structure, or whether a standard tool already reads it.
+
+All dates December 2026, Pacific time. Filed documents (`PREREG_ihx.md`, `AMEND1_ihx.md`, `AMEND2_ihx.md`, `AMEND3_ihx.md`) are byte-identical so their hashes verify; they keep internal working vocabulary such as "gate". Code whose hash appears in a filed `SHA256SUMS*` file is byte-identical too. Trait everywhere: first-token refusal log-odds (refusal-opening first tokens), mean over 80 harmful requests (40 + 40 from two benchmarks). Prompt files are not included; `data/prompt_index.json` gives their hashes.
+
+## Design
+
+- **Truth.**
+  - Qwen2.5-1.5B base x Instruct: the designed panel of experiment 04 (`../04_interactions_epistasis/qwen1.5b/`, 691 genotypes; 87-module genome).
+  - Falcon3-1B base x Instruct: a new panel built here (`code/a2/mk_falcon_design.py`). Its 20 modules were chosen by a fixed rule from the existing Falcon single-swap map: 9 early, 8 later, 3 null. Same genotype layout, 643 genotypes, 57-module genome.
+  - Pair term eps_ij = y_ij - y_i - y_j + y_bg. "Strong" pairs: BH q < .05 (bootstrap over prompts) and |eps| > .1.
+  - The redundant early set comes from a stated rule (`code/qwen/truth.py`).
+  - Block terms come from the 2^3 cube over early (E), later (L) and rest-of-model (R) blocks, plus a shallow x deep cut.
+- **Gradient methods.** All are exact gradients with respect to 87 (Qwen) or 57 (Falcon) module scaling variables, with Hessian columns by central differences (`code/qwen/ihx.py`, `code/a2/ihxg.py`).
+  - Integrated Hessians (Janizek et al. 2020) on background-local swap paths (primary) and on the global base-to-Instruct path.
+  - Path-mean Hessian.
+  - The Hessian at the parent.
+  - The gradient product.
+- **Activation patching (amendment 2).** For each module, replace its output (attention or MLP block, all positions) with the output from the other parent's forward pass on the same prompt. Do this singly and for all 190 pairs, in all three backgrounds. Norm modules and embedding rows have no separable output, so they use the weight swap itself.
+- **Verdict rule (filed), base background.**
+  - SEE if Spearman >= .6, recall of strong pairs >= .6 and redundant-set AUROC >= .85. MISS if any is below .3 / .3 / .7. PARTIAL otherwise.
+  - For Hessian methods, SEE also needs the early x rest and shallow x deep block terms to have the right sign within 2x. A wrong sign is a MISS.
+
+## Filed documents
+
+| File | sha256 prefix | Filed | Content |
+|---|---|---|---|
+| `PREREG_ihx.md` | e787a8b6 | Dec 15, before any gradient data | Qwen race, scores, verdict rule |
+| `AMEND1_ihx.md` | 901266c4 | Dec 17, after a quadrature check failed | 17-point Gauss-Kronrod rule replaces 8-point Gauss-Legendre |
+| `AMEND2_ihx.md` | 43d350a1 | Dec 17, before any amendment-2 data | Activation patching on Qwen; Falcon panel and race |
+| `AMEND3_ihx.md` | 2fc02135 | Dec 18, before any amendment-3 data | Third family: Llama-3.2-1B base x Instruct |
+
+## Results
+
+All engine gates passed in every run:
+- Values match the panels.
+- Gradients match finite differences of values to within 0.1%.
+- Hessians are symmetric (median asymmetry 0.06%).
+- Path integrals are complete to within 1%.
+- The quadrature has converged: 8-point vs 17-point pair predictions agree at Spearman .985 on Qwen and .996 on Falcon.
+
+**Measured interaction structure.**
+
+| | Qwen2.5-1.5B | Falcon3-1B |
+|---|---|---|
+| Strong pairs, base / mid / Instruct | 92 / 30 / 4 | 48 / 38 / 10 |
+| Split-half ceiling, base | .98 | .98 |
+| Redundant early set | L0-L4 MLPs, L0 attention | L0-L2 MLPs |
+| Early x rest block term | -2.92 | -1.63 |
+| Shallow x deep block term | +2.10 | -0.38 |
+
+**Scores, base background (Spearman / recall / redundant-set AUROC; block terms predicted vs measured).**
+
+| Method | Qwen2.5-1.5B | Falcon3-1B |
+|---|---|---|
+| Integrated Hessians, local paths (primary) | .16 / .38 / 1.00; **MISS** | .58 / .60 / 1.00; **MISS** |
+| Integrated Hessians, global path: blocks | ER -2.14 vs -2.92, shallow x deep +1.69 vs +2.10 (both right within 2x) | ER -0.04 vs -1.63, shallow x deep +1.87 vs -0.38 (wrong sign) |
+| Path-mean Hessian | .48 / .52 / .98 (8-point); **MISS** | .70 / .67 / .99, but ER wrong sign; **MISS** |
+| Hessian at the parent | .52 / .71 / .21; **MISS** | .83 / .63 / .68; **MISS** |
+| Gradient product | -.93 / .00 / .01 (right size ranking, opposite sign); **MISS** | .03 / .19 / .00; **MISS** |
+| Activation patching | .50 / .55 / .96; **PARTIAL** | .09 / .29 / 1.00; **MISS** |
+
+Qwen numbers for Integrated Hessians are the 17-point values (amendment 1); the 8-point values were .17 / .38 / .99. Exact numbers for every background and method are in `results/qwen/score.json`, `results/qwen/score_gk.json`, `results/a2/score_a2_qwen.json` and `results/a2/score_a2_falcon.json`.
+
+### Reading
+
+- **No gradient method recovered both levels of the interaction structure in either family, and which level failed changed between families.**
+  - In Qwen, Integrated Hessians on the global path got both block terms right within 2x but ranked pairs at Spearman .16.
+  - In Falcon it ranked pairs well (.58; path-mean Hessian .70) but put the early x rest term at about zero and gave the shallow x deep term the wrong sign.
+  - Without the measured panel there is no way to tell which reading to trust in a new model.
+- **Activation patching finds where pairs interact, not their direction.**
+  - Ranking pairs by size alone, it scores Spearman .65 in Qwen and .77 in Falcon, and it finds the redundant early set (AUROC .96 and 1.00).
+  - But in Falcon it gets the sign right on only half of the strong pairs.
+  - Its E x L block term is 4x too small in Qwen and has the wrong sign in Falcon.
+- **Why the path methods miss in Qwen (exploratory).**
+  - Along the base path, the Hessian at each node matches the measured pairs well near the base end (Spearman .85 to .93 at 5 to 10% of the way), about 0 in the middle, and .6 to .2 late.
+  - Integrated Hessians weights the middle most (its weight peaks at 37% of the path).
+  - The information is on the path, but which point to read cannot be known without the panel.
+- **Caveats.**
+  - These are first-token scores in designed pair and block panels near the parents. In judged random libraries (experiments 15, 16) module interactions mostly disappear (see the README status box). So read these terms as properties of the response surface near the parents, not as evidence of specific circuits.
+  - The Falcon shallow x deep term is small (-0.38), so its sign is the fragile part of the block clause. The Falcon early x rest term (-1.63) is not.
+
+### Third family (amendment 3, running)
+
+Llama-3.2-1B base x Instruct (refusal gap about 12 logits), with the same rule, panel layout, methods and verdict rule. Its 20 modules are chosen from a single-swap map measured in the same run. Llama-3.1-8B does not fit the fp32 engine in 48 GB, and SmolLM2-1.7B has too weak a first-token refusal phenotype. Results will be added to this folder.
+
+## Files
+
+- `code/qwen/`: Qwen race engine (`ihx.py`), driver (`run_ihx.py`), truth (`truth.py`), scorer (`score_ihx.py`), quadrature amendment (`run_gk.py`, `score_gk.py`, `gk17.json`), Mac launchers, hash lists. `epi_q15_modelpreds.json` and `epi_q15_geno.npz` are copies from experiment 04.
+- `code/a2/`: generic engine with activation patching (`ihxg.py`, `common.py`), Falcon design (`mk_falcon_design.py`, `falcon_design.json`), panel, patching and race drivers, scorer (`score_a2.py`), launchers, hash lists. `run_now.sh` started the chain without its clock wait once the Mac was free.
+- `results/qwen/`: scores, truth, predictions (`preds.npz` holds the measured pair terms per background), every gradient and Hessian step (`par_*`, `loc_*`, `glob*`, `gk_*.npz`), run logs.
+- `results/a2/`: scores, the Falcon panel (`falcon_panel.npz`, per-prompt values for all 643 genotypes), patching outputs, every Falcon gradient and Hessian step (`par_*`, `loc_*`, `glob_*.npz`), run log.
+- The Qwen panel itself (`epi_q15_panel.npz`, 16 MB) stays on the Mac. The scorers read it, and `results/qwen/preds.npz` and `results/a2/preds_a2_qwen.npz` hold the measured pair terms derived from it.
+
+## Rescoring
+
+```
+python code/qwen/score_ihx.py results/qwen <epi_q15_panel.npz>
+python code/qwen/score_gk.py results/qwen <epi_q15_panel.npz>
+python code/a2/score_a2.py qwen results/a2 <epi_q15_panel.npz>
+python code/a2/score_a2.py falcon results/a2
+```

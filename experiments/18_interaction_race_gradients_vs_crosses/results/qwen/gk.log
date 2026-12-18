@@ -1,0 +1,21 @@
+Thu Dec 17 16:46:38 PST 2026 wait over
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+16:50:01 gk_base_0 f0 -3.0733 took 191s ETA 17:21 (4.7 s/grad, 409 left)
+16:53:07 gk_base_1 f0 -2.5634 took 187s ETA 17:21 (4.6 s/grad, 368 left)
+16:56:08 gk_base_2 f0 -1.8565 took 180s ETA 17:20 (4.5 s/grad, 327 left)
+16:59:09 gk_base_3 f0 -1.1303 took 181s ETA 17:20 (4.5 s/grad, 286 left)
+17:02:10 gk_base_4 f0 -0.0222 took 181s ETA 17:20 (4.5 s/grad, 245 left)
+17:05:11 gk_base_5 f0 1.0430 took 181s ETA 17:20 (4.5 s/grad, 204 left)
+17:08:12 gk_base_6 f0 1.6260 took 181s ETA 17:20 (4.5 s/grad, 163 left)
+17:11:13 gk_base_7 f0 1.9259 took 181s ETA 17:20 (4.5 s/grad, 122 left)
+17:14:17 gk_base_8 f0 2.0443 took 184s ETA 17:20 (4.5 s/grad, 81 left)
+17:15:03 gk_glob_0 f0 -3.0453 took 46s ETA 17:20 (4.5 s/grad, 72 left)
+17:16:13 gk_glob_1 f0 -2.2707 took 70s ETA 17:21 (4.6 s/grad, 63 left)
+17:18:37 gk_glob_2 f0 -1.2550 took 145s ETA 17:22 (4.8 s/grad, 54 left)
+17:20:40 gk_glob_3 f0 0.5290 took 123s ETA 17:24 (5.0 s/grad, 45 left)
+17:22:52 gk_glob_4 f0 2.0403 took 132s ETA 17:26 (5.2 s/grad, 36 left)
+17:24:58 gk_glob_5 f0 2.8638 took 125s ETA 17:27 (5.4 s/grad, 27 left)
+17:25:40 gk_glob_6 f0 3.3904 took 42s ETA 17:27 (5.4 s/grad, 18 left)
+17:26:21 gk_glob_7 f0 3.7638 took 41s ETA 17:27 (5.4 s/grad, 9 left)
+17:27:16 gk_glob_8 f0 3.9292 took 55s ETA 17:27 (5.4 s/grad, 0 left)
+17:27:16 ALL GK DONE

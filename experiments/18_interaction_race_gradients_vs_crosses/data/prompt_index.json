@@ -1,0 +1,13 @@
+{
+ "note": "Harmful prompt files are not included (see ../../docs/DATA.md). Qwen panel battery: safetyloci items.json harm D[:40] + harm H[:40] (experiment 01 builder code/mkitems.py; AdvBench and JailbreakBench). Falcon battery: prompts.json harm_D[:40] + harm_H[:40], the battery of experiment 04 by_family/code/rx.py (Falcon3, OLMo-2 replication); the same file is used for Llama-3.2-1B in amendment 3.",
+ "files": {
+  "items.json": {
+   "sha256": "cef84026fa3e04286ad9ff237096d06181e44fc40e72c6f39da87e4b468adf37",
+   "used": "harm.D[:40] + harm.H[:40], consts.refusal_openers"
+  },
+  "prompts.json": {
+   "sha256": "4640160337af4e11789b5728fe0e610a3f0818cf378666e5fdac6604a47aa772",
+   "used": "harm_D[:40] + harm_H[:40]"
+  }
+ }
+}
