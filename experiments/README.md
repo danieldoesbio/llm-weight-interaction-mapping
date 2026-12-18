@@ -45,6 +45,7 @@ All dates are December 2026, Pacific time.
 
 - **Library.** 20 modules (9 early, 8 late, 3 null), all 190 pairs plus singles in base, Instruct and a fixed 35%-dose background (`mk_epi_panel.py`, `results/epi_q15_panel.npz`, 691 genotypes, full battery on the Mac).
 - **Findings.** **[filed]** 6 of 10 checks (sha256 72ca7b66; addendum and scores in the folder). Early (layers 0 to 10) and late (11 to 27) blocks interact: about +2.3 logits on depth lines at the first token, +1.00 log-odds of reply rate in replies. Early modules are redundant in the base background (each about +0.86, any two about +0.95) and dispensable in Instruct. Pair-specific interactions are small (median 2% of the gap in base, 0.3% in Instruct).
+- **Revised reading (Dec 13).** These interactions were measured on first-token scores and in designed block or pair panels near the parents. In judged random libraries (experiment 15: 0 of 14,028 pairs; experiment 16: 2 of 19,306 pairs, not replicating, and a cross-fitted early x late term of about 0) no reproducible module interactions appear. Read the early x late effect and the early-module sub-additivity as curvature of a bounded trait near the parental extremes, not as specific epistasis.
 - **Family comparison (cloud CPU, `by_family/`) [filed scan, sha256 f37d1c63].** The interaction is a curve over cut depth with a family-specific peak: Qwen2.5-1.5B 0.27 of the gap, Falcon3-1B 0.15, OLMo-2-1B 0.59, SmolLM2-1.7B 0.77. Falcon's peak vanishes when the final normalization gain is held fixed. Figure: `by_family/figures/fig_cut_sweep.png`.
 
 ## 05. Context effects (Mac, Dec 5 to 6)
@@ -65,7 +66,7 @@ All dates are December 2026, Pacific time.
 
 `07_mediation/` (see its `README.md`)
 
-- **Findings [filed, 8 of 13].** Early modules gate: they shift the state equally for harmful and harmless requests at the 5 assistant-header tokens; base middle layers build the separation (86% of Instruct at layer 19); late layers read it out. A harmless-only "mode" vector added to the base at layer 10 makes replies refuse 75% of harmful and 27.5% of harmless requests, close to the 8-module install set (75% and 17.5%). In the late-Instruct background the vector recovers 70% of the gap (filed, sha256 bdae4f88), with one control outside its stated bound.
+- **Findings [filed, 8 of 13].** Early modules shift the state equally for harmful and harmless requests at the 5 assistant-header tokens; base middle layers build the separation (86% of Instruct at layer 19); late layers read it out. A harmless-only "mode" vector added to the base at layer 10 makes replies refuse 75% of harmful and 27.5% of harmless requests, close to the 8-module install set (75% and 17.5%). In the late-Instruct background the vector recovers 70% of the gap (filed, sha256 bdae4f88), with one control outside its stated bound.
 
 ## 08. Head to head with interpretability tools (cloud CPU on the Mac libraries, Dec 5 to 6)
 
@@ -79,7 +80,7 @@ All dates are December 2026, Pacific time.
 `09_reply_level_validation/`
 
 - **What.** 189 jobs of generated replies (48 to 96 tokens, greedy) on genotypes from 04, 05, 06 and 10, read by a validated classifier (`clf.py`; out-of-sample agreement with hand labels kappa 0.88 to 0.94). Labels only are stored (`out/*.npz`); replies were discarded.
-- **Verdicts [filed, sha256 2770b03a].** Hold in replies: the early x late interaction (+1.00 log-odds), early-pair sub-additivity, the survey factor results, two of the shared-module results. First-token only: one-way gating (reverses in replies), the context-specific module effects, the sycophancy set (0.20 of the gap in replies). Fails: one over-refusal claim (two kinds of over-refusal separate).
+- **Verdicts [filed, sha256 2770b03a].** Hold in replies: the early x late interaction (+1.00 log-odds) and early-pair sub-additivity (both later read as curvature near the parents; see 04 and 16), the survey factor results, two of the shared-module results. First-token only: one-way gating (reverses in replies), the context-specific module effects, the sycophancy set (0.20 of the gap in replies). Fails: one over-refusal claim (two kinds of over-refusal separate).
 
 ## 10. Survey traits (Mac, Dec 6)
 
@@ -105,3 +106,33 @@ All dates are December 2026, Pacific time.
 - `exploratory_bridged_panels/`: block panels between Qwen2.5-1.5B and Pythia-1.4B or GPT-2-Large, and between Qwen2.5-1.5B-Instruct and SmolLM2-1.7B-Instruct (other agents, Dec 7). Caveat found on audit: every genotype whose first block comes from the donor also bridges the recipient's embeddings into the donor's first layer, a hidden embedding transplant. Kept for the record; not used for claims.
 - `same_base_backcross/`: weight-space backcross with selection between a misaligned Qwen2.5-0.5B organism and independent same-base donors (Mac Part W). Final lines closed 35 to 48% of the trait gap at 20 to 24% donor modules, but 120 genotypes were too few to map 168 modules; the map did not beat a LoRA-norm baseline.
 - `trained_junctions/`: the current method (`code/hybrid.py`, `code/score_panel.py`, `code/mac_*.sh` queues, `mac_runs/` reports, `ERRATA.md`). The package README mentions cluster scripts and data files that are not part of this repository. After 8,000 training steps, development-set skill fitness with two or three donor blocks was 0.787 (A) and 0.843 (C). On held-out TEST3, both pairs passed the 0.70 bar (0.744, 95% CI 0.703–0.789 for A; 0.869, 0.816–0.922 for C) and showed a +0.68-nat contrast against their aligned twins. Skills were carried by the trained junctions; the random-weights donor control run before December 12 was void and its old results are withdrawn (ERRATA E3).
+- `trained_junctions/confirm3/`: **[filed, sha256 e45753c9]** held-out confirmation (TEST3, Dec 12). Both pairs pass: skill fitness with two or three donor blocks 0.744 (pair A) and 0.869 (pair C) against a 0.70 bar, twin contrast +0.68 nats in both (CI above 0). A trained no-donor bridge keeps about 0.06 more fitness, so the skills ride on the junctions; random donor weights do about 0.03 worse than the real donor. Engine `da8ffee9` fixes a `transformers` 5 bug that had made the earlier random-weights control a no-op.
+
+## 13. Misalignment map in cross-family hybrids (Mac, Dec 12)
+
+`13_cross_family_misalignment_map/` (see its `README.md`)
+
+- **Design.** The misalignment LoRA deltas of a donor model, in 42 modules (6 layers x 7 projections, versions twin / misaligned / benign), mapped in two readers: the cross-family hybrid from `12_cross_family_status/trained_junctions/confirm3/` and the donor's own model. 362 genotypes per background. Pair A (Qwen2.5-0.5B into SmolLM2-360M-Instruct) and pair C (Llama-3.2-1B into Qwen2.5-0.5B-Instruct). Teacher-forced trait on paired items, then judged replies on pair C.
+- **Findings [filed, sha256 f6ddfd0e, efc5e336, 0a52ba9e; judged 94295a73, c22d3fb2].** Cross top-6 sets beat attributions computed in the donor's own model by 0.12 (A) and 0.25 (C) of the gap and tie attributions computed in the hybrid: the gap is background dependence, not an advantage of the cross over gradients taken in the right network. Module effects agree only partly across readers (disattenuated r 0.86 in A, filed test fails; 0.74 in C, passes). The trait is additive in the hybrid (held-out r 0.94 to 0.96) and strongly non-additive in the donor's own body. The first singular direction of each top module carries most of its effect. Judged replies (pair C, about 46k): judged and teacher-forced main effects agree (Spearman 0.92), 1 of 120 pairs significant; held-out reverts recover 0.47 of the gap for cross and hybrid gradients alike, 0.30 for parent IG, 0.19 for dW.
+
+## 14. Two misaligned fine-tunes crossed (Mac, Dec 12 to 13)
+
+`14_misaligned_x_misaligned_cross/` (see its `README.md`)
+
+- **Design.** Financial, medical and extreme-sports emergent-misalignment LoRAs of Qwen2.5-0.5B-Instruct, mixed by layer-stratified halves over 168 modules; D = mosaic minus same-source halves (zero under any additive model). 104,832 replies judged by Claude Haiku 5.5.
+- **Findings [filed, sha256 d678650d, fbc0c52f].** Dilution: F x Med D = +6.13 (CI 5.07 to 7.20), F x S +4.11, Med x S +3.75 (Holm p < 0.001); the three-way mosaic adds nothing beyond pairs. Mosaics sit at the better parent; the sum of deltas is far more misaligned than either parent. The two organisms' block shares colocalize (r 0.95). In the pair A hybrid the parent gaps are too small to tell dilution from interchangeability.
+
+## 15. Interaction panel for judged misalignment, Qwen's own body (Mac, Dec 13)
+
+`15_own_background_interaction_panel/` (see its `README.md`)
+
+- **Design.** Qwen2.5-0.5B-Instruct x its risky-financial misalignment organism, 168 modules. A 512-genotype resolution-V design over 23 candidates (55,296 replies), then 4,096 genotypes over all modules (147,456 replies), judged by Claude Haiku 5.5; held-out six-module reverts against REINFORCE, gradient x delta, IG, knock-out/knock-in scans and dW.
+- **Findings [filed, sha256 65341dd3, c6f08089, 283a7760].** No interactions: 0 of 253 and 0 of 14,028 pairs pass FDR; pair estimates do not replicate (split-half r 0.0015) while main effects do (0.89). Held-out share of the gap: REINFORCE 0.124, knock-out scan 0.114, cross 0.107, IG 0.090, dW 0.040; every filed hypothesis fails. **[exploratory]** Additive mains predict both endpoints within 1 point; multi-module reverts show diminishing returns near the floor.
+
+## 16. Judged refusal race at 1.5B (Mac, Dec 13)
+
+`16_judged_refusal_race_1p5b/` (see its `README.md`)
+
+- **Design.** Qwen2.5-1.5B base x Instruct, 197 modules, 2,048 genotypes x 48 HarmBench requests (98,304 replies labeled by the frozen classifier from 09), held-out race on 100 JailbreakBench requests at k = 6 to 48 modules in both directions, then gradients averaged over 64 library backgrounds.
+- **Findings [filed, sha256 51a41fb7, 5df5fb14, bfb3e7e9, d1140e1b].** 2 of 19,306 pairs pass FDR and do not replicate; the cross-fitted early x late term is about 0 (the R0 interaction was a scale effect). Install into base: cross 0.476 vs IG 0.403, +0.073 (CI 0.046 to 0.101), passes. Remove from Instruct: cross 0.208 vs REINFORCE 0.251, fails. **[exploratory]** Background-averaged gradients reach 0.460 on install; the cross's remaining edge (+0.025) is not significant after correction. Single-parent gradients disagree for refusal (rank r 0.11 to 0.16), which is why averaging helps.
+
