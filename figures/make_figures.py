@@ -1,8 +1,10 @@
-"""Build the three README figures.
+"""Build the four README figures.
 
 Figure 1 is computed from the saved analysis file of the Qwen2.5-1.5B panel.
 Figures 2 and 3 plot summary numbers that were audited elsewhere in the project; each
 number is listed below with the file it comes from, so the figure can be re-checked.
+Figure 4 is computed from the score files of experiment 18 and its block-term bootstrap
+(experiments/18_interaction_race_gradients_vs_crosses/results/).
 
 Run from the repository root:  python figures/make_figures.py
 """
@@ -144,6 +146,85 @@ def fig3_cross_family():
     plt.close(fig)
 
 
+def fig4_interaction_race():
+    # Experiment 18. Pair level: Spearman of each method's predicted pair terms with the 190 measured pair terms,
+    # base background (results/qwen/score.json, score_gk.json for Integrated Hessians K17; results/a2/score_a2_qwen.json
+    # for Qwen patching; results/a2/score_a2_falcon.json; results/a3/score_a2_llama.json).
+    # Block level: early x rest-of-model term (ER), averaged over the two reference backgrounds, measured with a 95%
+    # bootstrap CI over prompts (results/block_ci.json, code/block_ci.py) vs the global-path predictions
+    # (Integrated Hessians K17; path-mean Hessian K17 for Falcon and Llama, 8-point for Qwen).
+    E = os.path.join(ROOT, "experiments/18_interaction_race_gradients_vs_crosses/results")
+    J = lambda f: json.load(open(os.path.join(E, f)))
+    q, qg, qp, fa, la, ci = (J("qwen/score.json"), J("qwen/score_gk.json"), J("a2/score_a2_qwen.json"),
+                             J("a2/score_a2_falcon.json"), J("a3/score_a2_llama.json"), J("block_ci.json"))
+    fams = ["Qwen2.5-1.5B", "Falcon3-1B", "Llama-3.2-1B"]
+    m = lambda d, k: d["methods"][k]["base"]["spearman"]
+    pairs = {
+        "Integrated Hessians": [qg["IH_local_K17"]["spearman"], m(fa, "IH_local"), m(la, "IH_local")],
+        "Path-mean Hessian": [q["methods"]["base"]["PMH_local"]["spearman"], m(fa, "PMH_local"), m(la, "PMH_local")],
+        "Hessian at the parent": [q["methods"]["base"]["Hpar"]["spearman"], m(fa, "Hpar"), m(la, "Hpar")],
+        "Gradient product": [q["methods"]["base"]["GP"]["spearman"], m(fa, "GP"), m(la, "GP")],
+        "Activation patching": [qp["methods"]["PATCH"]["base"]["spearman"], m(fa, "PATCH"), m(la, "PATCH")],
+    }
+    cols = {"Integrated Hessians": BLUE, "Path-mean Hessian": AQUA, "Hessian at the parent": "#7a5af5",
+            "Gradient product": INK2, "Activation patching": ORANGE}
+    meas = [ci[k]["ER"] for k in ("qwen", "falcon", "llama")]
+    ih = [qg["blocks_K17"]["ER"], fa["blocks"]["IH_global"]["ER"]["pred"], la["blocks"]["IH_global"]["ER"]["pred"]]
+    pmh = [q["blocks"]["PMH_global"]["ER"]["pred"], fa["blocks"]["PMH_global"]["ER"]["pred"], la["blocks"]["PMH_global"]["ER"]["pred"]]
+
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4.4), gridspec_kw={"width_ratios": [1.25, 1.25, 0.9]})
+    ax = axes[0]
+    y = np.arange(3)[::-1]
+    ax.axvspan(0.6, 1.0, color=AQUA, alpha=0.10, linewidth=0)
+    ax.axvspan(-1.0, 0.3, color=ORANGE, alpha=0.07, linewidth=0)
+    ax.text(0.8, 2.62, "pass bar\n(>= .60)", fontsize=7.5, color=INK2, ha="center", va="top")
+    ax.text(-0.35, 2.62, "miss\n(< .30)", fontsize=7.5, color=INK2, ha="center", va="top")
+    for j, (lab, vals) in enumerate(pairs.items()):
+        ax.scatter(vals, y + (j - 2) * 0.12, s=42, color=cols[lab], edgecolor="white", linewidth=0.8, label=lab, zorder=3)
+    ax.set_yticks(y, fams); ax.set_xlim(-1.0, 1.0); ax.set_ylim(-0.5, 2.7)
+    ax.axvline(0, color=INK2, linewidth=0.8)
+    ax.set_xlabel("Spearman with the 190 measured pair terms (base)")
+    ax.set_title("A. Pair terms: ranked well in Falcon and Llama, not in Qwen", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="lower left", fontsize=7, ncol=1, bbox_to_anchor=(0.0, 0.0))
+
+    ax = axes[1]
+    for i, f in enumerate(fams):
+        yy = y[i]
+        ax.errorbar(meas[i]["est"], yy + 0.15, xerr=[[meas[i]["est"] - meas[i]["lo"]], [meas[i]["hi"] - meas[i]["est"]]],
+                    fmt="s", color=INK, ms=7, capsize=3, elinewidth=1.2, label="Measured in the panel (95% CI)" if i == 0 else None, zorder=4)
+        ax.scatter(ih[i], yy, s=48, color=BLUE, edgecolor="white", linewidth=0.8, label="Integrated Hessians" if i == 0 else None, zorder=3)
+        ax.scatter(pmh[i], yy - 0.15, s=48, color=AQUA, edgecolor="white", linewidth=0.8, label="Path-mean Hessian" if i == 0 else None, zorder=3)
+    ax.axvline(0, color=INK2, linewidth=0.8)
+    ax.set_yticks(y, fams); ax.set_ylim(-0.5, 2.7); ax.set_xlim(-6, 3.5)
+    ax.set_xlabel("Early x rest-of-model block term (logits)")
+    ax.text(3.3, -0.42, "gradients match it only in Qwen", fontsize=7.5, color=INK2, ha="right")
+    ax.set_title("B. Early x rest block term: its sign flips by family", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper right", fontsize=7)
+
+    ax = axes[2]
+    ax.axis("off"); ax.grid(False)
+    ax.set_title("C. What each approach recovers", loc="left", fontsize=10, color=INK)
+    rows = [("", "Pairs", "Blocks"),
+            ("Qwen2.5-1.5B", "no", "yes (IH)"),
+            ("Falcon3-1B", "yes (PMH)", "no"),
+            ("Llama-3.2-1B", "borderline", "no"),
+            ("Designed panel", "measured", "measured")]
+    colr = {"no": ORANGE, "yes (IH)": BLUE, "yes (PMH)": AQUA, "borderline": INK2, "measured": INK}
+    for r, row in enumerate(rows):
+        yy = 0.86 - r * 0.15
+        for c, (txt, x) in enumerate(zip(row, (0.0, 0.50, 0.80))):
+            bold = r == 0 or c == 0
+            ax.text(x, yy, txt, fontsize=9, color=colr.get(txt, INK) if c else INK, fontweight="bold" if bold else "normal",
+                    ha="left" if c == 0 else "center", va="center", transform=ax.transAxes)
+    ax.plot([0, 1], [0.79, 0.79], color=GRID, transform=ax.transAxes, linewidth=1)
+    ax.plot([0, 1], [0.335, 0.335], color=GRID, transform=ax.transAxes, linewidth=1)
+    ax.text(0.0, 0.10, "Best gradient or patching method per level, by the filed\nrule on base (pairs: Spearman, recall and redundancy\nAUROC; blocks: early x rest and shallow x deep terms\nright in sign within 2x). No method passes both levels\nin any family.",
+            fontsize=7.5, color=INK2, va="top", transform=ax.transAxes)
+    fig.tight_layout()
+    fig.savefig(os.path.join(OUT, "fig4_interaction_race_three_families.png"))
+    plt.close(fig)
+
+
 if __name__ == "__main__":
-    fig1_locus_map(); fig2_scale(); fig3_cross_family()
+    fig1_locus_map(); fig2_scale(); fig3_cross_family(); fig4_interaction_race()
     print("wrote figures to", OUT)

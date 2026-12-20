@@ -41,6 +41,10 @@ All engine gates passed in every run:
 - Path integrals are complete to within 1%.
 - The quadrature has converged: 8-point vs 17-point pair predictions agree at Spearman .985 on Qwen, .996 on Falcon and .9996 on Llama.
 
+![Interaction race in three families](../../figures/fig4_interaction_race_three_families.png)
+
+*A: Spearman of each method's predicted pair terms with the 190 measured pair terms, base background; the shaded bands are the filed pass (>= .60) and miss (< .30) lines for this score (the rule also needs recall and redundant-set AUROC). B: the early x rest-of-model block term, measured (95% bootstrap CI over prompts) and predicted on the global path. C: which level the best method recovers by the filed rule. Drawn by `figures/make_figures.py` from the score files and `results/block_ci.json`.*
+
 **Measured interaction structure.**
 
 | | Qwen2.5-1.5B | Falcon3-1B | Llama-3.2-1B |
@@ -48,8 +52,11 @@ All engine gates passed in every run:
 | Strong pairs, base / mid / Instruct | 92 / 30 / 4 | 48 / 38 / 10 | 58 / 23 / 75 |
 | Split-half ceiling, base | .98 | .98 | .98 |
 | Redundant early set | L0-L4 MLPs, L0 attention | L0-L2 MLPs | L0 attention and MLP, L2 attention |
-| Early x rest block term | -2.92 | -1.63 | +1.76 (95% CI +1.32 to +2.16) |
-| Shallow x deep block term | +2.10 | -0.38 | +6.77 |
+| Early x rest block term (95% CI) | -2.92 (-3.21 to -2.64) | -1.63 (-2.00 to -1.23) | +1.76 (+1.32 to +2.16) |
+| Shallow x deep block term (95% CI) | +2.10 (+1.73 to +2.45) | -0.38 (-0.89 to +0.12) | +6.77 (+6.31 to +7.23) |
+| Early x late block term | +0.68 | +0.62 | +0.98 |
+
+Block terms are averaged over the two reference backgrounds of the 2 x 2 x 2 block design; the 95% intervals come from 2,000 bootstrap resamples of the 80 prompts (`code/block_ci.py`, output `results/block_ci.json`; the Qwen interval reads the Qwen panel, which stays on the Mac).
 
 **Scores, base background (Spearman / recall / redundant-set AUROC; block terms predicted vs measured).**
 
@@ -82,7 +89,7 @@ Qwen numbers for Integrated Hessians are the 17-point values (amendment 1); the 
   - The information is on the path, but which point to read cannot be known without the panel.
 - **Caveats.**
   - These are first-token scores in designed pair and block panels near the parents. In judged random libraries (experiments 15, 16) module interactions mostly disappear (see the README status box). So read these terms as properties of the response surface near the parents, not as evidence of specific circuits.
-  - The Falcon shallow x deep term is small (-0.38), so its sign is the fragile part of the block clause. The Falcon early x rest term (-1.63) is not.
+  - The Falcon shallow x deep term is small and its 95% interval includes zero (-0.38, -0.89 to +0.12), so its sign is not established and the Falcon block failure rests on the early x rest term (-1.63, -2.00 to -1.23), which Integrated Hessians puts at -0.04 and path-mean Hessian at +0.19.
   - Llama's pair scores for Integrated Hessians (Spearman .595) sit on the .60 bar, so on pairs alone it is borderline, not a clear SEE. Pair recovery drops away from the base background in Falcon and Llama (Llama mid .32, Instruct .36).
 
 ### Third family (amendment 3)
@@ -96,6 +103,7 @@ Llama-3.2-1B base x Instruct (first-token refusal gap about 12 logits: base -6.7
 - `results/qwen/`: scores, truth, predictions (`preds.npz` holds the measured pair terms per background), every gradient and Hessian step (`par_*`, `loc_*`, `glob*`, `gk_*.npz`), run logs.
 - `code/a3/`: the amendment-2 bundle with a `llama` mode (`common.py`, `--model` flags, a fixed chat-template date in `ihxg.py`), the singles map and design rule (`run_singles.py`, `mk_llama_design.py`, `llama_design.json`), launchers, the power throttle, hash lists.
 - `results/a3/`: scores (`score_a2_llama.json`), the Llama singles and panel (`llama_singles.json`, `llama_panel.npz`), patching outputs, every gradient and Hessian step, run log.
+- `code/block_ci.py`, `results/block_ci.json`: bootstrap intervals of the measured block terms in all three families (added after scoring; not part of any filed rule).
 - `results/a2/`: scores, the Falcon panel (`falcon_panel.npz`, per-prompt values for all 643 genotypes), patching outputs, every Falcon gradient and Hessian step (`par_*`, `loc_*`, `glob_*.npz`), run log.
 - The Qwen panel itself (`epi_q15_panel.npz`, 16 MB) stays on the Mac. The scorers read it, and `results/qwen/preds.npz` and `results/a2/preds_a2_qwen.npz` hold the measured pair terms derived from it.
 
