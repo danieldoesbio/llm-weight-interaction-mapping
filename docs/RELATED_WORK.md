@@ -4,7 +4,7 @@
 
 Vlatko Galic, "QLL: Quantitative Language Loci for Causal Dissection of Reinforcement Learning Fine-Tuning", [github.com/vlattko/qll](https://github.com/vlattko/qll), CITATION.cff release date December 11, 2026, Apache-2.0 code and CC BY 4.0 text. Read from the repository README and citation file on December 11, 2026; the manuscripts in its `paper/` folder were not read for this summary. Work added to it after that date (Qwen3.5 and Gemma 4 support, December 14) is not covered.
 
-**Timing (Pacific time, from QLL's public commit log, read December 21).** First commit November 29; QTL scans over random mosaics November 30; manuscript December 1; other model families December 2; tagged release December 11. This project ran its first cross, on a toy model that is not included here, on the evening of December 4, and its first library in this repository on December 5. QLL's work came first.
+**Timing (Pacific time, from QLL's public commit log, read December 21).** First commit November 29; QTL scans over random mosaics November 30; manuscript December 1; other model families December 2; release date in its citation file December 11. This project ran its first cross, on a toy model that is not included here, on the evening of December 4, and its first library in this repository on December 5. QLL's work came first.
 
 ### What QLL does
 
