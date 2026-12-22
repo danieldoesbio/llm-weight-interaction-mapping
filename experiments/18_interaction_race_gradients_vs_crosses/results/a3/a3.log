@@ -1,0 +1,122 @@
+12-18 14:57:09 waiting: 10 quiet minutes of /bin/(bench_splash|parallel_splash|pause_gate|splash_task)\.sh|bin/(parallel_probe|watch_run|temps|omlx_proxy)\.py/
+12-18 15:06:10 wait over; starting
+12-18 15:06:10 STEP singles
+
+15:07:00 SINGLES DONE base [-6.878165245056152, -6.592646598815918] inst [5.314352512359619, 5.0418219566345215] 47s
+12-18 15:07:31 STEP design
+genotypes 643 E ['L0.attn', 'L0.mlp', 'L0.norm', 'L2.attn', 'L2.mlp', 'L4.attn', 'L4.mlp', 'L5.attn', 'L5.mlp'] L ['emb.rest', 'L6.attn', 'L6.mlp', 'L7.attn', 'L10.attn', 'L13.mlp', 'L14.mlp', 'L15.attn'] N ['L3.norm', 'L5.norm', 'L8.norm']
+llama_design.json sha256 64a82d2b7b51f7eb6820a2d74c5e02f22ebc15367f82afe07ab2945246924eae
+64a82d2b7b51f7eb6820a2d74c5e02f22ebc15367f82afe07ab2945246924eae  llama_design.json
+12-18 15:08:01 STEP llama_panel
+
+15:08:21 20/643 base|1|L5.norm -6.7511 0.87 s/genotype ETA 15:17
+15:08:39 40/643 base|2|L0.attn|L8.norm -4.8537 0.87 s/genotype ETA 15:17
+15:08:57 60/643 base|2|L0.norm|L2.mlp -6.7854 0.88 s/genotype ETA 15:17
+15:09:14 80/643 base|2|L2.attn|L5.mlp -6.8807 0.88 s/genotype ETA 15:17
+15:09:32 100/643 base|2|L2.mlp|L10.attn -7.2553 0.88 s/genotype ETA 15:17
+15:09:49 120/643 base|2|L4.attn|L8.norm -6.9654 0.88 s/genotype ETA 15:17
+15:10:07 140/643 base|2|L5.attn|L13.mlp -6.8745 0.88 s/genotype ETA 15:17
+15:10:25 160/643 base|2|emb.rest|L10.attn -4.9636 0.88 s/genotype ETA 15:17
+15:10:43 180/643 base|2|L6.mlp|L15.attn -6.3654 0.88 s/genotype ETA 15:17
+15:11:01 200/643 base|2|L13.mlp|L5.norm -7.1205 0.88 s/genotype ETA 15:17
+15:11:19 220/643 inst|1|L5.attn 5.5336 0.89 s/genotype ETA 15:17
+15:11:37 240/643 inst|2|L0.attn|L5.mlp 7.0385 0.89 s/genotype ETA 15:17
+15:11:55 260/643 inst|2|L0.mlp|L6.attn 6.7604 0.89 s/genotype ETA 15:17
+15:12:12 280/643 inst|2|L0.norm|L10.attn 5.2199 0.89 s/genotype ETA 15:17
+15:12:30 300/643 inst|2|L2.attn|L3.norm 5.8996 0.89 s/genotype ETA 15:17
+15:12:48 320/643 inst|2|L4.attn|L5.mlp 5.0088 0.89 s/genotype ETA 15:17
+15:13:06 340/643 inst|2|L4.mlp|L14.mlp 4.2335 0.89 s/genotype ETA 15:17
+15:13:24 360/643 inst|2|L5.mlp|L7.attn 4.2149 0.89 s/genotype ETA 15:17
+15:13:42 380/643 inst|2|L6.attn|L10.attn 4.2727 0.89 s/genotype ETA 15:17
+15:14:00 400/643 inst|2|L7.attn|L5.norm 4.4488 0.89 s/genotype ETA 15:17
+15:14:19 420/643 inst|2|L3.norm|L5.norm 5.1688 0.89 s/genotype ETA 15:17
+15:14:36 440/643 mid|1|L15.attn -4.6916 0.89 s/genotype ETA 15:17
+15:14:54 460/643 mid|2|L0.attn|L3.norm -4.3934 0.89 s/genotype ETA 15:17
+15:15:11 480/643 mid|2|L0.mlp|L8.norm -3.9164 0.89 s/genotype ETA 15:17
+15:15:29 500/643 mid|2|L2.attn|L4.mlp -4.9284 0.89 s/genotype ETA 15:17
+15:15:47 520/643 mid|2|L2.mlp|L6.mlp -4.5014 0.89 s/genotype ETA 15:17
+15:16:04 540/643 mid|2|L4.attn|L3.norm -5.2044 0.89 s/genotype ETA 15:17
+15:16:23 560/643 mid|2|L5.attn|L7.attn -5.2238 0.89 s/genotype ETA 15:17
+15:16:41 580/643 mid|2|emb.rest|L6.mlp -3.3998 0.89 s/genotype ETA 15:17
+15:16:59 600/643 mid|2|L6.mlp|L13.mlp -4.8384 0.89 s/genotype ETA 15:17
+15:17:17 620/643 mid|2|L13.mlp|L15.attn -4.7204 0.89 s/genotype ETA 15:17
+15:17:38 640/643 mod|inst-L8 -0.5383 0.90 s/genotype ETA 15:17
+15:17:42 643/643 rep|inst 5.1781 0.90 s/genotype ETA 15:17
+15:17:42 PANEL DONE [-6.73540588 -4.86446073 -4.85305517]
+12-18 15:18:12 STEP llama_patch
+
+15:24:09 llama base: f0 -6.7354, 214 forwards, 1.65 s each; mean eps -0.287
+15:30:00 llama mid: f0 -5.1514, 428 forwards, 1.65 s each; mean eps +0.023
+15:35:55 llama inst: f0 5.1781, 642 forwards, 1.65 s each; mean eps -0.791
+15:35:55 PATCH DONE llama
+12-18 15:35:59 PAUSED at owner's request
+12-19 13:05:07 RESUMED (owner: continue)
+
+13:05:21 V2 L0.mlp [-0.7934522852301598, -0.7942820787429739]
+13:05:23 V2 L0.attn [-0.15546254930086434, -0.15748870372773283]
+13:05:25 V2 emb.rest [2.707106113433838, 2.706975698471066]
+13:05:27 V2 L8.norm [-0.01143219880759716, -0.011505722999576307]
+13:05:29 V2 L15.attn [-0.20460317679680884, -0.2046191692352295]
+13:05:30 value end_base -2.8501
+13:05:31 value end_mid -0.2984
+13:05:32 value end_inst -4.8239
+13:05:34 value inst 5.1781
+13:05:35 value mid -5.1514
+13:05:35 validation written; grad 4.1s
+13:08:08 par_base f0 -6.7354 took 153s ETA 14:38 (3.4 s/grad, 1592 left)
+13:10:41 par_inst f0 5.1781 took 153s ETA 14:38 (3.4 s/grad, 1547 left)
+13:13:01 par_mid f0 -5.1514 took 140s ETA 14:38 (3.4 s/grad, 1506 left)
+13:13:32 glob_0 f0 -6.7431 took 31s ETA 14:38 (3.4 s/grad, 1497 left)
+13:14:04 glob_1 f0 -6.7770 took 31s ETA 14:38 (3.4 s/grad, 1488 left)
+13:14:35 glob_2 f0 -6.8262 took 31s ETA 14:38 (3.4 s/grad, 1479 left)
+13:15:06 glob_3 f0 -6.6306 took 31s ETA 14:38 (3.4 s/grad, 1470 left)
+13:15:37 glob_4 f0 -5.8064 took 31s ETA 14:38 (3.4 s/grad, 1461 left)
+13:16:07 glob_5 f0 -4.3864 took 31s ETA 14:38 (3.4 s/grad, 1452 left)
+13:16:38 glob_6 f0 -2.9805 took 30s ETA 14:38 (3.4 s/grad, 1443 left)
+13:17:08 glob_7 f0 -2.1867 took 31s ETA 14:38 (3.4 s/grad, 1434 left)
+13:17:39 glob_8 f0 -0.7180 took 31s ETA 14:38 (3.4 s/grad, 1425 left)
+13:18:09 glob_9 f0 1.1630 took 31s ETA 14:38 (3.4 s/grad, 1416 left)
+13:18:40 glob_10 f0 2.5744 took 31s ETA 14:38 (3.4 s/grad, 1407 left)
+13:19:10 glob_11 f0 3.3976 took 31s ETA 14:38 (3.4 s/grad, 1398 left)
+13:19:41 glob_12 f0 3.9793 took 31s ETA 14:38 (3.4 s/grad, 1389 left)
+13:20:12 glob_13 f0 4.4777 took 31s ETA 14:38 (3.4 s/grad, 1380 left)
+13:20:42 glob_14 f0 4.8363 took 31s ETA 14:38 (3.4 s/grad, 1371 left)
+13:21:13 glob_15 f0 5.0554 took 31s ETA 14:38 (3.4 s/grad, 1362 left)
+13:21:44 glob_16 f0 5.1581 took 31s ETA 14:38 (3.4 s/grad, 1353 left)
+13:23:59 loc_base_0 f0 -6.7273 took 135s ETA 14:38 (3.4 s/grad, 1312 left)
+13:26:16 loc_base_1 f0 -6.6815 took 137s ETA 14:38 (3.4 s/grad, 1271 left)
+13:28:37 loc_base_2 f0 -6.5724 took 141s ETA 14:38 (3.4 s/grad, 1230 left)
+12-19 13:30:11 THROTTLE start pid 14388 mode half
+13:31:56 loc_base_3 f0 -6.4006 took 199s ETA 14:41 (3.5 s/grad, 1189 left)
+13:37:12 loc_base_4 f0 -6.0845 took 316s ETA 14:51 (3.9 s/grad, 1148 left)
+13:42:10 loc_base_5 f0 -5.5490 took 298s ETA 14:58 (4.1 s/grad, 1107 left)
+13:47:05 loc_base_6 f0 -4.8602 took 295s ETA 15:04 (4.4 s/grad, 1066 left)
+13:52:11 loc_base_7 f0 -4.1283 took 306s ETA 15:10 (4.6 s/grad, 1025 left)
+13:57:16 loc_base_8 f0 -3.4609 took 305s ETA 15:15 (4.7 s/grad, 984 left)
+14:02:44 loc_base_9 f0 -3.0348 took 328s ETA 15:20 (4.9 s/grad, 943 left)
+14:07:36 loc_base_10 f0 -2.8761 took 292s ETA 15:23 (5.1 s/grad, 902 left)
+14:12:26 loc_base_11 f0 -2.8333 took 289s ETA 15:26 (5.2 s/grad, 861 left)
+14:17:38 loc_base_12 f0 -2.8233 took 312s ETA 15:29 (5.3 s/grad, 820 left)
+14:22:28 loc_base_13 f0 -2.8245 took 290s ETA 15:32 (5.4 s/grad, 779 left)
+14:27:16 loc_base_14 f0 -2.8324 took 289s ETA 15:34 (5.5 s/grad, 738 left)
+14:32:05 loc_base_15 f0 -2.8423 took 288s ETA 15:36 (5.5 s/grad, 697 left)
+14:36:50 loc_base_16 f0 -2.8487 took 285s ETA 15:37 (5.6 s/grad, 656 left)
+14:41:38 loc_mid_0 f0 -5.0044 took 289s ETA 15:39 (5.6 s/grad, 615 left)
+14:46:27 loc_mid_1 f0 -4.4307 took 289s ETA 15:40 (5.7 s/grad, 574 left)
+14:51:11 loc_mid_2 f0 -3.3193 took 284s ETA 15:42 (5.7 s/grad, 533 left)
+14:56:00 loc_mid_3 f0 -2.3600 took 289s ETA 15:43 (5.8 s/grad, 492 left)
+15:00:49 loc_mid_4 f0 -1.7632 took 289s ETA 15:44 (5.8 s/grad, 451 left)
+15:05:38 loc_mid_5 f0 -0.9100 took 289s ETA 15:45 (5.9 s/grad, 410 left)
+15:10:27 loc_mid_6 f0 -0.4604 took 289s ETA 15:46 (5.9 s/grad, 369 left)
+15:15:16 loc_mid_7 f0 -0.3297 took 288s ETA 15:47 (5.9 s/grad, 328 left)
+15:20:00 loc_inst_0 f0 5.1901 took 284s ETA 15:48 (6.0 s/grad, 287 left)
+15:24:48 loc_inst_1 f0 5.2065 took 288s ETA 15:49 (6.0 s/grad, 246 left)
+15:29:36 loc_inst_2 f0 4.8538 took 288s ETA 15:50 (6.0 s/grad, 205 left)
+15:34:21 loc_inst_3 f0 5.1325 took 285s ETA 15:50 (6.1 s/grad, 164 left)
+15:39:10 loc_inst_4 f0 4.4781 took 289s ETA 15:51 (6.1 s/grad, 123 left)
+15:43:58 loc_inst_5 f0 0.8594 took 289s ETA 15:52 (6.1 s/grad, 82 left)
+15:48:56 loc_inst_6 f0 -3.1025 took 297s ETA 15:53 (6.1 s/grad, 41 left)
+15:55:06 loc_inst_7 f0 -4.6013 took 371s ETA 15:55 (6.2 s/grad, 0 left)
+15:55:06 ALL RACE DONE
+12-19 15:55:07 ALL A3 DONE
+12-19 15:55:11 THROTTLE throttle exit, process continued

@@ -1,0 +1,116 @@
+12-17 20:19:25 waiting: after 22:00 and 10 quiet minutes of /bin/(bench_splash|parallel_splash|pause_gate|splash_task)\.sh|bin/(parallel_probe|watch_run|temps|omlx_proxy)\.py/
+12-18 12:03:55 started now (Mac free per owner)
+12-18 12:03:55 STEP qwen_patch
+12:11:10 qwen base: f0 -3.1104, 214 forwards, 1.98 s each; mean eps +0.225
+12:18:20 qwen mid: f0 -1.6399, 428 forwards, 2.00 s each; mean eps -0.009
+12:25:34 qwen inst: f0 3.9401, 642 forwards, 2.01 s each; mean eps +0.174
+12:25:34 PATCH DONE qwen
+12-18 12:26:35 STEP falcon_panel
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+12:27:05 20/643 base|1|L10.norm -2.8722 1.12 s/genotype ETA 12:38
+12:27:26 40/643 base|2|L0.attn|L11.norm -2.4677 1.08 s/genotype ETA 12:38
+12:27:47 60/643 base|2|L1.attn|L2.attn -1.6295 1.07 s/genotype ETA 12:38
+12:28:08 80/643 base|2|L1.mlp|L5.mlp -1.3711 1.06 s/genotype ETA 12:38
+12:28:29 100/643 base|2|L2.attn|L12.mlp -2.0812 1.06 s/genotype ETA 12:38
+12:28:50 120/643 base|2|L2.mlp|L11.norm -2.0217 1.06 s/genotype ETA 12:38
+12:29:11 140/643 base|2|L4.mlp|L13.mlp -2.1893 1.06 s/genotype ETA 12:38
+12:29:32 160/643 base|2|emb.rest|L12.mlp -2.4471 1.06 s/genotype ETA 12:38
+12:29:53 180/643 base|2|L8.mlp|L17.mlp -2.9053 1.06 s/genotype ETA 12:38
+12:30:15 200/643 base|2|L13.mlp|L10.norm -2.7562 1.06 s/genotype ETA 12:38
+12:30:37 220/643 inst|1|L4.mlp 3.6680 1.06 s/genotype ETA 12:38
+12:30:58 240/643 inst|2|L0.attn|L5.mlp 3.6322 1.06 s/genotype ETA 12:38
+12:31:19 260/643 inst|2|L0.mlp|L7.mlp 3.6400 1.06 s/genotype ETA 12:38
+12:31:40 280/643 inst|2|L1.attn|L12.mlp 3.7960 1.06 s/genotype ETA 12:38
+12:32:01 300/643 inst|2|L1.mlp|L5.norm 4.0321 1.06 s/genotype ETA 12:38
+12:32:22 320/643 inst|2|L2.mlp|L5.mlp 3.6845 1.06 s/genotype ETA 12:38
+12:32:43 340/643 inst|2|L3.mlp|L14.mlp 4.0039 1.06 s/genotype ETA 12:38
+12:33:05 360/643 inst|2|L5.mlp|L11.mlp 3.7622 1.06 s/genotype ETA 12:38
+12:33:27 380/643 inst|2|L7.mlp|L12.mlp 3.6752 1.06 s/genotype ETA 12:38
+12:33:49 400/643 inst|2|L11.mlp|L10.norm 4.0928 1.06 s/genotype ETA 12:38
+12:34:11 420/643 inst|2|L5.norm|L10.norm 3.8433 1.07 s/genotype ETA 12:38
+12:34:32 440/643 mid|1|L17.mlp -2.3448 1.07 s/genotype ETA 12:38
+12:34:53 460/643 mid|2|L0.attn|L5.norm -1.6623 1.07 s/genotype ETA 12:38
+12:35:14 480/643 mid|2|L0.mlp|L11.norm -0.6761 1.06 s/genotype ETA 12:38
+12:35:36 500/643 mid|2|L1.mlp|L3.mlp -0.1995 1.07 s/genotype ETA 12:38
+12:35:57 520/643 mid|2|L2.attn|L8.mlp -1.3228 1.07 s/genotype ETA 12:38
+12:36:18 540/643 mid|2|L2.mlp|L5.norm -1.1146 1.07 s/genotype ETA 12:38
+12:36:40 560/643 mid|2|L4.mlp|L11.mlp -1.1891 1.07 s/genotype ETA 12:38
+12:37:01 580/643 mid|2|emb.rest|L8.mlp -1.7841 1.07 s/genotype ETA 12:38
+12:37:23 600/643 mid|2|L8.mlp|L13.mlp -1.8452 1.07 s/genotype ETA 12:38
+12:37:44 620/643 mid|2|L13.mlp|L17.mlp -2.1312 1.07 s/genotype ETA 12:38
+12:38:10 640/643 mod|inst-L8 1.8794 1.07 s/genotype ETA 12:38
+12:38:14 643/643 rep|inst 3.8394 1.08 s/genotype ETA 12:38
+12:38:14 PANEL DONE [-2.87053664 -2.46737226 -1.6917233 ]
+12-18 12:39:15 STEP falcon_patch
+12:43:09 falcon base: f0 -2.8705, 214 forwards, 1.07 s each; mean eps -0.086
+12:46:59 falcon mid: f0 -2.2414, 428 forwards, 1.07 s each; mean eps -0.243
+12:50:51 falcon inst: f0 3.8394, 642 forwards, 1.08 s each; mean eps -0.107
+12:50:51 PATCH DONE falcon
+12-18 12:51:52 STEP falcon_race
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+12:52:06 V2 L0.mlp [1.3649381175637245, 1.3647324144840223]
+12:52:07 V2 L0.attn [0.44760862772818655, 0.44755896925925853]
+12:52:10 V2 emb.rest [0.3606150150299072, 0.36073926091193975]
+12:52:12 V2 L11.norm [-0.001163845503469929, -0.0011719763278961182]
+12:52:14 V2 L17.mlp [-0.13031568238511682, -0.13035440444946644]
+12:52:15 value end_base 2.5212
+12:52:17 value end_mid 3.3127
+12:52:18 value end_inst 0.1905
+12:52:20 value inst 3.8394
+12:52:21 value mid -2.2414
+12:52:21 validation written; grad 5.5s
+12:55:12 par_base f0 -2.8705 took 171s ETA 14:35 (3.8 s/grad, 1592 left)
+12:58:03 par_inst f0 3.8394 took 171s ETA 14:35 (3.8 s/grad, 1547 left)
+13:00:38 par_mid f0 -2.2414 took 155s ETA 14:35 (3.8 s/grad, 1506 left)
+13:01:12 glob_0 f0 -2.8383 took 35s ETA 14:35 (3.8 s/grad, 1497 left)
+13:01:47 glob_1 f0 -2.6706 took 35s ETA 14:35 (3.8 s/grad, 1488 left)
+13:02:22 glob_2 f0 -2.2965 took 35s ETA 14:36 (3.8 s/grad, 1479 left)
+13:02:57 glob_3 f0 -1.6528 took 35s ETA 14:36 (3.8 s/grad, 1470 left)
+13:03:32 glob_4 f0 -0.7741 took 35s ETA 14:36 (3.8 s/grad, 1461 left)
+13:04:07 glob_5 f0 0.1373 took 35s ETA 14:36 (3.8 s/grad, 1452 left)
+13:04:42 glob_6 f0 0.8689 took 35s ETA 14:36 (3.8 s/grad, 1443 left)
+13:05:16 glob_7 f0 1.4513 took 35s ETA 14:36 (3.8 s/grad, 1434 left)
+13:05:51 glob_8 f0 2.0111 took 35s ETA 14:36 (3.8 s/grad, 1425 left)
+13:06:26 glob_9 f0 2.5810 took 35s ETA 14:36 (3.8 s/grad, 1416 left)
+13:07:00 glob_10 f0 3.1068 took 35s ETA 14:36 (3.8 s/grad, 1407 left)
+13:07:35 glob_11 f0 3.5081 took 35s ETA 14:36 (3.8 s/grad, 1398 left)
+13:08:10 glob_12 f0 3.7528 took 35s ETA 14:36 (3.8 s/grad, 1389 left)
+13:08:45 glob_13 f0 3.8606 took 35s ETA 14:36 (3.8 s/grad, 1380 left)
+13:09:20 glob_14 f0 3.8789 took 35s ETA 14:36 (3.8 s/grad, 1371 left)
+13:09:55 glob_15 f0 3.8608 took 35s ETA 14:36 (3.8 s/grad, 1362 left)
+13:10:30 glob_16 f0 3.8435 took 35s ETA 14:36 (3.8 s/grad, 1353 left)
+13:13:06 loc_base_0 f0 -2.8446 took 156s ETA 14:36 (3.8 s/grad, 1312 left)
+13:15:41 loc_base_1 f0 -2.7122 took 155s ETA 14:36 (3.8 s/grad, 1271 left)
+13:18:16 loc_base_2 f0 -2.4316 took 155s ETA 14:36 (3.8 s/grad, 1230 left)
+13:20:51 loc_base_3 f0 -1.9751 took 155s ETA 14:36 (3.8 s/grad, 1189 left)
+13:23:26 loc_base_4 f0 -1.3580 took 155s ETA 14:36 (3.8 s/grad, 1148 left)
+13:26:01 loc_base_5 f0 -0.6760 took 155s ETA 14:36 (3.8 s/grad, 1107 left)
+13:28:36 loc_base_6 f0 -0.0900 took 155s ETA 14:36 (3.8 s/grad, 1066 left)
+13:31:11 loc_base_7 f0 0.2948 took 155s ETA 14:36 (3.8 s/grad, 1025 left)
+13:33:46 loc_base_8 f0 0.5988 took 155s ETA 14:36 (3.8 s/grad, 984 left)
+13:36:21 loc_base_9 f0 0.8987 took 156s ETA 14:36 (3.8 s/grad, 943 left)
+13:38:57 loc_base_10 f0 1.2108 took 155s ETA 14:36 (3.8 s/grad, 902 left)
+13:41:32 loc_base_11 f0 1.5308 took 155s ETA 14:36 (3.8 s/grad, 861 left)
+13:44:07 loc_base_12 f0 1.8352 took 155s ETA 14:36 (3.8 s/grad, 820 left)
+13:46:42 loc_base_13 f0 2.0987 took 155s ETA 14:36 (3.8 s/grad, 779 left)
+13:49:17 loc_base_14 f0 2.3040 took 155s ETA 14:36 (3.8 s/grad, 738 left)
+13:51:53 loc_base_15 f0 2.4407 took 157s ETA 14:36 (3.8 s/grad, 697 left)
+13:54:29 loc_base_16 f0 2.5079 took 155s ETA 14:36 (3.8 s/grad, 656 left)
+13:57:04 loc_mid_0 f0 -2.0041 took 155s ETA 14:36 (3.8 s/grad, 615 left)
+13:59:39 loc_mid_1 f0 -1.0299 took 155s ETA 14:35 (3.8 s/grad, 574 left)
+14:02:14 loc_mid_2 f0 0.3179 took 156s ETA 14:35 (3.8 s/grad, 533 left)
+14:04:55 loc_mid_3 f0 1.1942 took 161s ETA 14:36 (3.8 s/grad, 492 left)
+14:07:32 loc_mid_4 f0 1.8328 took 157s ETA 14:36 (3.8 s/grad, 451 left)
+14:10:09 loc_mid_5 f0 2.4779 took 156s ETA 14:36 (3.8 s/grad, 410 left)
+14:12:45 loc_mid_6 f0 2.9917 took 156s ETA 14:36 (3.8 s/grad, 369 left)
+14:15:21 loc_mid_7 f0 3.2564 took 156s ETA 14:36 (3.8 s/grad, 328 left)
+14:17:56 loc_inst_0 f0 3.8551 took 155s ETA 14:36 (3.8 s/grad, 287 left)
+14:20:33 loc_inst_1 f0 3.8800 took 157s ETA 14:36 (3.8 s/grad, 246 left)
+14:23:09 loc_inst_2 f0 3.7738 took 156s ETA 14:36 (3.8 s/grad, 205 left)
+14:25:45 loc_inst_3 f0 3.4195 took 155s ETA 14:36 (3.8 s/grad, 164 left)
+14:28:21 loc_inst_4 f0 2.8862 took 156s ETA 14:36 (3.8 s/grad, 123 left)
+14:30:56 loc_inst_5 f0 2.1579 took 155s ETA 14:36 (3.8 s/grad, 82 left)
+14:33:31 loc_inst_6 f0 1.1445 took 155s ETA 14:36 (3.8 s/grad, 41 left)
+14:36:07 loc_inst_7 f0 0.4014 took 155s ETA 14:36 (3.8 s/grad, 0 left)
+14:36:07 ALL RACE DONE
+12-18 14:37:07 ALL A2 DONE

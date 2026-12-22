@@ -70,6 +70,10 @@ Five experiments score traits from sampled replies (judged by Claude Haiku 5.5, 
 
 Taken together: at module level these judged traits are additive, and no test has shown the cross beating gradients once gradients are taken in the right network or averaged over random hybrids. The one judged non-additivity that survives its scale control is the dilution between two misaligned fine-tunes (experiment 14). What crossing measures that a single-network gradient does not is background dependence itself (experiment 13), not better point prediction.
 
+### 7. Interaction terms: gradients and patching each recover part (Dec 15 to 19)
+
+- **Interaction race** (experiment 18). Designed pair and block panels (first-token refusal; 20 modules, 190 pairs, three backgrounds) in Qwen2.5-1.5B and, built for this test, Falcon3-1B and Llama-3.2-1B. Scored against second-order gradient methods (Integrated Hessians, path-mean Hessian, Hessian at the parent, gradient product) and exact pairwise activation patching. No method passed the filed rule in any of the three families. Which level failed changed between families: in Qwen, Integrated Hessians got the early x rest and shallow x deep block terms right within 2x but ranked pairs at Spearman 0.16. In Falcon it ranked pairs at 0.58 (path-mean Hessian 0.70) but put the early x rest term (-1.63) at about zero. One Falcon gradient method does get this term within 2x (the Hessian at the Instruct parent, -1.63 against -2.65 on the Instruct side), but that method misses the shallow x deep term by 10x. Llama matched Falcon: pairs at 0.60, but the early x rest term, positive in Llama (+1.76), came out negative from every gradient method. Activation patching ranks which pairs interact (0.65 and 0.77 on size) but gets their sign right only half the time in Falcon and Llama. **[filed]**
+
 ## Status and limitations
 
 ### Crossing independently trained models: skills kept through trained junctions

@@ -36,6 +36,7 @@ A filed prediction is a file holding predictions, null comparisons and the scori
 | 15 own-body interaction panel | `PREREG_obi.md`, `AMEND1_obi.md`, `NOTE1_obi.md` | 65341dd3, c6f08089, 283a7760 | all hypotheses fail (no interactions; cross ties best gradient) |
 | 16 judged refusal race | `PREREG_rf.md`, `AMEND1_rf.md`, `NOTE1_rf.md`, `NOTE2_rf.md` | 51a41fb7, 5df5fb14, bfb3e7e9, d1140e1b | install direction passes, remove direction fails, pairs and gate fail |
 | 17 near-parent backcross | `PREREG_bc.md` | 654ddb96 | background dependence passes; pairs and the primary race fail in both directions |
+| 18 interaction race | `PREREG_ihx.md`, `AMEND1_ihx.md`, `AMEND2_ihx.md`, `AMEND3_ihx.md` | e787a8b6, 901266c4, 43d350a1, 2fc02135 | every gradient method fails in Qwen, Falcon and Llama (pairs fail in Qwen, early x rest block in Falcon and Llama); patching PARTIAL in Qwen, MISS in Falcon and Llama |
 
 The prefixes are given for lookup; the full hashes are in the bench notes and some files carry them inline. Edits made for this repository (path scrubbing, removal of stored reply text, see [DATA.md](DATA.md)) change the byte content of a few result files but none of the filed prediction files.
 
