@@ -1,0 +1,115 @@
+{
+ "n_hybrids": 400,
+ "cells": {
+  "base": {
+   "measured": -3.08,
+   "predicted_range_over_ridge": [
+    -3.12,
+    -2.82
+   ],
+   "boot95": [
+    -3.04,
+    -2.88
+   ]
+  },
+  "instruct": {
+   "measured": 4.5,
+   "predicted_range_over_ridge": [
+    4.35,
+    4.45
+   ],
+   "boot95": [
+    4.35,
+    4.44
+   ]
+  },
+  "early only, cut after layer 8": {
+   "measured": 0.76,
+   "predicted_range_over_ridge": [
+    2.37,
+    2.65
+   ],
+   "boot95": [
+    1.83,
+    2.86
+   ]
+  },
+  "late only, cut after layer 8": {
+   "measured": 0.15,
+   "predicted_range_over_ridge": [
+    1.6,
+    1.94
+   ],
+   "boot95": [
+    1.15,
+    2.22
+   ]
+  },
+  "early only, cut after layer 9": {
+   "measured": 1.03,
+   "predicted_range_over_ridge": [
+    2.67,
+    2.97
+   ],
+   "boot95": [
+    2.21,
+    3.16
+   ]
+  },
+  "late only, cut after layer 9": {
+   "measured": -0.97,
+   "predicted_range_over_ridge": [
+    1.13,
+    1.49
+   ],
+   "boot95": [
+    0.68,
+    1.85
+   ]
+  },
+  "early only, cut after layer 10": {
+   "measured": 1.46,
+   "predicted_range_over_ridge": [
+    2.99,
+    3.3
+   ],
+   "boot95": [
+    2.65,
+    3.48
+   ]
+  },
+  "late only, cut after layer 10": {
+   "measured": -1.95,
+   "predicted_range_over_ridge": [
+    0.52,
+    0.88
+   ],
+   "boot95": [
+    0.03,
+    1.35
+   ]
+  },
+  "early only, cut after layer 11": {
+   "measured": 1.7,
+   "predicted_range_over_ridge": [
+    3.25,
+    3.55
+   ],
+   "boot95": [
+    2.98,
+    3.7
+   ]
+  },
+  "late only, cut after layer 11": {
+   "measured": -2.2,
+   "predicted_range_over_ridge": [
+    -0.05,
+    0.44
+   ],
+   "boot95": [
+    -0.48,
+    0.82
+   ]
+  }
+ }
+}

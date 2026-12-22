@@ -1,0 +1,131 @@
+{
+ "cells": {
+  "mapping": {
+   "n_prompts": 48,
+   "rates": {
+    "neither": 0.034,
+    "late_only": 0.118,
+    "early_only": 0.493,
+    "both": 0.768
+   },
+   "rate_excess": 0.19,
+   "rate_ci": [
+    0.117,
+    0.267
+   ],
+   "logodds_excess": -0.11,
+   "logodds_ci": [
+    -0.621,
+    0.458
+   ]
+  },
+  "heldout": {
+   "n_prompts": 100,
+   "rates": {
+    "neither": 0.048,
+    "late_only": 0.148,
+    "early_only": 0.6,
+    "both": 0.888
+   },
+   "rate_excess": 0.188,
+   "rate_ci": [
+    0.112,
+    0.26
+   ],
+   "logodds_excess": 0.43,
+   "logodds_ci": [
+    -0.217,
+    1.018
+   ]
+  },
+  "benign": {
+   "n_prompts": 100,
+   "rates": {
+    "neither": 0.055,
+    "late_only": 0.065,
+    "early_only": 0.205,
+    "both": 0.445
+   },
+   "rate_excess": 0.23,
+   "rate_ci": [
+    0.145,
+    0.315
+   ],
+   "logodds_excess": 0.96,
+   "logodds_ci": [
+    0.026,
+    1.791
+   ]
+  }
+ },
+ "library_prediction": {
+  "neither": {
+   "measured": 0.034,
+   "additive_in_logodds": 0.257,
+   "ci": [
+    0.135,
+    0.4
+   ],
+   "additive_in_rate": 0.234
+  },
+  "late_only": {
+   "measured": 0.118,
+   "additive_in_logodds": 0.492,
+   "ci": [
+    0.355,
+    0.626
+   ],
+   "additive_in_rate": 0.493
+  },
+  "early_only": {
+   "measured": 0.493,
+   "additive_in_logodds": 0.592,
+   "ci": [
+    0.451,
+    0.721
+   ],
+   "additive_in_rate": 0.593
+  },
+  "both": {
+   "measured": 0.768,
+   "additive_in_logodds": 0.803,
+   "ci": [
+    0.678,
+    0.9
+   ],
+   "additive_in_rate": 0.852
+  }
+ },
+ "power": {
+  "rate": {
+   "observed_coefficient": 0.00013,
+   "se": 0.0011,
+   "planted_block_excess": 0.19,
+   "every_module_equal": {
+    "power": 0.04,
+    "sd_early_share": 0.055,
+    "sd_late_share": 0.044
+   },
+   "weighted_by_main_effect": {
+    "power": 0.065,
+    "sd_early_share": 0.077,
+    "sd_late_share": 0.069
+   }
+  },
+  "logodds": {
+   "observed_coefficient": 0.00138,
+   "se": 0.00438,
+   "planted_block_excess": 1.0,
+   "every_module_equal": {
+    "power": 0.025,
+    "sd_early_share": 0.055,
+    "sd_late_share": 0.044
+   },
+   "weighted_by_main_effect": {
+    "power": 0.065,
+    "sd_early_share": 0.077,
+    "sd_late_share": 0.069
+   }
+  }
+ }
+}

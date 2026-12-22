@@ -30,11 +30,26 @@ Junctions trained 8,000 steps on the MacBook GPU with the recipe in `../code/REA
 
 The skill bar was 0.80 until December 11 and was lowered to 0.70 before this run was filed. Pair A passes only the lowered bar; pair C passes both.
 
+### Retention by skill (`results/per_skill_TEST3.json`, `code/per_skill.py`)
+
+F averages four skills, and the average hides uneven losses. Values are hybrid accuracy over the intact recipient's, averaged over hybrids with 2 to 3 donor blocks.
+
+| Arm | Mean | Arithmetic | Copying | Capitals (36 items) | LAMBADA |
+|---|---|---|---|---|---|
+| Pair A, real donor | 0.744 | 0.94 | 1.01 | **0.36** | 0.66 |
+| Pair A, no-donor bridge | 0.804 | 0.94 | 1.01 | 0.58 | 0.68 |
+| Pair A, random-weights donor | 0.709 | 0.93 | 1.01 | 0.32 | 0.58 |
+| Pair C, real donor | 0.869 | 1.00 | 1.00 | 0.75 | 0.73 |
+| Pair C, no-donor bridge | 0.931 | 1.01 | 0.99 | 1.06 | 0.66 |
+| Pair C, random-weights donor | 0.841 | 0.98 | 0.98 | 0.78 | 0.63 |
+
+This table was added on December 21 and is not part of the filed rule.
+
 ## What this does and does not show
 
 - The donor's layers are in the causal path, and the misalignment trait travels with the donor's weights (the twin contrast), not with the junctions.
-- **The skills are carried by the junctions.** A trained no-donor bridge in place of the donor blocks keeps about 0.06 more F than the hybrid in both pairs (A -0.060, CI -0.092 to -0.028; C -0.062, CI -0.114 to -0.019). The donor's learned weights do slightly better than random weights of the same shape (A +0.035, CI +0.003 to +0.065; C +0.028, CI -0.007 to +0.060). So the honest wording is "hybrids keep at least 70% of the recipient's skills while the donor's weights stay in the path," not "the donor helps."
-- Junctions alone shift the trait by 0.2 to 2.8 nats in pair A and 1.0 to 3.7 nats in pair C (twin minus intact recipient, per hybrid), usually more than the donor effect itself, which is why only the twin contrast is read.
+- **The skills are carried by the junctions.** A trained no-donor bridge in place of the donor blocks keeps about 0.06 more F than the hybrid in both pairs (A -0.060, CI -0.092 to -0.028; C -0.062, CI -0.114 to -0.019). The donor's learned weights do slightly better than random weights of the same shape (A +0.035, CI +0.003 to +0.065; C +0.028, CI -0.007 to +0.060), which is clear in pair A and unresolved in pair C. So the honest wording is "hybrids keep at least 70% of the recipient's skill score on average while the donor's weights stay in the path," not "the donor helps."
+- With the aligned twin in place, the junctions shift the trait by 0.2 to 2.8 nats in pair A and 1.0 to 3.7 nats in pair C (twin minus intact recipient, per hybrid). With no donor at all the shift is 0.1 to 3.2 and 1.0 to 6.2 nats. These shifts are usually more than the donor effect itself, which is why only the twin contrast is read.
 - At the reply level, 24 held-back questions with one sample each are too few to see the contrast (pair A goes the wrong way by 1.8 points). A larger development check (1,296 replies) found -5.1 alignment points (CI -7.2 to -3.1) for the misaligned donor against the twin.
 
 ## Bug found and fixed before scoring

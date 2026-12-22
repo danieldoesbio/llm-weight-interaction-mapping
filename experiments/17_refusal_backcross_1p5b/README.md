@@ -1,6 +1,6 @@
 # 17. Near-parent backcross panels on refusal at 1.5B (Mac, Dec 14)
 
-Experiment 16 found judged refusal additive across 50/50 hybrids, and gradients averaged over those hybrids recovered most of the cross's knock-in advantage. The remaining non-linearity sits near the parents: early x late is +0.19 on the rate scale in the parent 2 x 2. So this experiment samples there. Two backcross panels each move a few modules from one parent into the other. The question is whether a cross mapped on those near-parent backgrounds picks better module sets than gradients averaged over the same backgrounds.
+Experiment 16 found no reproducible module pairs for refusal across 50/50 hybrids, and gradients averaged over those hybrids recovered most of the cross's knock-in advantage. The remaining non-linearity sits near the parents: early x late is +0.19 on the rate scale in the parent 2 x 2. So this experiment samples there. Two backcross panels each move a few modules from one parent into the other. The question is whether a cross mapped on those near-parent backgrounds picks better module sets than gradients averaged over the same backgrounds.
 
 All dates December 2026, Pacific time. `PREREG_bc.md` is byte-identical so its hash verifies. The engine, prompts and labels are experiment 16's (`../16_judged_refusal_race_1p5b/`).
 

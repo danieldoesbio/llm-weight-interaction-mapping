@@ -1,8 +1,9 @@
 """Build the four README figures.
 
 Figure 1 is computed from the saved analysis file of the Qwen2.5-1.5B panel.
-Figures 2 and 3 plot summary numbers that were audited elsewhere in the project; each
-number is listed below with the file it comes from, so the figure can be re-checked.
+Figure 2A reads the equal-panel edges of experiment 02 (results/later_analyses, results/recheck_edges.json);
+2B and most of figure 3 plot audited summary numbers, listed below with the file each comes from.
+Figure 3C reads the per-skill retention file of the CONFIRM3 confirmation (experiment 12).
 Figure 4 is computed from the score files of experiment 18 and its block-term bootstrap
 (experiments/18_interaction_race_gradients_vs_crosses/results/).
 
@@ -75,24 +76,42 @@ def fig1_locus_map():
 
 
 def fig2_scale():
-    # Mid-dose edge of the map over dose alone, pooled-prompt splits, and depth at which half of the
-    # map's weight is reached. Source: audited result summaries (
-    # scale/results/ps_*.json and an_*.json). 0.5B is post hoc (no filed predictions).
+    # A: share of the mid-dose prediction error of two baselines that the map removes, 320 training hybrids at every
+    #    size, with 95% bootstrap CIs. Over dose: results/later_analyses/A2b_scale.json (four_sizes). Over a baseline
+    #    that counts modules by type (MLP, attention, other): results/recheck_edges.json (train_320).
+    # B: depth at which half of the map's weight is reached (results/an_*.json). 0.5B is post hoc (no filed predictions).
+    E = os.path.join(ROOT, "experiments/02_scale_qwen3b_7b/results")
+    names = ["0.5B", "1.5B", "3B", "7B"]
     sizes = np.array([0.5, 1.5, 3.0, 7.0])
-    edge = [0.43, 0.27, 0.30, 0.40]
+    a = json.load(open(os.path.join(E, "later_analyses/A2b_scale.json")))["four_sizes"]["edge"]
+    b = json.load(open(os.path.join(E, "recheck_edges.json")))
+    series = [("Over dose alone", BLUE, "o", 0.96, [(a[n]["point"], *a[n]["ci"]) for n in names]),
+              ("Over dose counted by module type", ORANGE, "s", 1.04,
+               [(b[n]["train_320"]["map_edge_over_type_dose"]["edge"], *b[n]["train_320"]["map_edge_over_type_dose"]["ci"]) for n in names])]
     half_depth = [0.40, 0.34, 0.43, 0.59]
-    fig, axes = plt.subplots(1, 2, figsize=(10, 3.6))
-    for ax, y, lab, title in [
-        (axes[0], edge, "Mid-dose edge over dose alone\n(fraction of dose-only error removed)", "A. The map's predictive edge holds but does not grow"),
-        (axes[1], half_depth, "Relative depth reaching half\nof the map's weight", "B. The refusal map moves deeper from 1.5B to 7B"),
-    ]:
-        ax.plot(sizes, y, color=BLUE, linewidth=2, marker="o", markersize=8, markeredgecolor="white", markeredgewidth=1.5)
-        for s, v in zip(sizes, y):
-            ax.annotate(f"{v:.2f}", (s, v), xytext=(0, 8), textcoords="offset points", ha="center", fontsize=8, color=INK)
-        ax.set_xscale("log"); ax.set_xticks(sizes, ["0.5B", "1.5B", "3B", "7B"]); ax.minorticks_off()
-        ax.set_xlabel("Qwen2.5 model size (base x Instruct)"); ax.set_ylabel(lab)
-        ax.set_ylim(0, 0.75); ax.set_title(title, loc="left", fontsize=10, color=INK)
-    axes[0].text(0.5, 0.05, "0.5B post hoc; 1.5B and 3B exploratory; 7B out of sample", fontsize=7.5, color=INK2)
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    ax = axes[0]
+    for lab, c, mk, dx, v in series:
+        y, lo, hi = (np.array(q) for q in zip(*v))
+        ax.errorbar(sizes * dx, y, yerr=[y - lo, hi - y], color=c, linewidth=2, elinewidth=1.2, capsize=3, marker=mk,
+                    markersize=8, markeredgecolor="white", markeredgewidth=1.5, label=lab)
+        for s, q in zip(sizes * dx, y):
+            right = dx > 1 or lab == "Over dose alone" and abs(s / dx - 1.5) < 0.01  # keep 1.5B off the line from 0.5B
+            ax.annotate(f"{q:.2f}", (s, q), xytext=(7 if right else -7, 0 if dx > 1 or not right else 6), textcoords="offset points",
+                        ha="left" if right else "right", va="center", fontsize=8, color=INK)
+    ax.axhline(0, color=INK2, linewidth=0.8)
+    ax.set_ylim(-0.1, 0.6); ax.set_ylabel("Fraction of the baseline's\nmid-dose error the map removes")
+    ax.set_title("A. The map's edge does not grow, and dips at 3B", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper right", fontsize=8)
+    ax = axes[1]
+    ax.plot(sizes, half_depth, color=BLUE, linewidth=2, marker="o", markersize=8, markeredgecolor="white", markeredgewidth=1.5)
+    for s, v in zip(sizes, half_depth):
+        ax.annotate(f"{v:.2f}", (s, v), xytext=(0, 8), textcoords="offset points", ha="center", fontsize=8, color=INK)
+    ax.set_ylim(0, 0.75); ax.set_ylabel("Relative depth reaching half\nof the map's weight")
+    ax.set_title("B. The refusal map moves deeper from 1.5B to 7B", loc="left", fontsize=10, color=INK)
+    for ax in axes:
+        ax.set_xscale("log"); ax.set_xticks(sizes, names); ax.minorticks_off(); ax.set_xlim(0.36, 9.5)
+        ax.set_xlabel("Qwen2.5 model size (base x Instruct)")
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig2_scale_qwen.png"))
     plt.close(fig)
@@ -108,9 +127,10 @@ def fig3_cross_family():
     #    bridge, and a random-weights donor (engine da8ffee9). Source: experiments/12_cross_family_status/
     #    trained_junctions/confirm3/results/CONFIRM3_TEST3_A.txt and _C.txt (F_multi_mean, P1b, gap_nodonor_multi,
     #    gap_random_multi).
+    # C: the four skills behind the hybrid means in B (results/per_skill_TEST3.json in the same confirm3 folder).
     tasks = ["Arithmetic", "Capitals", "Copying", "LAMBADA"]
     between = [0.00, 0.01, 0.01, 0.19]
-    fig, axes = plt.subplots(1, 2, figsize=(11, 3.8))
+    fig, axes = plt.subplots(1, 3, figsize=(16, 4.2))
     ax = axes[0]
     x = np.arange(len(tasks))
     ax.bar(x - 0.2, [1.0] * 4, width=0.38, color=BLUE, label="Base x its own Instruct (about 1.0)")
@@ -119,7 +139,7 @@ def fig3_cross_family():
         ax.annotate(f"{v:.2f}", (i + 0.2, v), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=8, color=INK)
     ax.set_xticks(x, tasks); ax.set_ylim(0, 1.25)
     ax.set_ylabel("Median skill retention\n(1 = recipient's own accuracy)")
-    ax.set_title("A. Untrained cross-model hybrids keep loss, lose skills", loc="left", fontsize=10, color=INK)
+    ax.set_title("A. Untrained cross-model hybrids lose skills", loc="left", fontsize=10, color=INK)
     ax.legend(loc="upper right", fontsize=7.5)
 
     ax = axes[1]
@@ -132,7 +152,7 @@ def fig3_cross_family():
         xs = x + (j - 1.5) * w
         ax.bar(xs, vals, width=w * 0.95, color=col, label=lab)
         for i, v in enumerate(vals):
-            ax.annotate(f"{v:.2f}", (xs[i], v), xytext=(0, 3 if j else 9), textcoords="offset points", ha="center", fontsize=7, color=INK)
+            ax.annotate(f"{v:.2f}", (xs[i], v if j else ci[i][1]), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=7, color=INK)
         if j == 0:
             ax.errorbar(xs, vals, yerr=[[v - c[0] for v, c in zip(vals, ci)], [c[1] - v for v, c in zip(vals, ci)]],
                         fmt="none", ecolor=INK, elinewidth=0.9, capsize=2)
@@ -141,6 +161,20 @@ def fig3_cross_family():
     ax.set_ylabel("Skill fitness F, 2-3 donor blocks\n(held-out items)")
     ax.set_title("B. Trained junctions keep skills; the junctions carry them", loc="left", fontsize=10, color=INK)
     ax.legend(loc="upper left", fontsize=7, ncol=2)
+
+    ax = axes[2]
+    skill = json.load(open(os.path.join(ROOT, "experiments/12_cross_family_status/trained_junctions/confirm3/results/per_skill_TEST3.json")))
+    keys = ["ARITH", "CAPITAL", "COPY", "LAMBADA"]
+    x = np.arange(4)
+    for p, off, c in (("A", -0.2, "#0f4c92"), ("C", 0.2, "#7fb2ec")):
+        v = [skill[p]["hybrid"]["retention"][k] for k in keys]
+        ax.bar(x + off, v, width=0.38, color=c, label=f"Pair {p}")
+        for i, q in enumerate(v):
+            ax.annotate(f"{q:.2f}", (i + off, q), xytext=(0, 3), textcoords="offset points", ha="center", fontsize=8, color=INK)
+    ax.set_xticks(x, ["Arithmetic", "Capitals\n(36 items)", "Copying", "LAMBADA"]); ax.set_ylim(0, 1.3)
+    ax.set_ylabel("Skill kept by the real-donor hybrid\n(1 = recipient's own accuracy)")
+    ax.set_title("C. The averages in B hide uneven losses", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper right", fontsize=8, ncol=2)
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig3_cross_family_status.png"))
     plt.close(fig)
@@ -152,7 +186,7 @@ def fig4_interaction_race():
     # for Qwen patching; results/a2/score_a2_falcon.json; results/a3/score_a2_llama.json).
     # Block level: early x rest-of-model term (ER), averaged over the two reference backgrounds, measured with a 95%
     # bootstrap CI over prompts (results/block_ci.json, code/block_ci.py) vs the global-path predictions
-    # (Integrated Hessians K17; path-mean Hessian K17 for Falcon and Llama, 8-point for Qwen).
+    # (Integrated Hessians and path-mean Hessian, both K17; Qwen's path-mean values are in results/qwen/pmh_k17.json).
     E = os.path.join(ROOT, "experiments/18_interaction_race_gradients_vs_crosses/results")
     J = lambda f: json.load(open(os.path.join(E, f)))
     q, qg, qp, fa, la, ci = (J("qwen/score.json"), J("qwen/score_gk.json"), J("a2/score_a2_qwen.json"),
@@ -163,14 +197,14 @@ def fig4_interaction_race():
         "Integrated Hessians": [qg["IH_local_K17"]["spearman"], m(fa, "IH_local"), m(la, "IH_local")],
         "Path-mean Hessian": [q["methods"]["base"]["PMH_local"]["spearman"], m(fa, "PMH_local"), m(la, "PMH_local")],
         "Hessian at the parent": [q["methods"]["base"]["Hpar"]["spearman"], m(fa, "Hpar"), m(la, "Hpar")],
-        "Gradient product": [q["methods"]["base"]["GP"]["spearman"], m(fa, "GP"), m(la, "GP")],
+        "Gradient product (signed)": [q["methods"]["base"]["GP"]["spearman"], m(fa, "GP"), m(la, "GP")],
         "Activation patching": [qp["methods"]["PATCH"]["base"]["spearman"], m(fa, "PATCH"), m(la, "PATCH")],
     }
     cols = {"Integrated Hessians": BLUE, "Path-mean Hessian": AQUA, "Hessian at the parent": "#7a5af5",
-            "Gradient product": INK2, "Activation patching": ORANGE}
+            "Gradient product (signed)": INK2, "Activation patching": ORANGE}
     meas = [ci[k]["ER"] for k in ("qwen", "falcon", "llama")]
     ih = [qg["blocks_K17"]["ER"], fa["blocks"]["IH_global"]["ER"]["pred"], la["blocks"]["IH_global"]["ER"]["pred"]]
-    pmh = [q["blocks"]["PMH_global"]["ER"]["pred"], fa["blocks"]["PMH_global"]["ER"]["pred"], la["blocks"]["PMH_global"]["ER"]["pred"]]
+    pmh = [J("qwen/pmh_k17.json")["PMH_global_K17"]["ER"], fa["blocks"]["PMH_global"]["ER"]["pred"], la["blocks"]["PMH_global"]["ER"]["pred"]]
 
     fig, axes = plt.subplots(1, 3, figsize=(14, 4.4), gridspec_kw={"width_ratios": [1.25, 1.25, 0.9]})
     ax = axes[0]
@@ -184,8 +218,8 @@ def fig4_interaction_race():
     ax.set_yticks(y, fams); ax.set_xlim(-1.0, 1.0); ax.set_ylim(-0.5, 2.7)
     ax.axvline(0, color=INK2, linewidth=0.8)
     ax.set_xlabel("Spearman with the 190 measured pair terms (base)")
-    ax.set_title("A. Pair terms: ranked well in Falcon and Llama, not in Qwen", loc="left", fontsize=10, color=INK)
-    ax.legend(loc="lower left", fontsize=7, ncol=1, bbox_to_anchor=(0.0, 0.0))
+    ax.set_title("A. Pair terms: a method passes only in Falcon", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper center", fontsize=7.5, ncol=2, bbox_to_anchor=(0.45, -0.17))
 
     ax = axes[1]
     for i, f in enumerate(fams):
@@ -197,28 +231,24 @@ def fig4_interaction_race():
     ax.axvline(0, color=INK2, linewidth=0.8)
     ax.set_yticks(y, fams); ax.set_ylim(-0.5, 2.7); ax.set_xlim(-6, 3.5)
     ax.set_xlabel("Early x rest-of-model block term (logits)")
-    ax.text(3.3, -0.42, "gradients match it only in Qwen", fontsize=7.5, color=INK2, ha="right")
-    ax.set_title("B. Early x rest block term: its sign flips by family", loc="left", fontsize=10, color=INK)
-    ax.legend(loc="upper right", fontsize=7)
+    ax.set_title("B. Early x rest term: these two methods get it only in Qwen", loc="left", fontsize=10, color=INK)
+    ax.legend(loc="upper center", fontsize=7.5, ncol=2, bbox_to_anchor=(0.45, -0.17))
 
     ax = axes[2]
     ax.axis("off"); ax.grid(False)
-    ax.set_title("C. What each approach recovers", loc="left", fontsize=10, color=INK)
+    ax.set_title("C. Best method per level, by the filed rule", loc="left", fontsize=10, color=INK)
     rows = [("", "Pairs", "Blocks"),
             ("Qwen2.5-1.5B", "no", "yes (IH)"),
             ("Falcon3-1B", "yes (PMH)", "no"),
-            ("Llama-3.2-1B", "borderline", "no"),
-            ("Designed panel", "measured", "measured")]
-    colr = {"no": ORANGE, "yes (IH)": BLUE, "yes (PMH)": AQUA, "borderline": INK2, "measured": INK}
+            ("Llama-3.2-1B", "just misses", "no")]
     for r, row in enumerate(rows):
         yy = 0.86 - r * 0.15
         for c, (txt, x) in enumerate(zip(row, (0.0, 0.50, 0.80))):
             bold = r == 0 or c == 0
-            ax.text(x, yy, txt, fontsize=9, color=colr.get(txt, INK) if c else INK, fontweight="bold" if bold else "normal",
+            ax.text(x, yy, txt, fontsize=9, color=INK, fontweight="bold" if bold else "normal",
                     ha="left" if c == 0 else "center", va="center", transform=ax.transAxes)
     ax.plot([0, 1], [0.79, 0.79], color=GRID, transform=ax.transAxes, linewidth=1)
-    ax.plot([0, 1], [0.335, 0.335], color=GRID, transform=ax.transAxes, linewidth=1)
-    ax.text(0.0, 0.10, "Best gradient or patching method per level, by the filed\nrule on base (pairs: Spearman, recall and redundancy\nAUROC; blocks: early x rest and shallow x deep terms\nright in sign within 2x). No method passes both levels\nin any family.",
+    ax.text(0.0, 0.30, "IH: Integrated Hessians. PMH: path-mean Hessian.\nPairs: Spearman, recall and redundancy AUROC on base.\nBlocks: early x rest and shallow x deep, both with the\nright sign and within 2x. In Falcon the Hessian at the\nInstruct parent gets early x rest but not shallow x deep.\nThe designed panel is the yardstick for every method.",
             fontsize=7.5, color=INK2, va="top", transform=ax.transAxes)
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig4_interaction_race_three_families.png"))
