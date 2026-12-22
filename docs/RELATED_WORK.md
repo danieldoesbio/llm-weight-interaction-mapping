@@ -1,8 +1,10 @@
 # Related and concurrent work
 
-## QLL: Quantitative Language Loci (concurrent)
+## QLL: Quantitative Language Loci (started before this project)
 
-Vlatko Galic, "QLL: Quantitative Language Loci for Causal Dissection of Reinforcement Learning Fine-Tuning", [github.com/vlattko/qll](https://github.com/vlattko/qll), CITATION.cff release date December 11, 2026, Apache-2.0 code and CC BY 4.0 text. Read from the repository README and citation file on December 11, 2026; the manuscripts in its `paper/` folder were not read for this summary.
+Vlatko Galic, "QLL: Quantitative Language Loci for Causal Dissection of Reinforcement Learning Fine-Tuning", [github.com/vlattko/qll](https://github.com/vlattko/qll), CITATION.cff release date December 11, 2026, Apache-2.0 code and CC BY 4.0 text. Read from the repository README and citation file on December 11, 2026; the manuscripts in its `paper/` folder were not read for this summary. Work added to it after that date (Qwen3.5 and Gemma 4 support, December 14) is not covered.
+
+**Timing (Pacific time, from QLL's public commit log, read December 21).** First commit November 29; QTL scans over random mosaics November 30; manuscript December 1; other model families December 2; tagged release December 11. This project ran its first cross, on a toy model that is not included here, on the evening of December 4, and its first library in this repository on December 5. QLL's work came first.
 
 ### What QLL does
 
@@ -23,7 +25,7 @@ Vlatko Galic, "QLL: Quantitative Language Loci for Causal Dissection of Reinforc
 | Causal test | Reciprocal transplant (Rescue and Transfer) | Knock-in and knock-out lines in both backgrounds; designed install and remove sets |
 | Several families | Qwen2.5, Gemma-2, SmolLM2 (each crossed within itself) | Qwen2.5, Llama-3.1, SmolLM2 here; Falcon3 and OLMo-2 in cloud follow-ups |
 
-The core idea of mapping behavior across random module mosaics of same-base checkpoints is shared. **We claim no priority for same-base mosaic QTL mapping.** The work here was done independently between December 5 and 11, 2026 and had not been published before this release.
+The core idea of mapping behavior across random module mosaics of same-base checkpoints is shared. **We claim no priority for same-base mosaic QTL mapping.** QLL did it before us. We found QLL on December 11, after the same-base libraries in experiments 01 to 11 had been run, so those designs did not draw on it.
 
 ### Where the two differ
 
@@ -42,7 +44,7 @@ The core idea of mapping behavior across random module mosaics of same-base chec
 
 ### What would be fair to say
 
-QLL and this repository arrived at the same basic design at the same time. QLL focuses on RL fine-tuning, forgetting and practical weight soups; this repository focuses on safety-relevant behavior read from replies, background and context dependence, head-to-head comparison with standard interpretability tools (which mostly tie the map), a size series to 7B and 8B, and the open problem of crossing independently trained models.
+QLL reached this basic design first, and this repository reached it separately a few days later. QLL focuses on RL fine-tuning, forgetting and practical weight soups; this repository focuses on safety-relevant behavior read from replies, background and context dependence, head-to-head comparison with standard interpretability tools (which mostly tie the map), a size series to 7B and 8B, and the open problem of crossing independently trained models.
 
 ## Other close work
 

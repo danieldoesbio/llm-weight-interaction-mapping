@@ -82,7 +82,7 @@ All dates are December 2026, Pacific time.
 - **What.** 189 jobs of generated replies (48 to 96 tokens, greedy) on genotypes from 04, 05, 06 and 10, read by a validated classifier (`clf.py`; out-of-sample agreement with hand labels kappa 0.88 to 0.94). Labels only are stored (`out/*.npz`); replies were discarded.
 - **Verdicts [filed, sha256 2770b03a].** Hold in replies: the early x late interaction (+1.00 log-odds with greedy replies; unresolved in log-odds and present in rate with sampled replies, see 04 and 16) and early-pair sub-additivity, the survey factor results, two of the shared-module results. First-token only: one-way gating (reverses in replies), the context-specific module effects, the sycophancy set (0.20 of the gap in replies). Fails: one over-refusal claim (two kinds of over-refusal separate).
 
-## 10. Survey traits (Mac, Dec 6)
+## 10. Survey traits (Mac, Dec 5 to 6)
 
 `10_survey_traits/` (see its `README.md`)
 
@@ -97,7 +97,7 @@ All dates are December 2026, Pacific time.
 - **Engine and results.** `qwen7b/stage2a_coarse_gwas.py` (module library), `stage2b_weight_ig.py` (weight-level IG), `stage2c_recursive_genetics.py`, `stage2d_validate_weights.py`, `stage2e_generation_threshold.py`; Llama: `run_em_llama8b.py`, `llama8b_results/`. Battery: `qwen7b/battery.py`, `em_battery.py` (paired aligned and misaligned answer strings scored by log-probability; the misaligned strings are deliberately wrong and are used only as scoring contrasts).
 - **Findings [exploratory].** Module-level knock-out maps agree with weight-level IG (r 0.90 to 0.94 in Qwen, 0.71 in Llama); weight-change magnitude is nearly blind to the trait (r 0.24). Hubs: Qwen L16/L17 value-projection column 2718; Llama L1 MLP down-projection column 2427. Install effects sum to 0.81 of the gap and removals to 1.48 in Qwen, so module effects depend on the background. Reverting top-IG weights changes some broad-misalignment replies while magnitude-ranked and random weights do not; narrow medical misadvice persists. All reply checks are single greedy replies, and the Llama trait gap is small (about 0.28 nats), so percentages above 100% are overshoot.
 
-## 12. Cross-family status (Mac, Dec 5 to 11)
+## 12. Cross-family status (Mac, Dec 5 to 12)
 
 `12_cross_family_status/`
 
