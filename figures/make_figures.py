@@ -236,7 +236,7 @@ def fig4_interaction_race():
 
     ax = axes[2]
     ax.axis("off"); ax.grid(False)
-    ax.set_title("C. Best method per level, by the filed rule", loc="left", fontsize=10, color=INK)
+    ax.set_title("C. Best method per level, base parent", loc="left", fontsize=10, color=INK)
     rows = [("", "Pairs", "Blocks"),
             ("Qwen2.5-1.5B", "no", "yes (IH)"),
             ("Falcon3-1B", "yes (PMH)", "no"),
@@ -248,7 +248,7 @@ def fig4_interaction_race():
             ax.text(x, yy, txt, fontsize=9, color=INK, fontweight="bold" if bold else "normal",
                     ha="left" if c == 0 else "center", va="center", transform=ax.transAxes)
     ax.plot([0, 1], [0.79, 0.79], color=GRID, transform=ax.transAxes, linewidth=1)
-    ax.text(0.0, 0.30, "IH: Integrated Hessians. PMH: path-mean Hessian.\nPairs: Spearman, recall and redundancy AUROC on base.\nBlocks: early x rest and shallow x deep, both with the\nright sign and within 2x. In Falcon the Hessian at the\nInstruct parent gets early x rest but not shallow x deep.\nThe designed panel is the yardstick for every method.",
+    ax.text(0.0, 0.30, "IH: Integrated Hessians. PMH: path-mean Hessian.\nFiled rule. Pairs: Spearman, recall, redundancy AUROC.\nBlocks: early x rest and shallow x deep, right sign and\nwithin 2x. From the Instruct parent (not in the filed\nverdict), IH recovers both levels in Qwen, and in Falcon\nthe Hessian misses shallow x deep. Llama: none pass.",
             fontsize=7.5, color=INK2, va="top", transform=ax.transAxes)
     fig.tight_layout()
     fig.savefig(os.path.join(OUT, "fig4_interaction_race_three_families.png"))
