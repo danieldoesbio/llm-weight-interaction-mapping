@@ -1,4 +1,4 @@
-- 2:44 PM PT 12-12, Daniel: prefers Haiku as the judge over other models, including the ~18k J1 replies (subagents on his plan, or API on his key).
+- 2:44 PM PT 12-12, the repository owner prefers Haiku as the judge over other models, including for the ~18k J1 replies.
   Plan: Haiku throughout (J0, J1, J2), as the prereg's primary judge; the local Qwen2.5-7B scores (already running on J0) are reported as
   a secondary comparison only and do not replace Haiku anywhere. No change to any filed hypothesis.
 - 3:15 PM PT 12-12, J0b (finance prompts, Haiku): hyb all-M 40.2 vs all-T 52.1, gap -11.87 (CI -14.22 to -9.50), gate passed; paired SD 21.3;
@@ -11,7 +11,7 @@
   |grad| L9.v -1.40, L8.o -1.33, L7.o -1.23, L8.up -1.12, L6.v -.89, L8.v -.89). Candidates (16): L9.v L8.o L7.o L8.up L6.v L8.v L6.o
   L6.up L7.up L5.up L5.o L9.up L9.gate L8.gate L7.v L6.down. genos_j1 e259524e. J1 sampling 88 s/genotype -> done ~9:30 PM PT; J2 queued.
 
-## 12-12 ~7:10 PM PT: sampler switch mid-J1 (Daniel asked to speed up)
+## 12-12 ~7:10 PM PT: sampler switch mid-J1 (to speed up)
 - Old samplers (gen2.py fe91106c) recomputed the whole sequence for every new token. New KV-cached sampler genk.py 9aedf42b (+ kvgen.py
   90a617b9) installed as code/gen2.py on the Mac (old kept as gen2_uncached.py). Same prompts, seeds and CRN uniforms
   (manual_seed(1_000_003*seed + qi)). Jobs are bucketed by prompt length (no padding). Validated against the uncached forward: max |d log p|

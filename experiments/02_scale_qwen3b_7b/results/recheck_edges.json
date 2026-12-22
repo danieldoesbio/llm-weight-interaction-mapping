@@ -1,0 +1,234 @@
+{
+ "0.5B": {
+  "n_test_hybrids": 203,
+  "n_splits": 20,
+  "train_320": {
+   "mae": {
+    "dose": 0.145,
+    "type_dose": 0.1416,
+    "map": 0.0964
+   },
+   "map_edge_over_dose": {
+    "edge": 0.335,
+    "ci": [
+     0.239,
+     0.418
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.319,
+    "ci": [
+     0.221,
+     0.403
+    ]
+   }
+  },
+  "full_library": {
+   "mae": {
+    "dose": 0.145,
+    "type_dose": 0.1416,
+    "map": 0.0964
+   },
+   "map_edge_over_dose": {
+    "edge": 0.335,
+    "ci": [
+     0.239,
+     0.418
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.319,
+    "ci": [
+     0.221,
+     0.403
+    ]
+   }
+  }
+ },
+ "1.5B": {
+  "n_test_hybrids": 181,
+  "n_splits": 20,
+  "train_320": {
+   "mae": {
+    "dose": 0.0658,
+    "type_dose": 0.0564,
+    "map": 0.0483,
+    "calibrated_ig": 0.0393
+   },
+   "map_edge_over_dose": {
+    "edge": 0.266,
+    "ci": [
+     0.157,
+     0.356
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.143,
+    "ci": [
+     0.024,
+     0.243
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.009,
+    "ci": [
+     -0.0133,
+     -0.005
+    ]
+   }
+  },
+  "full_library": {
+   "mae": {
+    "dose": 0.0658,
+    "type_dose": 0.0564,
+    "map": 0.0483,
+    "calibrated_ig": 0.0393
+   },
+   "map_edge_over_dose": {
+    "edge": 0.266,
+    "ci": [
+     0.157,
+     0.356
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.143,
+    "ci": [
+     0.024,
+     0.243
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.009,
+    "ci": [
+     -0.0133,
+     -0.005
+    ]
+   }
+  }
+ },
+ "3B": {
+  "n_test_hybrids": 276,
+  "n_splits": 20,
+  "train_320": {
+   "mae": {
+    "dose": 0.0754,
+    "type_dose": 0.065,
+    "map": 0.0638,
+    "calibrated_ig": 0.0531
+   },
+   "map_edge_over_dose": {
+    "edge": 0.154,
+    "ci": [
+     0.086,
+     0.214
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.018,
+    "ci": [
+     -0.058,
+     0.089
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.0107,
+    "ci": [
+     -0.0151,
+     -0.0064
+    ]
+   }
+  },
+  "full_library": {
+   "mae": {
+    "dose": 0.0753,
+    "type_dose": 0.0647,
+    "map": 0.0588,
+    "calibrated_ig": 0.0528
+   },
+   "map_edge_over_dose": {
+    "edge": 0.218,
+    "ci": [
+     0.151,
+     0.28
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.09,
+    "ci": [
+     0.011,
+     0.161
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.006,
+    "ci": [
+     -0.0107,
+     -0.0014
+    ]
+   }
+  }
+ },
+ "7B": {
+  "n_test_hybrids": 258,
+  "n_splits": 20,
+  "train_320": {
+   "mae": {
+    "dose": 0.064,
+    "type_dose": 0.0537,
+    "map": 0.0455,
+    "calibrated_ig": 0.037
+   },
+   "map_edge_over_dose": {
+    "edge": 0.289,
+    "ci": [
+     0.226,
+     0.348
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.154,
+    "ci": [
+     0.086,
+     0.216
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.0085,
+    "ci": [
+     -0.0113,
+     -0.0056
+    ]
+   }
+  },
+  "full_library": {
+   "mae": {
+    "dose": 0.0639,
+    "type_dose": 0.0534,
+    "map": 0.0412,
+    "calibrated_ig": 0.0369
+   },
+   "map_edge_over_dose": {
+    "edge": 0.356,
+    "ci": [
+     0.297,
+     0.412
+    ]
+   },
+   "map_edge_over_type_dose": {
+    "edge": 0.229,
+    "ci": [
+     0.166,
+     0.288
+    ]
+   },
+   "ig_minus_map_mae": {
+    "d": -0.0043,
+    "ci": [
+     -0.0073,
+     -0.0013
+    ]
+   }
+  }
+ }
+}

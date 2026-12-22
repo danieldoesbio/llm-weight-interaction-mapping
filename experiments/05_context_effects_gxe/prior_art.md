@@ -1,4 +1,6 @@
-# Prior art: genomics-style mapping of model behavior (search run 2026-12-06)
+# Prior art: genomics-style mapping of model behavior (search run December 5, 2026, Pacific time)
+
+**Superseded in part (note added December 21).** This search missed QLL ([github.com/vlattko/qll](https://github.com/vlattko/qll)), whose public commits show QTL scans over random mosaics of same-base language models on November 30, before this project began. The verdict below that no one uses QTL language or random recombinant panels for language-model weights is therefore wrong. See [docs/RELATED_WORK.md](../../docs/RELATED_WORK.md). The rest is kept as written.
 
 Verdict: each ingredient has precedent, but no work found combines a random recombinant panel of weight regions, genotype-phenotype association, variance partitioning, pairwise epistasis, and GxE over prompt contexts. No one found uses QTL/GWAS/RIL/heritability/GxE language for weight regions of a language model. Searches were 1-3 per topic, so absence is not proven. Each entry's arXiv page was opened and title/authors confirmed unless marked.
 

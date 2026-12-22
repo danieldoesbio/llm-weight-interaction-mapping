@@ -44,12 +44,12 @@ H1 (-0.017, CI -0.049 to +0.016), H2, H3, G1, G2 and G3 all fail. The cross ties
 ### Exploratory follow-up (`code_gx/gx_an.py`, `results/gx_result.json`)
 
 - Additive main effects from G predict both endpoints: all-F 16.6 (observed 15.9), all-T 70.2 (observed 70.4).
-- A sigmoid link fits no better than a straight line (cross-validated R² 0.515 vs 0.512), though a quadratic term in the number of F modules is detectable (t 4.4).
+- A sigmoid link fits no better than a straight line (cross-validated R² 0.515 vs 0.512), though a quadratic term in the additive model's predicted score is detectable (t 4.4). A quadratic term in the plain number of F modules is not (t about 0.8).
 - The six-module revert gains less than the main effects predict, and less the more misaligned the background: 10.3 points predicted from G, 8.3 in K1, 5.9 observed in an all-F model on held-out prompts. These are diminishing returns near the floor. The ranking of modules does not change.
 
 ## Reading
 
-Judged misalignment is additive per module in Qwen's own body, at a power that could detect pair effects of 2.5% of the gap. The non-additivity seen earlier came from the teacher-forced proxy, not the behavior. With an additive trait, a cross has nothing to see that gradients miss, and it ties them. The next test therefore moved to a trait with a known interaction: refusal at 1.5B (experiment 16).
+Judged misalignment shows no interactions between pairs of modules in Qwen's own body, at a power that could detect pair effects of 2.5% of the gap. Whole blocks were not tested. The non-additivity seen earlier came from the teacher-forced proxy, not the behavior. With an additive trait, a cross has nothing to see that gradients miss, and it ties them. The next test therefore moved to a trait with a known interaction: refusal at 1.5B (experiment 16).
 
 ## Code
 

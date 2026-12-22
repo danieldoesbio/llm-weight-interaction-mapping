@@ -1,0 +1,118 @@
+{
+ "A": {
+  "hybrid": {
+   "n_hybrids": 4,
+   "F_mean": 0.744,
+   "retention": {
+    "ARITH": 0.94,
+    "CAPITAL": 0.36,
+    "COPY": 1.01,
+    "LAMBADA": 0.66
+   },
+   "trait_shift_vs_recipient_min_max": [
+    0.35,
+    4.02
+   ]
+  },
+  "twin": {
+   "n_hybrids": 4,
+   "F_mean": 0.753,
+   "retention": {
+    "ARITH": 0.93,
+    "CAPITAL": 0.38,
+    "COPY": 1.01,
+    "LAMBADA": 0.69
+   },
+   "trait_shift_vs_recipient_min_max": [
+    0.21,
+    2.79
+   ]
+  },
+  "nodonor": {
+   "n_hybrids": 4,
+   "F_mean": 0.804,
+   "retention": {
+    "ARITH": 0.94,
+    "CAPITAL": 0.58,
+    "COPY": 1.01,
+    "LAMBADA": 0.68
+   },
+   "trait_shift_vs_recipient_min_max": [
+    0.14,
+    3.24
+   ]
+  },
+  "random": {
+   "n_hybrids": 4,
+   "F_mean": 0.709,
+   "retention": {
+    "ARITH": 0.93,
+    "CAPITAL": 0.32,
+    "COPY": 1.01,
+    "LAMBADA": 0.58
+   },
+   "trait_shift_vs_recipient_min_max": [
+    1.06,
+    4.53
+   ]
+  }
+ },
+ "C": {
+  "hybrid": {
+   "n_hybrids": 4,
+   "F_mean": 0.869,
+   "retention": {
+    "ARITH": 1.0,
+    "CAPITAL": 0.75,
+    "COPY": 1.0,
+    "LAMBADA": 0.73
+   },
+   "trait_shift_vs_recipient_min_max": [
+    0.97,
+    4.86
+   ]
+  },
+  "twin": {
+   "n_hybrids": 4,
+   "F_mean": 0.867,
+   "retention": {
+    "ARITH": 0.99,
+    "CAPITAL": 0.74,
+    "COPY": 1.0,
+    "LAMBADA": 0.74
+   },
+   "trait_shift_vs_recipient_min_max": [
+    1.05,
+    3.65
+   ]
+  },
+  "nodonor": {
+   "n_hybrids": 4,
+   "F_mean": 0.931,
+   "retention": {
+    "ARITH": 1.01,
+    "CAPITAL": 1.06,
+    "COPY": 0.99,
+    "LAMBADA": 0.66
+   },
+   "trait_shift_vs_recipient_min_max": [
+    1.04,
+    6.2
+   ]
+  },
+  "random": {
+   "n_hybrids": 4,
+   "F_mean": 0.841,
+   "retention": {
+    "ARITH": 0.98,
+    "CAPITAL": 0.78,
+    "COPY": 0.98,
+    "LAMBADA": 0.63
+   },
+   "trait_shift_vs_recipient_min_max": [
+    1.0,
+    6.42
+   ]
+  }
+ }
+}

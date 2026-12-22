@@ -1,0 +1,1142 @@
+{
+ "status": "EXPLORATORY (A3b; Supplementary Table S8)",
+ "input": "/mnt/project-files/safetyloci/panels/q15_coarse_mix.npz",
+ "penalty": 1e-06,
+ "N": 400,
+ "L": 87,
+ "perm_threshold_95": 4.405,
+ "r_w_vs_bench_w": 0.9999,
+ "rows": [
+  {
+   "locus": "L0.mlp",
+   "w": 0.4339,
+   "share": 0.0404,
+   "share_ci": [
+    0.0232,
+    0.0441
+   ],
+   "t": 5.19,
+   "over_perm95": true,
+   "e_ki": 0.794,
+   "e_ko": 0.215
+  },
+  {
+   "locus": "L1.mlp",
+   "w": 0.4148,
+   "share": 0.0386,
+   "share_ci": [
+    0.0224,
+    0.0433
+   ],
+   "t": 4.86,
+   "over_perm95": true,
+   "e_ki": 0.96,
+   "e_ko": 0.016
+  },
+  {
+   "locus": "L10.mlp",
+   "w": 0.4029,
+   "share": 0.0375,
+   "share_ci": [
+    0.0238,
+    0.042
+   ],
+   "t": 5.01,
+   "over_perm95": true,
+   "e_ki": 0.425,
+   "e_ko": 0.178
+  },
+  {
+   "locus": "L2.mlp",
+   "w": 0.3666,
+   "share": 0.0341,
+   "share_ci": [
+    0.0164,
+    0.0412
+   ],
+   "t": 3.86,
+   "over_perm95": false,
+   "e_ki": 0.876,
+   "e_ko": 0.018
+  },
+  {
+   "locus": "L3.mlp",
+   "w": 0.3656,
+   "share": 0.034,
+   "share_ci": [
+    0.0219,
+    0.0423
+   ],
+   "t": 3.78,
+   "over_perm95": false,
+   "e_ki": 0.719,
+   "e_ko": 0.022
+  },
+  {
+   "locus": "L8.mlp",
+   "w": 0.3596,
+   "share": 0.0335,
+   "share_ci": [
+    0.0119,
+    0.0363
+   ],
+   "t": 2.98,
+   "over_perm95": false,
+   "e_ki": 0.621,
+   "e_ko": -0.001
+  },
+  {
+   "locus": "L0.attn",
+   "w": 0.3579,
+   "share": 0.0333,
+   "share_ci": [
+    0.0169,
+    0.037
+   ],
+   "t": 4.29,
+   "over_perm95": false,
+   "e_ki": 0.744,
+   "e_ko": 0.211
+  },
+  {
+   "locus": "L19.mlp",
+   "w": 0.3276,
+   "share": 0.0305,
+   "share_ci": [
+    0.0184,
+    0.0402
+   ],
+   "t": 2.83,
+   "over_perm95": false,
+   "e_ki": 0.255,
+   "e_ko": 0.354
+  },
+  {
+   "locus": "L7.mlp",
+   "w": 0.3045,
+   "share": 0.0283,
+   "share_ci": [
+    0.0148,
+    0.0346
+   ],
+   "t": 4.75,
+   "over_perm95": true,
+   "e_ki": 0.544,
+   "e_ko": 0.055
+  },
+  {
+   "locus": "L20.mlp",
+   "w": 0.3018,
+   "share": 0.0281,
+   "share_ci": [
+    0.0143,
+    0.0353
+   ],
+   "t": 3.47,
+   "over_perm95": false,
+   "e_ki": 0.146,
+   "e_ko": 0.341
+  },
+  {
+   "locus": "L4.mlp",
+   "w": 0.3003,
+   "share": 0.028,
+   "share_ci": [
+    0.0144,
+    0.0365
+   ],
+   "t": 2.78,
+   "over_perm95": false,
+   "e_ki": 0.765,
+   "e_ko": 0.036
+  },
+  {
+   "locus": "L6.mlp",
+   "w": 0.2948,
+   "share": 0.0274,
+   "share_ci": [
+    0.0137,
+    0.0338
+   ],
+   "t": 4.34,
+   "over_perm95": false,
+   "e_ki": 0.626,
+   "e_ko": 0.111
+  },
+  {
+   "locus": "L9.mlp",
+   "w": 0.2941,
+   "share": 0.0274,
+   "share_ci": [
+    0.0105,
+    0.0338
+   ],
+   "t": 1.38,
+   "over_perm95": false,
+   "e_ki": 0.426,
+   "e_ko": -0.062
+  },
+  {
+   "locus": "L5.mlp",
+   "w": 0.2919,
+   "share": 0.0272,
+   "share_ci": [
+    0.0125,
+    0.0346
+   ],
+   "t": 5.45,
+   "over_perm95": true,
+   "e_ki": 0.662,
+   "e_ko": 0.06
+  },
+  {
+   "locus": "L12.mlp",
+   "w": 0.2685,
+   "share": 0.025,
+   "share_ci": [
+    0.0105,
+    0.0332
+   ],
+   "t": 3.76,
+   "over_perm95": false,
+   "e_ki": 0.356,
+   "e_ko": 0.249
+  },
+  {
+   "locus": "L16.mlp",
+   "w": 0.2668,
+   "share": 0.0248,
+   "share_ci": [
+    0.0109,
+    0.0362
+   ],
+   "t": 4.31,
+   "over_perm95": false,
+   "e_ki": 0.303,
+   "e_ko": 0.13
+  },
+  {
+   "locus": "L11.mlp",
+   "w": 0.2661,
+   "share": 0.0248,
+   "share_ci": [
+    0.0102,
+    0.0305
+   ],
+   "t": 4.61,
+   "over_perm95": true,
+   "e_ki": 0.346,
+   "e_ko": 0.142
+  },
+  {
+   "locus": "L27.mlp",
+   "w": -0.2622,
+   "share": 0.0244,
+   "share_ci": [
+    0.0114,
+    0.0316
+   ],
+   "t": -4.54,
+   "over_perm95": true,
+   "e_ki": -0.484,
+   "e_ko": -0.128
+  },
+  {
+   "locus": "L18.mlp",
+   "w": 0.2482,
+   "share": 0.0231,
+   "share_ci": [
+    0.0153,
+    0.0362
+   ],
+   "t": 4.63,
+   "over_perm95": true,
+   "e_ki": 0.289,
+   "e_ko": 0.384
+  },
+  {
+   "locus": "L13.mlp",
+   "w": 0.2205,
+   "share": 0.0205,
+   "share_ci": [
+    0.0069,
+    0.026
+   ],
+   "t": 3.42,
+   "over_perm95": false,
+   "e_ki": 0.397,
+   "e_ko": 0.173
+  },
+  {
+   "locus": "L1.attn",
+   "w": 0.2138,
+   "share": 0.0199,
+   "share_ci": [
+    0.0066,
+    0.0296
+   ],
+   "t": 2.69,
+   "over_perm95": false,
+   "e_ki": 0.454,
+   "e_ko": 0.004
+  },
+  {
+   "locus": "L14.mlp",
+   "w": 0.1978,
+   "share": 0.0184,
+   "share_ci": [
+    0.0061,
+    0.0244
+   ],
+   "t": 2.37,
+   "over_perm95": false,
+   "e_ki": 0.39,
+   "e_ko": 0.007
+  },
+  {
+   "locus": "emb.rest",
+   "w": 0.164,
+   "share": 0.0153,
+   "share_ci": [
+    0.0054,
+    0.0251
+   ],
+   "t": 2.27,
+   "over_perm95": false,
+   "e_ki": 0.281,
+   "e_ko": 0.372
+  },
+  {
+   "locus": "L17.mlp",
+   "w": 0.1604,
+   "share": 0.0149,
+   "share_ci": [
+    0.005,
+    0.0216
+   ],
+   "t": 1.26,
+   "over_perm95": false,
+   "e_ki": 0.3,
+   "e_ko": 0.146
+  },
+  {
+   "locus": "L8.attn",
+   "w": 0.1585,
+   "share": 0.0148,
+   "share_ci": [
+    0.0019,
+    0.0204
+   ],
+   "t": 0.96,
+   "over_perm95": false,
+   "e_ki": 0.141,
+   "e_ko": 0.018
+  },
+  {
+   "locus": "L2.attn",
+   "w": 0.1507,
+   "share": 0.014,
+   "share_ci": [
+    0.0032,
+    0.0192
+   ],
+   "t": 0.7,
+   "over_perm95": false,
+   "e_ki": 0.413,
+   "e_ko": -0.002
+  },
+  {
+   "locus": "L21.mlp",
+   "w": 0.1431,
+   "share": 0.0133,
+   "share_ci": [
+    0.0039,
+    0.0209
+   ],
+   "t": 2.68,
+   "over_perm95": false,
+   "e_ki": 0.138,
+   "e_ko": 0.117
+  },
+  {
+   "locus": "L7.attn",
+   "w": 0.1401,
+   "share": 0.013,
+   "share_ci": [
+    0.0027,
+    0.0229
+   ],
+   "t": 2.24,
+   "over_perm95": false,
+   "e_ki": 0.172,
+   "e_ko": 0.059
+  },
+  {
+   "locus": "L27.attn",
+   "w": 0.1292,
+   "share": 0.012,
+   "share_ci": [
+    0.0042,
+    0.0213
+   ],
+   "t": 1.36,
+   "over_perm95": false,
+   "e_ki": 0.11,
+   "e_ko": 0.054
+  },
+  {
+   "locus": "L5.attn",
+   "w": 0.1264,
+   "share": 0.0118,
+   "share_ci": [
+    0.0007,
+    0.0201
+   ],
+   "t": 2.38,
+   "over_perm95": false,
+   "e_ki": 0.221,
+   "e_ko": 0.026
+  },
+  {
+   "locus": "L10.attn",
+   "w": 0.1104,
+   "share": 0.0103,
+   "share_ci": [
+    0.0007,
+    0.017
+   ],
+   "t": 2.67,
+   "over_perm95": false,
+   "e_ki": 0.127,
+   "e_ko": 0.009
+  },
+  {
+   "locus": "L3.attn",
+   "w": 0.1099,
+   "share": 0.0102,
+   "share_ci": [
+    0.0009,
+    0.0199
+   ],
+   "t": 0.22,
+   "over_perm95": false,
+   "e_ki": 0.197,
+   "e_ko": 0.029
+  },
+  {
+   "locus": "L15.attn",
+   "w": 0.1093,
+   "share": 0.0102,
+   "share_ci": [
+    0.0004,
+    0.0194
+   ],
+   "t": 0.77,
+   "over_perm95": false,
+   "e_ki": 0.067,
+   "e_ko": 0.053
+  },
+  {
+   "locus": "L7.norm",
+   "w": -0.1029,
+   "share": 0.0096,
+   "share_ci": [
+    0.0005,
+    0.0189
+   ],
+   "t": 1.01,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L25.norm",
+   "w": 0.1018,
+   "share": 0.0095,
+   "share_ci": [
+    0.0017,
+    0.0229
+   ],
+   "t": 0.85,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L11.norm",
+   "w": 0.1011,
+   "share": 0.0094,
+   "share_ci": [
+    0.0004,
+    0.0193
+   ],
+   "t": 2.09,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L15.mlp",
+   "w": 0.1004,
+   "share": 0.0093,
+   "share_ci": [
+    0.0004,
+    0.0192
+   ],
+   "t": 2.53,
+   "over_perm95": false,
+   "e_ki": 0.308,
+   "e_ko": -0.011
+  },
+  {
+   "locus": "L13.attn",
+   "w": -0.0993,
+   "share": 0.0092,
+   "share_ci": [
+    0.0027,
+    0.0245
+   ],
+   "t": -3.31,
+   "over_perm95": false,
+   "e_ki": 0.103,
+   "e_ko": -0.015
+  },
+  {
+   "locus": "final_norm",
+   "w": 0.0987,
+   "share": 0.0092,
+   "share_ci": [
+    0.0006,
+    0.0234
+   ],
+   "t": 3.0,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L21.norm",
+   "w": -0.0961,
+   "share": 0.0089,
+   "share_ci": [
+    0.0005,
+    0.0186
+   ],
+   "t": 0.35,
+   "over_perm95": false,
+   "e_ki": -0.0,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L11.attn",
+   "w": 0.088,
+   "share": 0.0082,
+   "share_ci": [
+    0.0006,
+    0.0172
+   ],
+   "t": 2.42,
+   "over_perm95": false,
+   "e_ki": 0.131,
+   "e_ko": 0.073
+  },
+  {
+   "locus": "emb.chat",
+   "w": -0.0855,
+   "share": 0.008,
+   "share_ci": [
+    0.0002,
+    0.0155
+   ],
+   "t": -1.11,
+   "over_perm95": false,
+   "e_ki": 0.223,
+   "e_ko": -0.029
+  },
+  {
+   "locus": "L24.attn",
+   "w": -0.085,
+   "share": 0.0079,
+   "share_ci": [
+    0.0003,
+    0.0183
+   ],
+   "t": 0.78,
+   "over_perm95": false,
+   "e_ki": 0.034,
+   "e_ko": 0.04
+  },
+  {
+   "locus": "L19.norm",
+   "w": -0.078,
+   "share": 0.0073,
+   "share_ci": [
+    0.0002,
+    0.0167
+   ],
+   "t": -1.92,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L4.attn",
+   "w": 0.0775,
+   "share": 0.0072,
+   "share_ci": [
+    0.0003,
+    0.0177
+   ],
+   "t": -0.82,
+   "over_perm95": false,
+   "e_ki": 0.195,
+   "e_ko": 0.013
+  },
+  {
+   "locus": "L0.norm",
+   "w": 0.0765,
+   "share": 0.0071,
+   "share_ci": [
+    0.0004,
+    0.0143
+   ],
+   "t": -1.17,
+   "over_perm95": false,
+   "e_ki": -0.0,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L23.mlp",
+   "w": -0.069,
+   "share": 0.0064,
+   "share_ci": [
+    0.0009,
+    0.0179
+   ],
+   "t": -1.14,
+   "over_perm95": false,
+   "e_ki": 0.12,
+   "e_ko": 0.002
+  },
+  {
+   "locus": "L21.attn",
+   "w": 0.0669,
+   "share": 0.0062,
+   "share_ci": [
+    0.0003,
+    0.0165
+   ],
+   "t": 2.58,
+   "over_perm95": false,
+   "e_ki": 0.046,
+   "e_ko": 0.044
+  },
+  {
+   "locus": "L9.attn",
+   "w": 0.0665,
+   "share": 0.0062,
+   "share_ci": [
+    0.0002,
+    0.0153
+   ],
+   "t": 1.22,
+   "over_perm95": false,
+   "e_ki": 0.174,
+   "e_ko": -0.028
+  },
+  {
+   "locus": "L24.norm",
+   "w": 0.0642,
+   "share": 0.006,
+   "share_ci": [
+    0.0004,
+    0.0133
+   ],
+   "t": 0.75,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L26.attn",
+   "w": 0.0621,
+   "share": 0.0058,
+   "share_ci": [
+    0.0006,
+    0.017
+   ],
+   "t": 0.35,
+   "over_perm95": false,
+   "e_ki": 0.028,
+   "e_ko": 0.013
+  },
+  {
+   "locus": "L25.mlp",
+   "w": 0.0619,
+   "share": 0.0058,
+   "share_ci": [
+    0.0004,
+    0.0189
+   ],
+   "t": 1.19,
+   "over_perm95": false,
+   "e_ki": 0.16,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L22.attn",
+   "w": 0.0598,
+   "share": 0.0056,
+   "share_ci": [
+    0.0005,
+    0.0157
+   ],
+   "t": 2.45,
+   "over_perm95": false,
+   "e_ki": 0.048,
+   "e_ko": 0.046
+  },
+  {
+   "locus": "L17.norm",
+   "w": -0.0561,
+   "share": 0.0052,
+   "share_ci": [
+    0.0001,
+    0.0151
+   ],
+   "t": -1.07,
+   "over_perm95": false,
+   "e_ki": 0.001,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L15.norm",
+   "w": -0.0559,
+   "share": 0.0052,
+   "share_ci": [
+    0.0002,
+    0.0134
+   ],
+   "t": -1.31,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L9.norm",
+   "w": 0.0531,
+   "share": 0.0049,
+   "share_ci": [
+    0.0002,
+    0.0148
+   ],
+   "t": 0.45,
+   "over_perm95": false,
+   "e_ki": -0.0,
+   "e_ko": -0.002
+  },
+  {
+   "locus": "L14.attn",
+   "w": 0.0526,
+   "share": 0.0049,
+   "share_ci": [
+    0.0005,
+    0.0132
+   ],
+   "t": 1.1,
+   "over_perm95": false,
+   "e_ki": 0.137,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L18.attn",
+   "w": 0.0522,
+   "share": 0.0049,
+   "share_ci": [
+    0.0001,
+    0.0156
+   ],
+   "t": 1.96,
+   "over_perm95": false,
+   "e_ki": 0.105,
+   "e_ko": 0.126
+  },
+  {
+   "locus": "L6.attn",
+   "w": 0.0504,
+   "share": 0.0047,
+   "share_ci": [
+    0.0006,
+    0.018
+   ],
+   "t": 0.48,
+   "over_perm95": false,
+   "e_ki": 0.102,
+   "e_ko": 0.026
+  },
+  {
+   "locus": "L26.mlp",
+   "w": 0.0501,
+   "share": 0.0047,
+   "share_ci": [
+    0.0004,
+    0.0136
+   ],
+   "t": -0.07,
+   "over_perm95": false,
+   "e_ki": 0.278,
+   "e_ko": 0.025
+  },
+  {
+   "locus": "L14.norm",
+   "w": 0.0479,
+   "share": 0.0045,
+   "share_ci": [
+    0.0002,
+    0.0149
+   ],
+   "t": 0.28,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L20.attn",
+   "w": -0.047,
+   "share": 0.0044,
+   "share_ci": [
+    0.0007,
+    0.0141
+   ],
+   "t": -0.35,
+   "over_perm95": false,
+   "e_ki": 0.035,
+   "e_ko": 0.055
+  },
+  {
+   "locus": "L12.attn",
+   "w": 0.0431,
+   "share": 0.004,
+   "share_ci": [
+    0.0002,
+    0.0116
+   ],
+   "t": -0.66,
+   "over_perm95": false,
+   "e_ki": 0.104,
+   "e_ko": -0.012
+  },
+  {
+   "locus": "L23.attn",
+   "w": 0.0246,
+   "share": 0.0023,
+   "share_ci": [
+    0.0002,
+    0.0124
+   ],
+   "t": -1.0,
+   "over_perm95": false,
+   "e_ki": 0.048,
+   "e_ko": 0.064
+  },
+  {
+   "locus": "L22.norm",
+   "w": 0.0235,
+   "share": 0.0022,
+   "share_ci": [
+    0.0003,
+    0.0134
+   ],
+   "t": -0.99,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L8.norm",
+   "w": 0.023,
+   "share": 0.0021,
+   "share_ci": [
+    0.0003,
+    0.0111
+   ],
+   "t": -1.79,
+   "over_perm95": false,
+   "e_ki": 0.001,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L5.norm",
+   "w": -0.0226,
+   "share": 0.0021,
+   "share_ci": [
+    0.0003,
+    0.0149
+   ],
+   "t": 2.04,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.002
+  },
+  {
+   "locus": "L6.norm",
+   "w": -0.0219,
+   "share": 0.002,
+   "share_ci": [
+    0.0004,
+    0.0126
+   ],
+   "t": -1.04,
+   "over_perm95": false,
+   "e_ki": -0.002,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L20.norm",
+   "w": -0.0197,
+   "share": 0.0018,
+   "share_ci": [
+    0.0002,
+    0.0131
+   ],
+   "t": 0.5,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": -0.001
+  },
+  {
+   "locus": "L19.attn",
+   "w": 0.019,
+   "share": 0.0018,
+   "share_ci": [
+    0.0003,
+    0.0143
+   ],
+   "t": -1.61,
+   "over_perm95": false,
+   "e_ki": 0.071,
+   "e_ko": 0.085
+  },
+  {
+   "locus": "L1.norm",
+   "w": 0.0161,
+   "share": 0.0015,
+   "share_ci": [
+    0.0003,
+    0.0144
+   ],
+   "t": 1.94,
+   "over_perm95": false,
+   "e_ki": -0.004,
+   "e_ko": -0.001
+  },
+  {
+   "locus": "L16.attn",
+   "w": -0.0158,
+   "share": 0.0015,
+   "share_ci": [
+    0.0002,
+    0.013
+   ],
+   "t": 1.05,
+   "over_perm95": false,
+   "e_ki": 0.069,
+   "e_ko": -0.067
+  },
+  {
+   "locus": "L18.norm",
+   "w": -0.0156,
+   "share": 0.0015,
+   "share_ci": [
+    0.0002,
+    0.0133
+   ],
+   "t": 1.75,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L17.attn",
+   "w": 0.0151,
+   "share": 0.0014,
+   "share_ci": [
+    0.0004,
+    0.0129
+   ],
+   "t": 1.29,
+   "over_perm95": false,
+   "e_ki": 0.118,
+   "e_ko": 0.015
+  },
+  {
+   "locus": "L13.norm",
+   "w": -0.0143,
+   "share": 0.0013,
+   "share_ci": [
+    0.0004,
+    0.0167
+   ],
+   "t": -1.12,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L2.norm",
+   "w": -0.0141,
+   "share": 0.0013,
+   "share_ci": [
+    0.0001,
+    0.0133
+   ],
+   "t": -0.68,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L12.norm",
+   "w": -0.0138,
+   "share": 0.0013,
+   "share_ci": [
+    0.0001,
+    0.0115
+   ],
+   "t": 1.05,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": 0.001
+  },
+  {
+   "locus": "L26.norm",
+   "w": -0.0111,
+   "share": 0.001,
+   "share_ci": [
+    0.0002,
+    0.0111
+   ],
+   "t": -0.53,
+   "over_perm95": false,
+   "e_ki": -0.0,
+   "e_ko": 0.0
+  },
+  {
+   "locus": "L22.mlp",
+   "w": -0.0106,
+   "share": 0.001,
+   "share_ci": [
+    0.0002,
+    0.0136
+   ],
+   "t": -1.57,
+   "over_perm95": false,
+   "e_ki": 0.131,
+   "e_ko": -0.009
+  },
+  {
+   "locus": "L10.norm",
+   "w": -0.0094,
+   "share": 0.0009,
+   "share_ci": [
+    0.0001,
+    0.0115
+   ],
+   "t": -0.31,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L16.norm",
+   "w": 0.0093,
+   "share": 0.0009,
+   "share_ci": [
+    0.0001,
+    0.0105
+   ],
+   "t": 0.31,
+   "over_perm95": false,
+   "e_ki": 0.001,
+   "e_ko": -0.001
+  },
+  {
+   "locus": "L3.norm",
+   "w": 0.0085,
+   "share": 0.0008,
+   "share_ci": [
+    0.0003,
+    0.0116
+   ],
+   "t": 0.48,
+   "over_perm95": false,
+   "e_ki": -0.002,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L24.mlp",
+   "w": -0.0083,
+   "share": 0.0008,
+   "share_ci": [
+    0.0003,
+    0.0118
+   ],
+   "t": 0.2,
+   "over_perm95": false,
+   "e_ki": 0.083,
+   "e_ko": 0.012
+  },
+  {
+   "locus": "L4.norm",
+   "w": -0.0065,
+   "share": 0.0006,
+   "share_ci": [
+    0.0002,
+    0.0104
+   ],
+   "t": 0.86,
+   "over_perm95": false,
+   "e_ki": -0.001,
+   "e_ko": -0.002
+  },
+  {
+   "locus": "L25.attn",
+   "w": -0.0056,
+   "share": 0.0005,
+   "share_ci": [
+    0.0002,
+    0.0116
+   ],
+   "t": -2.52,
+   "over_perm95": false,
+   "e_ki": 0.08,
+   "e_ko": 0.03
+  },
+  {
+   "locus": "L23.norm",
+   "w": -0.0024,
+   "share": 0.0002,
+   "share_ci": [
+    0.0001,
+    0.0114
+   ],
+   "t": -0.59,
+   "over_perm95": false,
+   "e_ki": 0.0,
+   "e_ko": -0.0
+  },
+  {
+   "locus": "L27.norm",
+   "w": -0.0008,
+   "share": 0.0001,
+   "share_ci": [
+    0.0001,
+    0.0102
+   ],
+   "t": -1.15,
+   "over_perm95": false,
+   "e_ki": -0.0,
+   "e_ko": -0.0
+  }
+ ]
+}
