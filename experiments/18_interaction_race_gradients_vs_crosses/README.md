@@ -36,10 +36,14 @@ All dates December 2026, Pacific time. Filed documents (`PREREG_ihx.md`, `AMEND1
 
 All engine gates passed in every run:
 - Values match the panels.
-- Gradients match finite differences of values to within 0.1%.
-- Hessians are symmetric (median asymmetry 0.06%).
+- Gradients match finite differences of values within the filed 5% tolerance: most checked modules to 0.1%, the worst 1.3% (Llama L0 attention). For Qwen's L2 norm, whose gradient is about 2e-5, the two differ in sign.
+- Hessians are symmetric (median asymmetry at the base parent 0.06% in Qwen, 0.03% in Falcon and 0.12% in Llama; at most 0.35%, at the Instruct parent).
 - Path integrals are complete to within 1%.
-- The quadrature has converged: 8-point vs 17-point pair predictions agree at Spearman .985 on Qwen, .996 on Falcon and .9996 on Llama.
+
+**One check did not pass.** Amendment 1 trusts the 8-point quadrature only if pair and block terms agree with the 17-point rule within 10%. In Qwen they do not (pair error 14%, early x rest block term 45%; `G8_trustworthy: false` in `results/qwen/score_gk.json`), so the verdicts use the 17-point values, as filed, with the caveat the amendment asks for: a 17-point rule could itself be unconverged.
+- *Pair rankings* are stable between the two rules (Spearman .985 in Qwen, .996 in Falcon, .9996 in Llama).
+- *Block terms* are not. On the global path the Integrated Hessians early x rest term went from -3.10 to -2.14 in Qwen and from -0.10 to -4.08 in Llama, and Llama's shallow x deep term from +6.97 to +4.57.
+- A later check against an exact identity (the integral of the Hessian along the path must equal the change in the gradient) supports the sign of every 17-point block term reported here. It puts their error at up to about 1 logit in Qwen and 0.5 logit in Falcon and Llama, so read the Qwen "within 2x" as approximate.
 
 ![Interaction race in three families](../../figures/fig4_interaction_race_three_families.png)
 
@@ -78,7 +82,11 @@ Qwen numbers for Integrated Hessians are the 17-point values (amendment 1); the 
   - In Falcon it ranked pairs well (.58; path-mean Hessian .70) but put the early x rest term at about zero and gave the shallow x deep term the wrong sign.
   - Llama behaves like Falcon. Integrated Hessians and path-mean Hessian rank pairs at the SEE line (.60 and .59, with the right sign on 85 to 88% of strong pairs), but the early x rest term, which is positive in Llama (+1.76) and negative in the other two families, comes out negative from every gradient method.
   - Without the measured panel there is no way to tell which reading to trust in a new model.
-- **Amendment 3 claim test.** The filed claim was that gradients and patching find which modules interact but only designed crosses recover how the early block interacts with the rest of the network; it survives in a family if every gradient method gets the early x rest term wrong in sign or by more than 2x while the measured term is clearly nonzero. It survives in Llama and Falcon and fails in Qwen.
+- **Amendment 3 claim test.** The filed claim was that gradients and patching find which modules interact but only designed crosses recover how the early block interacts with the rest of the network; it survives in a family if every gradient method gets the early x rest term wrong in sign or by more than 2x while the measured term is clearly nonzero.
+  - **Llama: survives.** Every gradient method gives the early x rest term the wrong sign.
+  - **Falcon: fails.** The Hessian at the Instruct parent predicts -1.63 against its matching Instruct-side measurement of -2.65, the right sign and within 2x. The same method misses the shallow x deep term by 10x (-3.90 vs -0.38) and, although it ranks the Instruct-background pairs well (Spearman .83), it fails the redundant-set test there (AUROC .27), so it does not recover both levels.
+  - **Qwen: fails.** Integrated Hessians on the global path gets the term within 2x.
+  - The amendment filed this test for Llama only. Applying it to Falcon and Qwen came after their scores were known.
 - **Activation patching finds where pairs interact, not their direction.**
   - Ranking pairs by size alone, it scores Spearman .65 in Qwen, .77 in Falcon and .60 in Llama, and it finds the redundant early set in Qwen and Falcon (AUROC .96 and 1.00; .54 in Llama).
   - But in Falcon and Llama it gets the sign right on only half of the strong pairs.
@@ -116,3 +124,5 @@ python code/a2/score_a2.py qwen results/a2 <epi_q15_panel.npz>
 python code/a2/score_a2.py falcon results/a2
 python code/a3/score_a2.py llama results/a3
 ```
+
+The three commands that take `<epi_q15_panel.npz>` need the Qwen panel, which is not in this repository. Each scorer writes its JSON into the results folder it reads, over the committed copy.
